@@ -1,0 +1,10 @@
+@hr_imotski|43.3|16.9|hr|Imotski
+#425|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT HOTEL ZDILAR, vl. Vinko Zdilar Glavina Donja 45, 21260 Imotski (31/10/2026)
+#519|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT HOTEL VENEZIA, vl. Miljenka Đuzel Bruna Bušića 40, 21260 Imotski (31/10/2026)
+#546|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : EMOTHEO HOTEL d.o.o., Ante Starčevića 20, Imotski (31/10/2026)
+Zdilar|h|3|24|Glavina Donja bb 21260 Imotski|21260||16g|24s||425
+Venezia|h|3|18|Bruna Bušića 40 21260 Imotski|21260||13m|2ia||519
+Emotheo Heritage Hotel|h||16|Ante Starčevića 20, Imotski||||||546
+Lovački dom JANKOVINA|mh||||||1jz|wb|o
+Pansion Milard|mh|||Ulica Bruna Bušića 27|||14c|2gn|o
+Hôtel (nom non renseigné)|h||||||16f|24q|mo

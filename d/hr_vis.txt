@@ -1,0 +1,17 @@
+@hr_vis|42.9|16.0|hr|Vis
+#109|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VIS d.d. Šetalište Apolonija Zanelle 5, 21480 Vis (31/10/2026)
+#672|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BIBENDUM IN ACTIONE d.o.o. Kargotićevo 10, 21480 Vis (31/10/2026)
+#700|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : Oključna d.o.o. Ivana Farolfija 7, Vis (31/10/2026)
+Issa|h|2|128|Šetalište Apolonija Zanelle 5 21480 Vis|21480|||||109
+Tamaris|h|2|21|Obala Sv. Jurja 30 21480 Vis|21480|||||109
+Pomâlo Inn|h||10|Trg Patija 4|21480||18h|1fa|o
+San Giorgio|h|4|10|Petra Hektorovića 2 21480 Vis|21480|||||672
+Marshal Club Hotel|h||7|Ivana Farolfija 7, Vis||||||700
+Apartment Podselje 2462a|mh||||||13s|1gw|o
+Dionis|mh||||||187|1fx|o
+Villa Dojmi|mh||||||119|16e|o
+Apartman Lissa|ap|||Ženka 84|21480||13t|1up|mo
+Apartmani Dilk|ap||||||18f|1ee|mo
+Apartmani Šimunović|ap|||Ulica Vlahe Paljetka 9|21480||192|1er|mo
+Apartment MORE|ap||||||136|1td|mo
+Appartement touristique (nom non renseigné)|ap||||||13t|1up|mo

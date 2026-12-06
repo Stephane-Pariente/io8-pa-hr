@@ -1,0 +1,13 @@
+@hr_blato|42.6|16.3|hr|Blato
+#235|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ALFIR RESORT d.o.o. Ulica Alexandera von Humboldta 4b, Zagreb (31/10/2026)
+Alfir|h|4|48|Prižba 7, Blato||||||235
+Aminess Alfir Hotel|h|||Prižba 7|20271||2db|3sc|o
+Mali zal|mh||||||2d6|3uj|o
+Pločica|mh||||||3bm|3zh|o
+Prišćapac|h||||||2cf|415|o
+Zanetic|mh|||48 Ulica - Naplovac 13|20271||2sc|43s|o
+Apartman MIRAMARE|ap|||Prižba 86|20271||2co|3wh|mo
+Apartments Separović|ap|||Danca 1/3|20271||2cp|3pc|mo
+Appartement touristique (nom non renseigné)|ap||||||2v0|3nr|mo
+Grandmother house|ap|||Danca 1/7|20271||2cl|3pd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15s|1gv|mo

@@ -1,0 +1,20 @@
+@hr_varazdin|46.1|16.2|hr|Varaždin
+#76|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TURIST d.o.o. Aleja kralja Zvonimira 1, 42000 Varaždin (31/10/2026)
+#308|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL VARAŽDIN d.o.o. Trg kralja Petra Svačića 1A, Varaždin (31/10/2026)
+#498|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GASTROCOM d.o.o. S.S.Kranjčevića 12/I, 42000 Varaždin (31/10/2026)
+#653|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SPATIO INTER d.o.o. Ivana Kukuljevića 6, 42000 Varaždin (31/10/2026)
+Turist s depandansom|h|4|167|Aleja kralja Zvonimira 1 42000 Varaždin|42000|||||76
+Varaždin|h|3|33|Trg kralja Petra Svačića 1A 42000 Varaždin|42000||1la|14n||308
+Park Boutique Hotel|h|4|19|Jurja Habdelića 6 42000 Varaždin|42000|||||498
+Istra|h|3|11|Ivana Kukuljevića 6 42000 Varaždin|42000|||||653
+Arbia Dorka|h|4||Ulica Alojzija Stepinca 7|||1lf|12y|o
+Dream Beast Kennell|mh|||Međimurska ulica 22|42000||1n3|15f|o
+Hotel Turist|h|3|||||1kg|124|o
+Pansion Maltar|mh|3||Franca Prešerna|42000||1ko|12b|o
+Pansion Restoran Garestin|mh|||Zagrebačka ulica 34|42000||1k0|12i|o
+Park|h|4||Ulica Jurja Habdelića 6|42000||1lg|12j|o
+Stara Vaga Bar and Hostel|ah|||Trg Matije Gupca 61|||1oe|132|o
+Studentski dom|ah|||Ulica kralja Petra Krešimira IV. 42|||1m5|159|o
+Vortex|ah||||||1ma|12b|o
+Romantic gataway|ap||1|Šibenska ulica 5|42000||1i2|yf|mo
+Apartment Anabela|ap||||||1ky|135|mo

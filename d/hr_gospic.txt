@@ -1,0 +1,7 @@
+@hr_gospic|44.4|15.2|hr|Gospić
+#347|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : G.P.V.-HL d.o.o. Dr. Franje Tuđmana 1, 53000 Gospić (31/10/2026)
+Stara Lika|h|4|28|Dr. Franje Tuđmana 1 53000 Gospić|53000||14l|1cp||347
+Ante|h|||Ulica specijalne jedinice policije 11|53000||13h|1dd|o
+Fratelli|mo||||||14b|1b9|o
+Villas Joja|mh||||||1me|1nc|o
+Apartman Mašenka|ap||||||12x|1cl|mo

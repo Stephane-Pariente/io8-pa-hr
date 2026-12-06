@@ -1,0 +1,28 @@
+@hr_samobor|45.6|15.5|hr|Samobor
+#306|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTOTURIST TURIZAM d.o.o. Livadićeva 5, 10430 Samobor (31/10/2026)
+#484|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LIVADIĆ SAMOBOR d.o.o. Trg kralja Tomislava 1, 10430 Samobor (31/10/2026)
+Lavica|h|3|33|Livadićeva 5 10430 Samobor|10430||1ju|1lz||306
+Livadić|h|3|20|Trg kralja Tomislava 1 10430 Samobor|10430||1k4|1lz||484
+Castle View House|mh||2|Ulica Maje Strozzi 33|10430||1lk|1ir|o
+Laganini|mh||2|Giznik 70B|10430||1hk|1mr|o
+Vila Dream|mh||1|Okićka lijevi odvojak 18|10430||1hf|1m6|o
+Ana|mh|||Ulica Vinka Žganca 13|10430||1lr|1nt|o
+Apartman "U centru" Samobor|mh|||Obrtnička ulica 10|10430||1k6|1lm|o
+Apartman Atelier|mh|||Ulica Ferde Livadića 24|10430||1jx|1lh|o
+Apartman Rudi|mh|||Ulica Ivana Perkovca 9|10430||1k1|1mt|o
+Apartman Samobor|mh|||Giznik 20|10430||1j0|1mx|o
+Apartmani Samobor-centar|mh|||Ulica Samoborskih bratovština 8|10430||1kh|1o6|o
+Guesthouse Pavlin|mh|||Ulica Vrhovčak-Pušine 7|10430||1ma|1i6|o
+Hostel Samobor|ah|||Obrtnička ulica 34|10430||1jx|1lb|o
+Pansion Golubić|mh|||Obrtnička ulica 12|10430||1k4|1lk|o
+Sobe Filipec|mh||||||1k6|1lu|o
+Sobe Miboti|mh|||Ulica Ivana Rendića 17|10430||1i0|1og|o
+Studio apartman Second Serve|mh|||Ulica Josipa Milakovića 10|10430||1kb|1mm|o
+Studio-apartman Paradiso|mh|||Ulica Ivana Perkovca 25|10430||1k2|1nd|o
+Villa Sunrise Beauty|mh|||Ulica Ivana Trnskog 10A|10430||1i0|1mc|o
+Chalet (nom non renseigné)|ch||||||1uf|1de|mo
+Chalet (nom non renseigné)|ch||||||1u7|1bo|mo
+Chalet (nom non renseigné)|ch||||||1to|1ak|mo
+Chalet (nom non renseigné)|ch||||||1ti|1a0|mo
+Kuća za odmor "Nature"|ch|||Cerje Samoborsko 119D|10430||1az|1gd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||29l|1j9|mo

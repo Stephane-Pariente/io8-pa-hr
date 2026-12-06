@@ -1,0 +1,5 @@
+@hr_zlarin|43.5|15.7|hr|Zlarin
+Hotel apartmani Zlarin|ap||||||1k2|11z|o
+Koralj|h||||||1j0|11j|o
+Apartmani Fortuna|ap|||Cipulova 13|22232||1ie|128|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k2|11p|mo

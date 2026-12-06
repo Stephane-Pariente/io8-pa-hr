@@ -1,0 +1,8 @@
+@hr_ludbreg|46.1|16.5|hr|Ludbreg
+#255|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AMALIA UGOSTITELJSTVO d.o.o. Trg Sv. Trojstva 26, 42230 Ludbreg (31/10/2026)
+Amalia (ex Putnik)|h|3|42|Trg Sv. Trojstva 26 42230 Ludbreg|42230|||||255
+Crnković|h|3|15|Petra Zrinskog 9 42230 Ludbreg|42230||15q|wg||255
+Amalia|h|||Trg Svetoga Trojstva 26|42230||15f|wq|o
+Hotel Golf|h||||||1po|267|o
+Hotel Prelog|h|3||Sajmišna ulica 1|40323||1ts|vs|o
+Appartement touristique (nom non renseigné)|ap||||||1y9|2eu|mo

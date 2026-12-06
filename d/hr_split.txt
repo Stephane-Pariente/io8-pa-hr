@@ -1,0 +1,250 @@
+@hr_split|43.2|16.3|hr|Split
+#50|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : WESTGATE TOWER d.o.o. Ulica Domovinskog rata 61A, Split (31/10/2026)
+#68|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAVI SAFIR d.o.o. Supilova 7/A, 10000 Zagreb (31/10/2026)
+#87|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MANAS d.o.o. Barakovićeva 18, 21000 Split (31/10/2026)
+#132|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RETOI d.o.o., Trumbićeva obala 18, Split (31/10/2026)
+#146|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI A d.o.o. Ulica slobode 41, 22000 Dubrava kod Šibenika (31/10/2026)
+#162|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille LJEČILIŠNI ; exploitant : KRUPA d.o.o., Dračevac 11, Split (31/10/2026)
+#163|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRUPA d.o.o. Dračevac 11, 21000 Split (31/10/2026)
+#169|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : POTESTAS d.o.o. Hatzeov perivoj 3, 21000 Split (31/10/2026)
+#183|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VENEFICUS d.o.o. Šibenska 13, 21000 Split (31/10/2026)
+#184|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLITVICE ĐOGAŠ d.o.o. Pod Kosom 40, 21000 Split (31/10/2026)
+#212|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UNIQUE PROPERTY GROUP d.d., Kranjčevićeva 45, Split (31/10/2026)
+#214|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille LJEČILIŠNI ; exploitant : UNIQUE PROPERTY GROUP d.d., Kranjčevićeva 45, Split (31/10/2026)
+#215|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KOBUS d.o.o. Ştinice 12, 21000 Split (31/10/2026)
+#257|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRUŠČICA d.o.o. Mažuranićevo šetalište 1, 21000 Split (31/10/2026)
+#263|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : "MEDITERAN" , Grljevačka 30, Podstrana (31/10/2026)
+#278|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BIMITA COMMERCE d.o.o. Kopilica 8/A, 21000 Split (31/10/2026)
+#296|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : QUATRO COMPANY d.o.o., Makarska ulica 20, Split (31/10/2026)
+#302|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : PJACA ROSA d.o.o., Narodni trg 1, Split (31/10/2026)
+#304|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EURODOM TRGOVINA d.o.o. Lovretska 18, 21000 Split (31/10/2026)
+#312|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRESIDENT d.o.o. Varšavska ulica 13, Zagreb (31/10/2026)
+#328|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MIMOZA d.o.o. Kralja Zvonimira 6, 21000 Split (31/10/2026)
+#377|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ERCON & CO d.o.o., Vrzov Doalc 16, Split (31/10/2026)
+#398|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ONYX d.o.o. Domovinskog rata 61A, Split (31/10/2026)
+#413|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZEN ADRIA d.o.o. Poljička cesta 26E, 21000 Split (31/10/2026)
+#418|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NEOPLASMA d.o.o. Vukovarska 35b, 21000 Split (31/10/2026)
+#420|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŠPINUT d.o.o. Domovinskog rata 49, 21000 Split (31/10/2026)
+#449|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ORDESA d.o.o. Pazdigradska 8, 21000 Split (31/10/2026)
+#450|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : UNIQUE PROPERTY GROUP d.d., Kranjčevićeva 45, Split (31/10/2026)
+#451|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BIBERONS d.o.o. Šibenska 13, Split (31/10/2026)
+#488|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MORSKA ŠIRINA d.o.o. Sustipanski put 44, Split (31/10/2026)
+#490|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CORNUS d.o.o., Split Tršćanska 34, 21000 Split (31/10/2026)
+#567|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PIGMENT d.o.o. Kralja Zvonimira 6, Split (31/10/2026)
+#580|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : SENSA d.o.o., Šetalište Pape Ivana Pavla II 21, Split (31/10/2026)
+#593|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BLU IRIS d.o.o. Put Radoševca 8, 21000 Split (31/10/2026)
+#600|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMARIN d.o.o. Ćirila i Metoda 7, 21000 Split (31/10/2026)
+#604|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : JADREŠKO NEKRETNINE d.o.o., Narodni trg 13, Split (31/10/2026)
+#624|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : CACAO d.o.o. Klovićeva 16B, Split (31/10/2026)
+#634|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SREBRENA VRATA d.o.o. Poljana Kraljice Jelene 5, 21000 Split (31/10/2026)
+#681|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROT - TURIST, d.o.o. Vukovarska 148, 21000 Split (31/10/2026)
+#684|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : GARO TURIZAM d.o.o., Ivankova 25, Stobreč (31/10/2026)
+#687|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : HISTORY d.o.o., Poljana Grgura Ninskog 1, Split (31/10/2026)
+#698|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : A SOLE d.o.o., Ostravska 1, Split (31/10/2026)
+#702|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : KNJIŽARA MORPURGO 1860 d.o.o. Narodni trg 16, Split (31/10/2026)
+#703|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ECCO ING d.o.o. Kralja Zvonimira 65a, 21000 Split (31/10/2026)
+#704|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ECCO ING d.o.o., Kralja Zvonimira 65A, Split (31/10/2026)
+#707|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MODERNA d.o.o., Jerina 4, Split (31/10/2026)
+#715|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OSMIJEH d.o.o. Kuzmanića 3, 21000 Split (31/10/2026)
+#717|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : LINO d.o.o., Put Žnjana 3E, Split (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+AC Hotel by Marriott Split|h|4|214|Ulica Domovinskog rata 61A, Split|||2gz|15x||50
+Amphora|h|4|180|Šetalište Ivana Pavla II br. 51 21000 Split|21000||2bz|1eo||68
+Cornaro Hotel s depandansom|h|5|158|Sinjska ulica 6 21000 Split|21000|||||87
+Atrium|h|5|128|Domovinskog rata 49/a 21000 Split|21000||2gj|150||68
+Ambasador|h|5|100|Trumbićeva obala 18, Split||||||132
+Art|h|4|88|Ulica slobode 41 21000 Split|21000|||||146
+Marvie Hotel|x|4|76|Peričićeva 1, Split|||2c4|17q||162
+Marvie Hotel|h|4|76|Peričićeva 1 21000 Split|21000||2c4|17q||163
+Park|h|5|72|Hatzeov perivoj 3 21000 Split|21000|||||169
+Briig Boutique Hotel|h|4|62|Kaliterna 1 21000 Split|21000||2c6|14p||183
+Cvita|h|4|62|Mihanovićeva 42f 21000 Split|21000|||||184
+Dioklecijan hotel & Residence|h|4|52|Kranjčevićeva 45 21000 Split|21000||2ds|17r||212
+HOTEL Dioklecijan hotel & Residence|x|4|52|Kranjčevićeva 45, Split|||2ds|17r||214
+Mondo (ex Dalmina)|h|4|52|Kopilica 5 21000 Split|21000|||||215
+Corner|h|4|42|Mažuranićevo šetalište 1 21000 Split|21000||2fd|140||257
+Diocletian - Jupiter|h||40|Ilirske akademije 6, Split||||||263
+As|h|3|38|Kopilica 8/A 21000 Split|21000|||||278
+Fermai|h||35|Livanjska 5, Split||||||296
+Santa Lucia|h||34|Narodni trg 1, Split|||2dr|12l||302
+Globo|h|4|33|Lovretska 18 21000 Split|21000||2fm|12t||304
+Palazzo President|h|5|32|Starčevićeva 1, Split||||||312
+Luxe|h|4|30|Kralja Zvonimira 6 21000 Split|21000|||||328
+Hotel Slavija|h|3|25|Buvinina 2, Split|||2dm|12o||377
+Split Inn|h|4|25|4. gardijske brigade 55 21000 Split|21000|||||312
+Boutique hotel Venturo|h|4|24|Braće kaliterna 12, Split||||||398
+Sia (ex Ora)|h|4|24|Poljička 26E 21000 Split|21000|||||413
+Time Boutique hotel|h|4|24|Vukovarska 35b 21000 Split|21000|||||418
+Villa Harmony|h|4|24|Šetalište Petra Preradovića 1a 21000 Split|21000|||||420
+Marmont|h|4|22|Zadarska 13 21000 Split|21000||2dr|128||449
+Marmont|h|4|22|Zadarska 13, Split|||2dr|128||450
+Olivier (ex Fanat)|h|4|22|Pape Ivana Pavla II br.36 21000 Split|21000|||||451
+Sustipan|h|3|20|Sustipanski put 23, Split|||2bv|yl||488
+Consul|h|3|19|Tršćanska 34 21000 Split|21000||2fm|14f||490
+Boutique Hotel Mirari|h|4|15|Dražanac 20 A, Split|||2d0|100||567
+Piazza Heritage Hotel|h||15|Kraj Sv. Marije 1, Split|||2du|12f||580
+Elu Iris|h|3|14|Put Radoševca 8 21000 Split|21000|||||593
+Marul|h|4|14|Ćirila i Metoda 7 21000 Split|21000|||||600
+Palace Suites|h|4|14|Narodni trg 13, Split|||2dv|12j||604
+Central Heritage Hotel|h||12|Kačićeva 3, Split||||||624
+Peristil|h|3|12|Poljana Kraljice Jelene 5 21000 Split|21000||2dk|136||634
+More|h|3|9|Šetalište Pape Ivana Pavla II br. 27 21000 Split|21000|||||681
+Villa Split|h||9|Zadarska 1, Bajamontijeva 5, Split|||2dd|13q||684
+Antique Split|h||8|Poljana Grgura Ninskog 1, Split||||||687
+Horizon - luxury suites|h|4|8|Ulica kralja Zvonimira 14|21000||2d0|14h|o
+19|h||7|Solurat 12, Split||||||698
+Palača Judita|h||7|Narodni trg 4, Split||||||702
+Vestibul Palace|h|4|7|Iza Vestibula 4a 21000 Split|21000||2di|12u||703
+Vestibul Palace|h|4|7|Iza Vestibula 4, Split|||2di|12u||704
+Camera Hotel|h||6|Jerina 4, Split||||||707
+Villa Diana|h|3|6|Kuzmanića 3 21000 Split|21000|||||715
+Cardo|h||5|Dioklecijanova 2, Split||||||717
+101 Dalmatinac Boutique Hostel|ah|||Ulica 114. brigade hrvatske vojske 10|21000||2gu|1b2|o
+AI Hostel|ah|||Trg Hrvatske bratske zajednice 2B|21000||2fg|12r|o
+AMD Infinity Suites|mh|||Jerina 7|21000||2ds|11d|o
+Adriatic Hostel|ah||||||2dl|13f|o
+After dark|ah||||||2eb|11v|o
+Amigo Comfort Apartments|mh|||Matije Ivanića 16|||2fu|187|o
+Apartment Aspalathos|h||||||2cy|15i|o
+Apartment Baric|h|||Vrh Visoke 63|||2fa|1dm|o
+Apartment Bello|h|||Šetalište Bene 14A|21000||2fb|x1|o
+Apartment Lucy Lu|mh|||Reića 1|21000||2do|10w|o
+Apartment Promaja|h|||Tararina 14|21000||2db|13w|o
+Apartment Romantic|mh|||Šetalište Ivana Meštrovića 10a|||2cd|yo|o
+Apartments M|mh|||Put Radoševca 44|21000||2cc|1cm|o
+Apartments West Coast|mh|4|||||2cf|z9|o
+Azur Palace|h|||Kačićeva 2|21000||2ee|12s|o
+B&B Guest House "Be Happy"|mh|||Put Plokita 17/A|21000||2fm|14r|o
+Backpackers|ah||||||2d6|143|o
+Banica apartments & rooms|mh|||Krešimirova ulica 6|21000||2dp|12t|o
+Beach apartment Neira (3F)|h||||||2cj|14l|o
+Bel Residence|h|||Put iza nove bolnice 6|||2cg|18k|o
+Best Western Art Hotel|h|4||Ulica slobode 41|21000||2fu|14r|o
+Boban luxury suites|h|||Ulica Petra Hektorovića 49|||2ca|17b|o
+Booze'n'snooze|ah||||||2dx|12g|o
+Boutique Villa Anna|h||||||2e0|10q|o
+Bruno|mh||||||2dl|119|o
+Butique hotel Bačvice|h||||21000||2ch|14u|o
+Chillax Rooms|h||||||2en|14l|o
+Correct location Split Central Guesthouse|mh||||||2e2|11p|o
+CroParadise Blue Hostel|ah|||Riječka ulica 3|||2ee|13r|o
+CroParadise Green Hostel|ah|||Čulića dvori 31|||2dz|13p|o
+CroParadise Pink Hostel|ah|||Riječka ulica 8|||2ee|13u|o
+Dom željezničara|h||||||2h5|1az|o
+Downtown hostel|ah||||||2dn|12p|o
+Dujam|h|||Velebitska ulica 27|21000||2fr|15w|o
+Elena's rooms|mh||||||2dg|13s|o
+Empire Hostel|ah|||Hrvojeva 6|||2dm|13c|o
+En Route Hostel|ah|||Ulica Matice hrvatske 1|21000||2dp|160|o
+Fiesta siesta|ah||||||2dz|12q|o
+Galeria Valeria Boutique Hotel|mh|||Solurat 3|||2de|115|o
+Golden Gate Rooms|ah||||||2dv|133|o
+Hostel Backpacker's Fairytale|ah|||Istarska ulica 3|||2em|13n|o
+Hostel Dioklecijan Delux|ah|||Papandopulova 11|||2dh|1c1|o
+Hostel Dvor|ah|||Radmilovića ulica 71|21000||2ed|110|o
+Hostel Oasis|ah||||||2cz|17s|o
+Hostel Split Backpackers2|ah|||Pojišanska ulica 18|||2cu|14v|o
+Hotel Adriana|h||||||2do|123|o
+Hotel Cornaro|h|5||Sinjska ulica 6|21000||2e7|12q|o
+Hotel Cvita Split|h|4||Ulica Antuna Mihanovića 42F|21000||2d5|x0|o
+Hotel Mondo|h|4|||21000||2hq|15h|o
+Hotel Olivier|h|||Šetalište pape Ivana Pavla II. 36|||2ca|1e2|o
+Hotel Pax|h|||Put iza nove bolnice 10c|||2cc|19n|o
+Hotel Posh|h|||Spinčićeva 27|21000||2bt|190|o
+Hotel Time|h|||Vukovarska ulica 35b|||2ek|15p|o
+Hurricane Hostel|ah|||Zagrebačka ulica 1A|21000||2e9|138|o
+Inchy Rooms|mh|||Krešimirova ulica 3|||2dq|12s|o
+Judita Palace Heritage Hotel|h|||Narodni trg 4|||2dt|12h|o
+Jupiter & Diocletian|h|4|||||2dl|12s|o
+Jupiter Luxury Hotel|h|4||Grabovčeva širina|21000||2dm|12q|o
+Kastel Bed & breakfast|mh||||||2dk|12k|o
+Kekez Exclusive|h||||||2co|14h|o
+Koralj|mh||||||2el|12x|o
+Malena Palace|h|||Adamova 3|21000||2dp|12q|o
+Mandela Hostel|ah||||||2e7|11i|o
+Mariani Luxury Rooms in Center|mh|||Ulica svetog Petra starog 1|21000||2d6|13s|o
+OT Hostel|ah|||Antuna Branka Šimića 9a|||2df|17q|o
+Old Town Hostel Split|ah|||Dominisova ulica 3|21000||2du|12u|o
+Panorama studios hilltop|ah||||||2e4|107|o
+Patricia & Gemini Luxury Rooms|mh|||Trumbićeva obala 3|||2dk|11h|o
+Radisson Blu Resort Split|h|4||Put Trstenika 19|21000||2c6|1bd|o
+Rooms Lejletul|h|||Marmontova ulica 5|21000||2e1|123|o
+Rooms Marija|h|||Dvornikova 9|21000||2d8|144|o
+Royal Rooms|mh||||||2ds|15t|o
+Rusticana acomodation|mh||||||2dw|11l|o
+Sarella|mh|||Tolstojeva ulica 20|21000||2ef|143|o
+Sia Split|h|||Poljička cesta 26e|21000||2d1|19d|o
+Silver Central Hostel|ah|||Ulica kralja Tomislava 1|||2e5|129|o
+Simple Hostel|ah||||||2d0|14g|o
+Split Old Town / City Square Hostel|ah||||||2dr|12j|o
+Studio Mary|mh||||||2ch|yt|o
+Sunny Split Znjan Apartment|mh||||||2c5|1fq|o
+Supero Luxury Apartment|mh|||Tršćanska ulica 25|21000||2fr|14h|o
+Sweet Spot Hostel|ah|||Poljička cesta 9|21000||2cw|17l|o
+Villa Diocletian|mh|||Šetalište Ivana Meštrovića 13|21000||2cd|y1|o
+Villa Matejuška|mh||||||2dm|11c|o
+Villa Müller Split|h|||Jadranska 5|||2c5|14d|o
+West Coast Apartment|mh||||||2co|100|o
+Wonderful World Hostel|ah|||Radmilovića ulica 27|21000||2e5|11f|o
+Zephyrus|mh|4|||||2dz|118|o
+route|ah||||||2dz|13s|o
+Momentum-apartment|ap||2|Bregovita 8A|21000||2c6|147|mo
+jupiter Apartman|ap||1|Antuna Branka Šimića 72|21000||2d9|19j|mo
+5 minutes walk ART|ap|||Alješijina 19|||2dh|12t|mo
+ACI marina Split|x|4||Uvala Baluni 8 21000 Split|21000||||m|727
+Apartman "Ivan & Toma"|ap||||||2d9|1f4|mo
+Apartman D&N|ap||||21000||2g2|16o|mo
+Apartman FIRULA|ap||||||2bu|17i|mo
+Apartmani Tonkita|ap|||Molizanskih Hrvata 39|||rz|5j2|mo
+Apartment Belina|ap||||||2by|17c|mo
+Apartment Loza|ap||||||2db|142|mo
+Apartment Nika|ap||||||2dt|11b|mo
+Apartment Petar|ap|||Vickotina 13|21000||2db|147|mo
+Apartment Vakter|ap||||||2d4|17r|mo
+Apartment Zara|ap||||||2ft|1bv|mo
+Apartments Fancy old Town|ap|||Ulica svetog Petra starog 16|21000||2d1|143|mo
+Apartments Villa Dube|ap|||Radunica 91|21000||2dc|14i|mo
+Appartement touristique (nom non renseigné)|ap||||||2cb|z1|mo
+Appartement touristique (nom non renseigné)|ap||||||2dy|14l|mo
+Appartement touristique (nom non renseigné)|ap|||Mostarska ulica 22|||2hp|1a5|mo
+Appartement touristique (nom non renseigné)|ap||||||2f1|13e|mo
+Appartement touristique (nom non renseigné)|ap||||||2db|146|mo
+Appartement touristique (nom non renseigné)|ap||||||2dp|130|mo
+Appartement touristique (nom non renseigné)|ap||||||2ej|13q|mo
+Appartement touristique (nom non renseigné)|ap|||Sinovčića ulica 7|||2dx|11h|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Petra Svačića 18|21300||rv|5j5|mo
+Aprtment Duska|ap|||Vrh Lučac 3|||2d9|14m|mo
+Aquamarine|ap||||||2cf|1cy|mo
+As'S|ap||||||2c1|1ev|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2e0|144|mo
+Bel Etage - Luxury Seaview Apartment Dalma|ap|||Put Duilova 47|21000||2cd|1il|mo
+Bijela ruža|ap||||||2g1|18g|mo
+Center Link|ap||||||2ej|13o|mo
+City and Sea Split|ap|||Ulica Antuna Gustava Matoša 32|21000||2f0|105|mo
+Coulored rooms|ap||||||2gl|176|mo
+Ellure luxury suites|ap|4||Bože Peričića 30|||2c0|18c|mo
+Enjoy you|ap||||||2cl|18r|mo
+Grey Apartment Split Croatia|ap|||Ulica Domovinskog rata 29|21000||2g0|14c|mo
+Guesthouse Vialli|ap||||||2f1|10k|mo
+Hôtel (nom non renseigné)|h||||||2dz|12k|mo
+Hôtel (nom non renseigné)|h||||||2ei|11e|mo
+Job apartments|ap||||||2ew|14z|mo
+Karmen's Apartment One|ap|||Barića 7|21000||2dt|112|mo
+Klara Apartment|ap|||Plinarska ulica 12|21000||2eg|11m|mo
+Luxury rooms Pino|ap||||||2bv|18e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2dm|11a|mo
+Maison d'hôtes (nom non renseigné)|mh|4|||||2cg|zh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2fs|1ff|mo
+Mia Apartment|ap||||||2ej|10z|mo
+My Wish Apartments|ap|||Kamenita 20|||2e7|118|mo
+Nina|ap|||Poljička cesta 23|||2cy|184|mo
+Palma Room's|ap|||Poljička cesta 22|||2cv|18e|mo
+Residence with garden ans sea view|ap||||21000||2cy|yn|mo
+Seaview Penthouse|ap||||||s4|5iz|mo
+Split Varos Inn|ap||||||2e6|11n|mo
+Stipan|ap|||Radmilovića ulica 11|||2e5|11j|mo
+Studio App. Bajadera|ap||||||2ed|11i|mo
+Studio apartman|ap|2|||||2e3|10p|mo
+Tri Lava Luxury Living|ap|||Mrčelina 1|21000||2e5|11w|mo
+Villa Spalatina|ap||||||2f8|13l|mo
+apartment Providenca|ap|||kraj Gospe od Soca 8|21000||2e7|11q|mo

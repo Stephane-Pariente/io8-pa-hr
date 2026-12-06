@@ -1,0 +1,5 @@
+@hr_linardici|44.9|14.3|hr|Linardići
+Appartement touristique (nom non renseigné)|ap|||170|||1b6|1ad|mo
+Appartement touristique (nom non renseigné)|ap||||||1bu|1a4|mo
+Villa Helines|ap|||28f|51511||1bm|1an|mo
+Villa Seaside|ch|||28e/1|||1bf|1ao|mo

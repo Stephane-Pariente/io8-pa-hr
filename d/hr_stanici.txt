@@ -1,0 +1,4 @@
+@hr_stanici|43.3|16.6|hr|Stanići
+Mala luka|h|||Mala Luka 6|21310||x0|wi|o
+Ujdur|ap||||||xb|vo|mo
+Villa Ana|ap|||Stara Cesta 3|21310||xn|xj|mo

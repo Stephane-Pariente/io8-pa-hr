@@ -1,0 +1,47 @@
+@hr_novigrad|45.0|13.4|hr|Novigrad
+#21|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AMINESS d.d. Škverska 8, 52466 Novigrad (31/10/2026)
+#47|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AMINESS d.d. Škverska 8, Novigrad (31/10/2026)
+#258|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SIGMA POSLOVODSTVO d.o.o. Rapska 46, 10000 Zagreb (31/10/2026)
+#543|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Obrt za ugostiteljstvo CITTAR, vl.Katjuša Cittar Prolaz Venecije 1, 52466 Novigrad (31/10/2026)
+#557|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ISTRIA LUXE HOTELS d.o.o. Ul. Eugena Kumičića 23 Novigrad (31/10/2026)
+#599|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MAKIN j.d.o.o. Šaini 2A, 52466 Novigrad (31/10/2026)
+#619|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FAMOSE HOTELS d.o.o. Ulica Rivarela 19, Novigrad (31/10/2026)
+#643|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KARPINJAN - SPORT d.o.o. Prolaz Venecija bb, 52466 Novigrad (31/10/2026)
+#730|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIASOL d.o.o. Utješinovićeva 2/IV, 23312 Zagreb (31/10/2026)
+#807|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NEOPOLIS d.o.o. Kastanija bb, 52466 Novigrad (31/10/2026)
+#870|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROSAREX d.o.o. Kastanija bb , 52466 Novigrad (31/10/2026)
+Aminess Maestral (ex Maestral)|h|4|308|Tere bb 52466 Novigrad|52466|||||21
+Aminess Laguna hotel (ex Laguna)|h|3|220|Tere 4 52466 Novigrad|52466|||||47
+Nautica|h|4|42|Sv. Antona 15 52466 Novigrad|52466||2h1|19j||258
+Pansion Emaus|mh|3|23|Ulica Vincenta iz Kastva 8|52466||2hz|19d|o
+Cittar|h|4|16|Prolaz Venecije 1 52466 Novigrad|52466|||||543
+Pallazzo Rainis Hotel & Spa|h|4|16|Kastanija 1 52466 Novigrad|52466|||||557
+Makin|h|3|14|Šaini 2A 52466 Novigrad|52466|||||599
+Rivalmare Boutique Hotel|h|4|13|Ulica Rivarela 19 52466 Novigrad|52466|||||619
+Villa Cittar|h|3|12|Sveti Anton 4 52466 Novigrad|52466|||||643
+Aminess Maestral Hotel|h|4||Terre 2|52466||2fu|1c1|o
+Apartments "Manuel"|ah||||||2g1|1a8|o
+Festino|ah||||||2fz|1a7|o
+Grgic|h|||Don Simonea Sfecicha 2|52466||2i4|1bd|o
+Hotel Laguna|h||||||2fq|1ci|o
+Pinesta|ah||||||2jq|133|o
+Rivalmare|h||||||2ff|19c|o
+Villa Paolia|mh||||||2l6|1ih|o
+Villa Rainis|h||||||2hn|19j|o
+Adriasol|cp|3||Tomislava Baždarića 3 23312 Novigrad|23312||||m|730
+Aminess Maravea Camping Resort (ex Aminess Park Mareda)|cp|4||Ulica Laguna 2 52466 Novigrad|52466||||m|21
+Aminess Planet Camping Sirena (ex Aminess Sirena)|cp|4||Tere 6 52466 Novigrad|52466||||m|21
+Apartment Piko|ap|||Ulica Vergal 11|52466||2ia|1aj|mo
+Apartments ZAKINJA|ap|||Ulica Livada 11|52466||2fw|1ac|mo
+Appartement touristique (nom non renseigné)|ap|||Slavonska 17|||2j0|1ai|mo
+Appartments Lauretta|ap|||Fakinija 5|52466||2kv|1bs|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2g9|1ai|mo
+Chalet (nom non renseigné)|ch||||||2ji|12w|mo
+Chalet (nom non renseigné)|ch||||||2je|13g|mo
+Chalet (nom non renseigné)|ch||||||2j5|146|mo
+Chalet (nom non renseigné)|ch||||||2iy|14y|mo
+Flego Apartments|ap||||||2ia|1ac|mo
+Kastanija|cp|3||Kastanija bb 52466 Novigrad|52466||||m|807
+Kuća za odmor|ap||||||2g5|19l|mo
+Nautica (ex Marina Nautica)|x|4||Sv. Antona 15 52466 Novigrad|52466||||m|258
+Pineta|ap|2||Ulica Kastanija 15 52466 Novigrad|52466||151|1jv|m|870

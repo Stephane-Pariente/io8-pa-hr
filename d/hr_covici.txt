@@ -1,0 +1,5 @@
+@hr_covici|44.7|15.1|hr|Čovići
+Apartmani "Mistral"|mh||||||110|19o|o
+Guest House Majsic|mh|||Čovići 108 B|53220||10s|1ik|o
+Gacka Rooms|ap||||||178|1uz|mo
+Miramare Apartman|ap||||||11b|1i6|mo

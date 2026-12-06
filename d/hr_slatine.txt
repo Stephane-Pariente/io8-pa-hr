@@ -1,0 +1,6 @@
+@hr_slatine|43.3|16.2|hr|Slatine
+Beachfront Villa Ciovka|mh||6|Ulica bana Jelačića 46|21224||1kp|yk|o
+Apartment Ojdanić|ap|||Rovci 20|21224||1lv|vf|mo
+Apartments Ružica|ap|||Ulica bana Jelačića 233|21224||1m5|vm|mo
+Apartmán Čiovo|ap||||||1j8|zx|mo
+Villa Sanda|ap||||||1ks|yc|mo

@@ -1,0 +1,7 @@
+@hr_delnice|45.2|14.6|hr|Delnice
+#464|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRALJEVIĆ HOTELI d.o.o., Lujzinska cesta 36, 51300 Delnice (31/10/2026)
+Risnjak|h|4|21|Lujzinska cesta 36 51300 Delnice|51300||1hn|1ip||464
+Apartment Ruzic|mh||||||1ii|1jt|o
+Pansion Lovacki|mh||||||1ia|1i8|o
+Planinski centar Petehovac|h|||1a|51300||1e4|1p1|o
+Sobe Centar|mh||||||1i3|1jg|o

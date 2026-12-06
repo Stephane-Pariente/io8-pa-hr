@@ -1,0 +1,5 @@
+@hr_soline|44.0|14.5|hr|Soline
+#832|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VATES d.o.o. Prezida VI br. 26, 23234 Vir (31/10/2026)
+Guesthouse Ljubica|mh||||||12z|2y6|o
+Apartment Stašić Katarina|ap|||9c|51514||8ur|tw|mo
+Mandarino|cp|4||Verunić b.b. 23287 Soline|23287||131|2tv|m|832

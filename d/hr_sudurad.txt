@@ -1,0 +1,20 @@
+@hr_sudurad|42.6|17.7|hr|Suđurađ
+#372|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRISTIĆ, zajednički ugostiteljski obrt v. Nikolina Kristić Cvitanović, Ivana Kristić Goravica i Matija Kristić Suđurađ 13-1d, 20223 Suđurađ (31/10/2026)
+Božica|h|4|25|Suđurađ 20223 Suđurađ|20223||v8|1nv||372
+Aparments Orica|mh|||Suđurađ 16|20223||uq|1ma|o
+Apartment Mali Skoj|mh|||Suđurađ 13|20223||um|1mf|o
+Apartment Pavlovic|mh|||Suđurađ 25|20223||uq|1m5|o
+Apartment Tonka's Terrace|mh|||Suđurađ|20223||ux|1mn|o
+Apartment Vukorep|mh|||Puhjera 15|20223||uy|1jd|o
+Apartments Emily|mh|||Suđurađ 17|20223||uo|1ma|o
+Coral House|mh|||Između mira bb|20223||uu|1m5|o
+Eco Apartments Kate|mh|||Suđurađ 46|20223||uw|1me|o
+Guest House Daničić|mh|||Puhijera 4|20223||uo|1ls|o
+Guest House Šimunović|mh|||Suđurađ 1b|20223||v7|1no|o
+Holiday Home Kaštio-Šipan|mh|||Suđurađ 63|20223||uv|1lq|o
+Six-Bedroom Holiday Home in Sipan|mh|||Suđurađ|20223||v3|1mt|o
+Villa Anka|mh|||Suđurađ 11|20223||ux|1ml|o
+Villa BoN-Temps SS|mh|||Suđurađ 2|20223||v9|1mz|o
+Villa Ella|mh|||Frajga 23|20223||wf|1hy|o
+Villa Ljubica - Šipan|mh|||Suđurađ 50|20223||uz|1ll|o
+Villa Stella Maris|mh|||Fratija 5|20223||vu|1ki|o

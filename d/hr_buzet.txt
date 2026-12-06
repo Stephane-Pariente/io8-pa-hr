@@ -1,0 +1,13 @@
+@hr_buzet|45.2|13.8|hr|Buzet
+#213|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL FONTANA d.o.o. Trg Fontana 1, Buzet (31/10/2026)
+#437|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille DIFUZNI ; exploitant : VELA VRATA TRAVEL d.o.o., Šetalište Vladimira Gortana 7, Buzet (31/10/2026)
+Fontana|h|3|52|Trg Fontana 1 52420 Buzet|52420|||||213
+Vela Vrata|h||23|Šetalište Vladimira Gortana 7, Buzet|||1l8|1an||437
+ECO Villa Latini|mh|||Savki 17/1|52420||1bi|1vr|o
+Konoba Lovac|mh|||23|52420||2at|1je|o
+Konoba Veli Jože|mh||||||1lk|s4|o
+Apartment Anita|ap||||||1mw|1cx|mo
+Appartement touristique (nom non renseigné)|ap|||Jelovice 31|52420||2as|1j7|mo
+Chalet (nom non renseigné)|ch|4||5/2|||1i4|1j0|mo
+Hôtel (nom non renseigné)|h||||||1ll|19w|mo
+Motel (nom non renseigné)|mo||||||1mi|1b3|mo

@@ -1,0 +1,14 @@
+@hr_strigova|46.3|16.1|hr|Štrigova
+#562|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : Obrt Vinogradarstvo i podrumarstvo, vl. Branimir Jakopić Železna Gora 92, Štrigova (31/10/2026)
+Wine & Boutique Hotel Terbotz|h||16|Železna Gora 113, Štrigova||||||562
+Fijolica|mh|3|3|Grabrovnik 176C|40312||1k8|1os|o
+Brežni cukorek|mh|3|2|Grabrovnik 64|40312||1g5|1js|o
+Rojko|mh||2|Štrigova 133|40312||1i5|1j9|o
+Elizabeta|mh|3|1|Grabrovnik 148|||1i5|1ov|o
+Vincekov muzej|mh||1|Banfi 13|40312||1lz|1ks|o
+Arena|mh|||Grabrovnik 139|40312||1ih|1ni|o
+Kuća za odmor Novak|mh|||Železna Gora 182A|||1hr|1t2|o
+Mađerka|mh|||Robadje 95|||1hk|184|o
+Maison d'hôtes (nom non renseigné)|mh||6|Železna Gora 118|40312||1ct|1o1|mo
+Apartmani Dora|ap|4||Jurovčak|||1j1|1sq|mo
+Villa Addl|ap|||Grabrovnik 166A|40312||1jg|1ox|mo

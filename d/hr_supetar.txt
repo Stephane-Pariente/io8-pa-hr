@@ -1,0 +1,29 @@
+@hr_supetar|43.2|16.4|hr|Supetar
+#78|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC HOTEL MANAGEMENT d.o.o. Ulica kneza Branimira 71E, Zagreb (31/10/2026)
+#125|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SVPETRVS HOTELI d.d. Put Vele Luke 4, 21400 Supetar (31/10/2026)
+#523|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VRILO d.o.o. Porat 39, Postire (31/10/2026)
+Kaktus|h|4|106|Put Vele Luke 4 21400 Supetar|21400|||||125
+Aminess Vival Velaris Resort (ex Aminess Velaris Resort)|h|4|87|Put Vele Luke 10 21400 Supetar|21400|||||78
+Osam|h|4|23|Vlačica 3 21400 Supetar|21400|||||125
+Vrilo|h|4|18|Porat 39 (Postire) 21400 Supetar|21400|||||523
+Boutique Hostel Alegria|h||7|Frane Petrinovića 1|21400||1f1|168|o
+Adriatica|h||||||1f9|14d|o
+Aminess Vival Casa Velaris|h|4|||||1f7|136|o
+Bračka Perla|h||||||1ev|12a|o
+Funky Donkey|ah||||||1ed|18o|o
+Mandić|h||||||1ex|15y|o
+Midea|h||||||1f6|14d|o
+Vila la Perla|mh||||||1f0|14t|o
+Waterman Svpetrvs Resort|h|||Put Vele luke 4|21400||1fo|13t|o
+villa Tatjana|mh||||||1ei|141|o
+Adria Club|x|3|101|Put Vele Luke 4 21400 Supetar|21400||||m|125
+Aminess Vival Casa Velaris (ex Aminess Casa Velaris)|x|3|75|Put Vele Luke 10 21400 Supetar|21400||||m|78
+Apartments Boban|ap|||Ulica doktora Ante Starčevića 7|21400||1ew|137|mo
+Apartments Goran|ap||||||1f8|14x|mo
+Appartement touristique (nom non renseigné)|ap||||||1f2|16k|mo
+Jenny`s House|ap||||||1dm|x7|mo
+Mihály Papp|ap||||||1fr|130|mo
+Rooms Sunce & Apartments Sunce Supetar|ap|||Bana Josipa Jelačića 39|21400||1e9|14q|mo
+Villa Marija|ap|4||Put Vele Luke 4 21400 Supetar|21400||||m|125
+Waterman Beach Village|cp|3||Vrilo 7 21400 Supetar|21400||1ec|19q|m|125
+Waterman Holiday Club - Villa Diana|ap|3||Put Vele Luke 4 21400 Supetar|21400||||m|125

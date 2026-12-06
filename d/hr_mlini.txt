@@ -1,0 +1,33 @@
+@hr_mlini|42.5|18.0|hr|Mlini
+#23|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HUP-ZAGREB d.d. Trg Krešimira Ćosića 9, 10000 Zagreb (31/10/2026)
+Astarea s depandansom Studenac|h|3|307|Šetališe M.Marojice 40 20207 Mlini|20207|||||23
+Mlini s depandansom|h|4|91|Šetalište Marka Marojice 34 20207 Mlini|20207|||||23
+Apartments Ante|mh|||Put bana Josipa Jelačića 31|20207||z8|1iw|o
+Apartments Burin|h||||||wg|1ny|o
+Apartments Svagusa|mh|||Put bana Josipa Jelačića 87|20207||zu|1ie|o
+Benic Apartments|mh|||Popolica 52|20207||zc|1jt|o
+Gordana|h||||||yq|1lx|o
+Hotel Astarea|h||||||xz|1m9|o
+Hotel Astarea II|h||||||xi|1ma|o
+Hotel Mlini|h|4|||||y1|1lh|o
+Hotel Orphee|h||||||uc|1q8|o
+Hotel Sheraton Dubrovnik Riviera|h||||||ya|1ih|o
+Hotel Župa|h||||||yp|1il|o
+Mlini Apartments|h|||Medine 10|||yl|1k4|o
+One Suite|h||||||yp|1hn|o
+Villa Avantgarde|h||||||yv|1i8|o
+Villa Barbara|h||||||xe|1mr|o
+Villa Carmen|h||||||yc|1k5|o
+Villa Lantoni|h||||||y3|1kt|o
+Villa Mirjana|h||||||y8|1kf|o
+Villa Molina|h||||||yo|1m7|o
+Villa Narona|h||||||yb|1mr|o
+Villa New York|h||||||y2|1l4|o
+Villa Nina|h||||||ye|1k3|o
+Villa Palma|h|||Šetalište Marka Marojice 32|20207||y1|1lb|o
+Villa Tupina|h||||||y5|1li|o
+Villa Čakelić|h|||Vrelo 11|20207||yr|1lz|o
+Villas Plat|h||||||ub|1qi|o
+Appartement touristique (nom non renseigné)|ap|||Sv. Luke 5|||ze|1d0|mo
+Papa|ap||||||yq|1jd|mo
+Villa Soline|ch|||Soline 20|20207||w1|1o6|mo

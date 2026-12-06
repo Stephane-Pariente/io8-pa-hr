@@ -1,0 +1,15 @@
+@hr_kampor|44.6|14.6|hr|Kampor
+Apartman Snjezana|mh||5|405|||1hk|th|o
+Apartman Halović|mh|||408|||1hj|te|o
+Apartman Korina|mh|||409|||1hi|th|o
+Apartments Raffaello|mh|||Kampor 414|||1hb|t6|o
+Arba Resort|h|4||Kampor 78|51280||18z|yo|o
+Valamar Carolina|h|4||Kampor 82|||17o|y9|o
+Vesna|mh||||||18b|xy|o
+Villa Kampor|mh|||404|||1hl|tf|o
+Appartement touristique (nom non renseigné)|ap|||Kampor 163|||1cy|zz|mo
+Carmen|ap|||341|||1gb|up|mo
+Dezeljin|ap|||70|||18x|zk|mo
+Villa Kalifront|ap||||||1as|yn|mo
+Villa Lucija|ap||||||18x|vu|mo
+Villa Maja|ap|||318/a|||1fg|u1|mo

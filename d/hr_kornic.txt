@@ -1,0 +1,14 @@
+@hr_kornic|44.9|14.5|hr|Kornić
+Holiday home Lavanda|mh||3|Ulica Na Perić 10|51517||151|ul|o
+Appartement touristique (nom non renseigné)|ap|||Ulica Svetoga Dunata 35|||143|vm|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Partizanski Put 8a|||147|ux|mo
+Chalet (nom non renseigné)|ch|||Ulica Carakajti 2a|||15a|vm|mo
+Chalet (nom non renseigné)|ch|3||Ulica Kampelje 19|||1a9|wo|mo
+Denjak|ap|||Ulica Kamenica 12|||148|vr|mo
+Kuća Paradiso|ch|||Ulica Kampelje|||1a5|wn|mo
+Le Residence Olivette|ch|||Ulica Mekotine 33|||14q|ua|mo
+Lifestyle House|ap|||19|||14c|vc|mo
+Salt & Sand|ch|||Ulica Ledine 4|||13v|w8|mo
+Villa Campiello|ch|5||Ulica Kampelje 12|||1a7|wk|mo
+Villa Hera|ch|||Ulica Murajska 1|||14v|v3|mo
+Villa Ivan|ap||||||14z|ux|mo

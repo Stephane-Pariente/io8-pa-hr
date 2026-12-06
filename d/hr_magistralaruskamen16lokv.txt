@@ -1,0 +1,4 @@
+@hr_magistralaruskamen16lokv|0|0|hr|Magistrala Ruskamen 16 Lokva Rogoznica
+#320|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDAN d.o.o. 9. rujan 1/H, Žminj (31/10/2026)
+Alfa|x|3||Magistrala Ruskamen 16 Lokva Rogoznica|||||m|320
+Beta|x|3||Magistrala Ruskamen 16 Lokva Rogoznica|||||m|320

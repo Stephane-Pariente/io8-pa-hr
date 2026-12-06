@@ -1,0 +1,123 @@
+@hr_tucepi|43.1|16.9|hr|Tučepi
+#16|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNCE HOTELI d.d. Radnička cesta 43, 10000 Zagreb (31/10/2026)
+#84|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : WOT HOTELS ADRIATIC ASSET COMPANY d.o.o. Dračevice 35, 21325 Tučepi (31/10/2026)
+#253|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LAURENTUM d.o.o. Kraj 43, Tučepi (31/10/2026)
+#340|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RATOURS d.o.o. Donji Ratac 24, 21325 Tučepi (31/10/2026)
+#343|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : SUNCE HOTELI d.d., Radnicčka cesta 43, Zagreb (31/10/2026)
+#417|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PETNJIK d.o.o. Slatina 2, 21325 Tučepi (31/10/2026)
+#786|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZONULA d.o.o. Dračevice 31/A, 21325 Tučepi (31/10/2026)
+#912|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TUČEPI d.o.o. Kraj 39a, 21325 Tučepi (31/10/2026)
+Alga|h|4|353|Dračevice 35 21325 Tučepi|21325|||||16
+Neptun s depandansama|h|3|250|Slatina 4 21325 Tučepi|21325|||||16
+Tui Blue Jadran|h|5|161|Slatina 1 21325 Tučepi|21325|||||84
+Laurentum|h|4|43|Kraj 43, Tučepi|||19s|17v||253
+Villa Marija|h|4|29|Donji Ratac 24 21325 Tučepi|21325||19y|17v||340
+Heritage Hotel Kaštelet|h||28|Dračevice 35, Tučepi||||||343
+Tamaris|h|4|24|Slatina 2 21325 Tučepi|21325||1c1|14q||417
+ADA Apartments|mh|||Dračevice 18|21325||1bt|16r|o
+Apartamani BARCA|mh|||Dračevice 9|21325||1c0|16q|o
+Apartements Luna|mh|||Blato 20|21325||1cr|15q|o
+Aparthotel Flora|h|||Dračevice 32|21325||1bf|171|o
+Apartman Dalija|mh|||Blato 28|21325||1cj|160|o
+Apartman Karmen|mh|||Kamena 22B|21325||18a|194|o
+Apartman M&M|mh|||Kamena 42|21325||17p|18t|o
+Apartmani Ana|mh|||Kamena 24C|21325||185|192|o
+Apartmani Blaženka|mh|||Gornji Ratac 1|21325||1b4|179|o
+Apartmani Božena|mh|||Dračevice 20a|21325||1br|16w|o
+Apartmani Fradol|mh|||Kamena 41|21325||17o|18r|o
+Apartmani Kamena Pižolot|mh|||Kamena 28A|21325||17y|18w|o
+Apartmani Katarina|mh|||Blato 18|21325||1co|15o|o
+Apartmani Ljubica|mh|||Dračevice 23|21325||1bp|16t|o
+Apartmani Lončar|mh|||Dračevice 8a|21325||1c0|16p|o
+Apartmani MALI RAJ|mh|||Blato 4|21325||1cu|156|o
+Apartmani Maja|mh|||Gornji Ratac 34|21325||1ab|17n|o
+Apartmani Marjanović|mh|||Podgradac 24|21325||18v|18v|o
+Apartmani Rosemarie|mh|||Ekonomija 1|21325||1bv|173|o
+Apartmani Tučepi Jakić|mh|||Kraj 21|21325||19j|18l|o
+Apartmani Verica|mh|||Blato 9|||1cu|15g|o
+Apartmani Čobrnić|mh|||Dračevice 22|21325||1br|16s|o
+Apartmants Šestić|mh|||Dračevice 52|21325||1bw|16o|o
+Apartment Leticia|mh|||Podgradac 3A|21325||19o|18o|o
+Apartment Lijana Sea View|mh|||Blato 8|||1cu|15f|o
+Apartments ANIMA|mh|||Kamena 22|21325||188|194|o
+Apartments Andjelko|mh|||Dračevice 20|21325||1bs|16u|o
+Apartments Barbara|mh|||Kamena 33|21325||17r|18t|o
+Apartments Delfin|mh|||Kamena 44|21325||17n|18u|o
+Apartments Ivandić|mh|||Kraj 93|21325||197|18h|o
+Apartments Josko Vitlić|mh|||Blato 29|21325||1ck|162|o
+Apartments Kose Mravicic|mh|||Kamena 50|21325||17h|190|o
+Apartments Ksenija|mh|||Kamena 22A|21325||189|192|o
+Apartments Mijačika|mh|||Kraj 19|21325||19j|18h|o
+Apartments Milena|mh|||Dračevice 19|21325||1bs|16s|o
+Apartments Viola|mh|||Ekonomija 16|21325||1b9|17d|o
+Apartments Zovko|mh|||Podgradac 42A|21325||18t|18v|o
+Apartments ŠULENTA|mh|||Ekonomija 1A|21325||1bs|176|o
+Apartmány Balić|h|||Slatina 7|21325||1c5|157|o
+Bluesun Holiday Village Afrodita|h|||Dračevice 33|21325||1b6|16x|o
+Bluesun Hotel Alga|h|||Dračevice 35|21325||1bg|16m|o
+Bluesun Jadran|h|||Slatina 1|21325||1c5|14c|o
+Bluesun Kaštelet|h|||Dračevice 35|21325||1bf|16g|o
+Bluesun Neptun|h|||Slatina 4|21325||1c3|14z|o
+Dalmatina|h||||||1c5|162|o
+Flora|h|4||Dračevice 32 21325 Tučepi|21325|||||786
+Haus Kováć|mh|||Ekonomija 24|21325||1b6|17d|o
+Manly|mh|||Gornji Ratac 26|21325||1ao|17f|o
+Matić|mh|||Gornji Ratac 2|21325||1b4|17f|o
+Penzion AQUA|mh|||Blato 56A|21325||1c4|16y|o
+Principessa apartments|mh|||Blato 66|21325||1c2|172|o
+Sandra Saric|mh|||Gornji Ratac 25|21325||1ap|17e|o
+Seaview Apartmens|mh|||Blato 62|21325||1c0|175|o
+Vila Jurisic|mh|||Kamena 24B|21325||187|198|o
+Vila Maslina|mh|||Blato 59|21325||1c9|171|o
+Vila Roko|mh|||Kamena 6|21325||18j|18m|o
+Villa 3M|mh|||Kamena 52B|21325||17o|18z|o
+Villa ANKA apartments|mh|||Kraj 93|21325||195|18i|o
+Villa Alesa|h|||Dračevice 30|21325||1bi|170|o
+Villa Andrea|h|||Kamena 46|21325||17i|18t|o
+Villa Athina|mh|||Kamena 68|21325||17w|19w|o
+Villa Bili Dvor|mh|||Podgradac 42|21325||18l|18w|o
+Villa BoMaDa|h|||Dračevice 51|21325||1bv|16n|o
+Villa Bogo|mh|||Donji Ratac 21|21325||19x|17o|o
+Villa Borić|mh|||Dračevice 29|21325||1bm|16t|o
+Villa Calluna|mh||||||187|18l|o
+Villa Grozdana|mh|||Kraj 90|21325||196|18d|o
+Villa Ines|mh|||Kamena 60|21325||17c|18x|o
+Villa Jasna|mh|||Kamena 28|21325||17w|18x|o
+Villa Kapulica|mh|||Dračevice 6A|21325||1c5|16j|o
+Villa Katarina|mh|||Blato 60A|21325||1c7|179|o
+Villa Lucia|mh|||Kamena 11|21325||185|18q|o
+Villa Mariza|mh|||Kraj 33|21325||198|18p|o
+Villa Marko|mh|||Kamena 36A|21325||17q|18w|o
+Villa NELA apartments|mh|||Ekonomija 2|21325||1bq|178|o
+Villa Nora|mh|||Gornji Ratac 27|21325||1am|17g|o
+Villa Viden Apartments|mh|||Donji Ratac 12A|21325||1a4|17o|o
+Villa Vinka|h|||Dračevice 12|21325||1bx|16w|o
+Villa Ševelj|mh|||Kamena 25|21325||17x|18r|o
+Visković|mh|||Dračevice 27|21325||1bo|16p|o
+Willa MILA|mh|||Blato 3|21325||1cu|154|o
+Willa NEVENA|mh|||Blato 23|21325||1cm|15s|o
+Willa Rossa|mh|||Kraj 20|21325||19k|18j|o
+Zizi Exclusive Apartments|mh|||Slatina 22|21325||1cp|14z|o
+apartments ADRIAN|mh|||Slatina 6|21325||1ci|15c|o
+apartments JANA|mh|||Kraj 94|21325||194|18k|o
+villa BOUGENVILLA|mh|||Blato 56|21325||1c5|16w|o
+Afrodita|x|4|240|Dračevice 35 21325 Tučepi|21325||||m|16
+Apartmani Gorana|ap|||Ekonomija 7|21325||1bi|178|mo
+Appartement touristique (nom non renseigné)|ap||||||18h|18m|mo
+Emilia Lofts|ap|||Kraj 62|21325||19u|184|mo
+Hôtel (nom non renseigné)|h||||||194|18d|mo
+Hôtel (nom non renseigné)|h||||||1av|17i|mo
+Hôtel (nom non renseigné)|h|||Dračevice 37|21325||1bf|16g|mo
+La Luna Residence|ap|||Kamena 9D|21325||18m|19c|mo
+Lucia Milivoj Šimić|ap|||Kamena 29|21325||17s|18q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Blato 58|21325||1c6|171|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kamena 17|21325||180|18u|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gornji Ratac 32A|21325||1ag|17i|mo
+Patafta Apartmani|ap|||Kamena 9|21325||18h|192|mo
+Tučepi|x|2||predio Lučice 21325 Tučepi|21325||||m|912
+Villa Ban|ap|||Kamena 7C|||188|18o|mo
+Villa Nede|ap|||Kamena 7B|||18a|18o|mo
+Villa PALMA|ap|||Kamena 10|21325||18o|19h|mo
+Villa Perina|ap|||Kamena 11a|21325||187|18p|mo
+Villa Victoria Tucepi|ap|||Kamena 24D|21325||183|192|mo
+Villa roko|ap|||Kraj 5|21325||19r|181|mo

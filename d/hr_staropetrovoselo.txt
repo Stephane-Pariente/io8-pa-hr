@@ -1,0 +1,5 @@
+@hr_staropetrovoselo|45.1|17.2|hr|Staro Petrovo Selo
+Maksimilijan Restoran & Hostel|ah|||Maksimilijana Benkovića 5|35400||184|1fe|o
+Restoran i prenoćište TURIST|mo|||Frankopanska ulica 112A|35420||wd|2g3|o
+Seljačko domaćinstvo "Opođe"|ah||||||1h0|1hr|o
+Slavonski biser|mo||||||177|1dq|o

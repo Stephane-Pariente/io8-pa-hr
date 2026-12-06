@@ -1,0 +1,21 @@
+@hr_porat|43.0|17.0|hr|Porat
+Adriana|h||||||1b8|1h6|o
+Apartmani Perić|mh||||||1d3|1bb|o
+TUI BLUE Adriatic Beach Resort|h||||||1fc|19b|o
+Villa Maslina Olive|mh||||||1hb|177|o
+Apartmani Aida|ap||||||1bc|1h1|mo
+Apartmani Dado|ap||||||1ba|1h0|mo
+Apartmani Darko|ap|||Porat 17|21329||1gl|17a|mo
+Apartmani Jovanović|ap|||Porat 116|||1gm|17x|mo
+Apartmani Marinovac|ap|||Porat 123|21329||1g2|18x|mo
+Apartmani Milisic|ap|||115|||1gn|17w|mo
+Apartmani Nimfa|ap|||Porat 44b|||1gj|181|mo
+Apartmani Reljić|ap||||||1gg|18d|mo
+Apartments Galeb|ap||||||1fu|18x|mo
+Apartments Strandburg|ap||||||1gh|18j|mo
+Apartmány Beti|ap||||||1bg|1hg|mo
+Ivop Apartmani|ap|||Porat 108|||1gp|17p|mo
+Vila Palunko|ap||||||1g3|18w|mo
+Villa Bajna|ap||||||1gr|17n|mo
+Villa Dalmatina|ap||||||1ba|1gy|mo
+Villa Zeljko|ap||||||1gl|17m|mo

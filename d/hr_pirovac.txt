@@ -1,0 +1,21 @@
+@hr_pirovac|43.7|15.5|hr|Pirovac
+#171|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MIRAN PIROVAC d.d. Vladimira Nazora 53, 22000 Šibenik (31/10/2026)
+#839|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARINA PIROVAC d.o.o. Obala Rtine 1a, 22213 Pirovac (31/10/2026)
+Miran|h|3|71|Zagrebačka 37 22213 Pirovac|22213|||||171
+Josip Peran|mh||7|Pirovačka 14|||wg|1di|o
+Apartmani "ANITA"|h|||Mecanovo 5|22213||x2|1a1|o
+Apartmani Erak|mh|||Urem Kapetana|||w2|1cn|o
+Apartments Livaić|mh||||||w5|1cm|o
+Kleine Hexe|h|||Lolic 1|22213||xh|19g|o
+Kristina|mh||||||wq|19e|o
+OPG Banovi dvori|mh||||||vm|1mx|o
+Apartman Sebastian|ap||||||1i8|1p6|mo
+Apartmani Zara|ap||||||wy|19m|mo
+Appartement touristique (nom non renseigné)|ap||||||x0|1c3|mo
+Appartement touristique (nom non renseigné)|ap||||||xc|1b5|mo
+Appartement touristique (nom non renseigné)|ap||||||y0|19x|mo
+Appartement touristique (nom non renseigné)|ap||||||xt|1ag|mo
+Appartement touristique (nom non renseigné)|ap||||||wq|1cj|mo
+Marina Pirovac|x|4||Obala Rtine 1a 22213 Pirovac|22213||||m|839
+Motel (nom non renseigné)|mo||||||wh|1ap|mo
+Niko Dvor|ap|||Banjevci 112|||1h2|18i|mo

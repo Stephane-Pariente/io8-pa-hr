@@ -1,0 +1,8 @@
+@hr_ploce|42.9|17.3|hr|Ploče
+#270|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAVALA d.o.o. Poljička cesta Dočine 67, Duće (31/10/2026)
+#800|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTO KAMP GROT, obrt za ugostiteljstvo i turizam, vl. Ana Zmijarević Zavod 2, Baćine, Ploče (31/10/2026)
+Tolero (ex Bebić)|h|2|40|Kralja Petra Krešimira IV 1 20340 Ploče|20340|||||270
+Marinović|mh||||||1c1|yn|o
+Apartman Tea|ap|||1. svibnja|20340||19h|y3|mo
+Apartment Cvijanovic|ap|||Baćinska jezera 50|||1bw|yo|mo
+Kamp Grot|cp|3||Zavod 2, Baćine 20340 Ploče|20340||||m|800

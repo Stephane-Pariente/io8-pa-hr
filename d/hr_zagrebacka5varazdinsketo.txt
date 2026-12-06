@@ -1,0 +1,5 @@
+@hr_zagrebacka5varazdinsketo|45.0|14.5|hr|Zagrebačka 5 Varaždinske Toplice
+#352|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BERNARDA NOVA d.o.o. Varaždinska 29A Nedeljac (31/10/2026)
+Bernarda|h|4|27|Zagrebačka 5 Varaždinske Toplice|||14c|1ag||352
+Meliores|mh|||Jesenovica 8|||14n|1a4|o
+Rivera Šilo|mh|||9|||15e|1b5|o

@@ -1,0 +1,5 @@
+@hr_vinisce|43.3|15.9|hr|Vinišće
+Apartmani Anđelić|mh|||Smokvina 2|21226||1f9|1mu|o
+Villa Antini Dvori|mh|||Put Kotlaruše 2|21226||1fm|1mm|o
+Apartments Iris|ap|||Bačine Dolac 6|21226||1gj|1nr|mo
+Josipa|ap||||||1fw|1b9|mo

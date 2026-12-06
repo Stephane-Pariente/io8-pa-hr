@@ -1,0 +1,4 @@
+@hr_kumrovec|45.9|15.5|hr|Kumrovec
+Hostel Kumrovec|ah|||Ulica Josipa Broza 9|49295||1d3|1dy|o
+Seoski turizam Masnec|mh||||||1xj|w6|o
+Seoski turizam Trsek|mh||||||1zq|1e7|o

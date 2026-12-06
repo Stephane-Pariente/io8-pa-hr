@@ -1,0 +1,90 @@
+@hr_trogir|43.4|13.8|hr|Trogir
+#240|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADLER EXPORT-IMPORT d.o.o. Majurina 22, 21215 Kaštel Lukšić (31/10/2026)
+#286|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GCH TROGIR HOTEL OPERATION d.o.o. Iblerov trg 10/VII, 10000 Zagreb (31/10/2026)
+#556|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt restoran MONIKA,vl. Jasminka Vranješ Budislavićeva 12, 21220 Trogir (31/10/2026)
+#565|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CALABASAS d.o.o. Lučica 11, 21220 Trogir (31/10/2026)
+#566|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : CALABASAS d.o.o., Lučica 11, Trogir (31/10/2026)
+#589|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : HOTEL TROGIR d.o.o., Put Salduna 3, Trogir (31/10/2026)
+#590|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : 21300 Makarska (31/10/2026)
+#617|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PAŠIKE, obrt za ugostiteljstvo, vl. Alen Štefanac Splitska 4, 21220 Trogir (31/10/2026)
+#618|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : HOTEL PAŠIKE, Splitska 4, Trogir (31/10/2026)
+#639|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TI SABLE d.o.o. Put Dragulina 62/C, Trogir (31/10/2026)
+#640|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : TI SABLE d.o.o., Put Dragulina 62/C, Trogir (31/10/2026)
+#641|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TROGIRSKI DVORI, obrt za ugostiteljstvo, vl.Frano Čaljkušić Kneza Trpimira 245, 21220 Trogir (31/10/2026)
+#660|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ROŠULE SPLIT d.o.o. Obala kralja Zvonimira 13, Split (31/10/2026)
+#665|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CONCORDIA U.O., vl. Ivka Bulum Obala bana Berislavića 22, 21220 Trogir (31/10/2026)
+#699|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Obrt za ugostiteljstvo, trgovinu, građevinarstvo i usluge DALMATINO, vl. Miroslava Vukman Kardinala Alojzija Stepinca 42, 21220 Trogir (31/10/2026)
+#842|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SERVISNI CENTAR TROGIR d.o.o. Put brodograditelja 16, 21220 Trogir (31/10/2026)
+Trogir Palace|h|4|46|Put Gradine 8 21220 Trogir|21220|||||240
+Brown Beach House|h|4|36|Put Gradine 66 21220 Trogir|21220||w6|iz6||286
+Monika|h|4|16|Budislavićeva 12 21220 Trogir|21220||b0l|174||556
+Bifora Heritage Hotel|h|4|15|Lučica 11 21220 Trogir|21220|||||565
+Bifora Heritage Hotel|h|4|15|Lučica 11, Trogir||||||566
+XII Century Heritage Hotel|h||15|Mornarska 23, Trogir||||||589
+XII Century Heritage hotel|h|4|15|Mornarska 23 21220 Trogir|21220|||||590
+Pašike|h|4|13|Splitska 4 21220 Trogir|21220|||||617
+Pašike|h|4|13|Splitska 4, Trogir||||||618
+Tragos|h|3|12|Budislavićeva 3 21220 Trogir|21220|||||639
+Tragos|h||12|Budislavićeva 3, Trogir||||||640
+Trogirski dvori|h|3|12|Kneza Trpimira 245 21220 Trogir|21220|||||641
+Vila Sikaa|h||11|Obala kralja Zvonimira 13, Trogir||||||660
+Concordia|h|2|10|Obala bana Berislavića 22 21220 Trogir|21220||w4|iw4||665
+Bellevue|h|4|7|Kardinala Alojzija Stepinca 42 21220 Trogir|21220|||||699
+Trogir|h|3|6|Sinjska bb 21220 Trogir|21220||vx|ixe||641
+Kuća za odmor Poluš|mh||2|Tina Ujevića 44|21220||vs|ixu|o
+Apartman Curić|ah||||||wb|iw5|o
+Apartman Katarina|mh|||Svetog Lazara 33|||vh|iy0|o
+Apartman Marijana|mh||||||vd|iyo|o
+Apartmani|h||||||vl|iwd|o
+Apartmani Ivan|mh||||||uz|ix8|o
+Apartmani Mito|mh|||Put Brodograditelja 13|||v9|ivy|o
+Apartment Vinco Geic|mh||||||w6|iyg|o
+Apartments Karmen|mh||||||v2|iw3|o
+City Hostel|ah|||Gradska Ulica 27|21220||we|iwu|o
+Domus - Maritima|mh|||Put Cumbrijana 10|21220||vm|iwf|o
+Hostel Marina|ah|||Put Cumbrijana 16|21220||vg|iw6|o
+Hotel Palace|h|||Put Gradine 8|21220||w0|iy8|o
+Hotel Terasa|h||||||we|iwm|o
+Lea|mh|||Put Balana 10|||vq|ix5|o
+Luxury apartments Bonaria;Luxury Apartments Bonaria|mh|||Špira Puovića II 15|21220||ui|iyx|o
+Motel Soline Trogir|mo||||||wp|iv2|o
+Narancin Apartments|mh|||Ulica kardinala Alojzija Stepinca 80A|21220||x4|ivj|o
+Palace Derossi|h||||||wm|iwo|o
+Rooms Roso|h||||||w9|iwl|o
+Rooms Čarija|mh||||||va|iwd|o
+Sikaa|h||||||vw|ix3|o
+St. Peter's Heritage House ****|mh|||Ulica svetog Petra 27|21220||vp|iwz|o
+Studio Apartman Gina|mh|||Svete Ane 7|21220||vv|iyx|o
+Targos|h||||||we|iwm|o
+Trogir Downtown Apartmani|mh|||Ulica kardinala Alojzija Stepinca 80A|21220||x3|ivk|o
+Tudor|mh||||||vv|iwz|o
+Villa Amarina|mh|||Put Salduna I. 48|||u9|j06|o
+Villa Angel|mh|4||Put brodograditelja 9a|21220||va|iw2|o
+Villa Dante|mo|4||Ulica Lučica 14|21220||vm|iwx|o
+Villa Fani - Apartments|mh|||Špira Puovića II 10|21220||uc|iyx|o
+Villa Jadran|mh||||||w2|iyo|o
+Villa Jidro|h|||Kralja Zvonimira 1|21220||vw|ixg|o
+Villa Marino|mh||||||vo|ixc|o
+Villa Marino Fireplace|mh||||||vp|ixc|o
+Apartman Baso|ap|||Put Dragulina 58|21220||x7|iv8|mo
+Apartman King|ap|||Ulica Svetog Ivana Trogirskog 5|21220||xz|ivx|mo
+Apartmani Orlić|ap|||Ulica Josipa Slade 12|||vc|iwm|mo
+Appartement touristique (nom non renseigné)|ap||||||vg|j3i|mo
+Appartement touristique (nom non renseigné)|ap||||||wg|iw9|mo
+Appartement touristique (nom non renseigné)|ap||||||xi|iwb|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||vv|ixg|mo
+Chalet (nom non renseigné)|ch||||||vj|iy4|mo
+Hôtel (nom non renseigné)|h||||||wg|iwr|mo
+Judita|ap|||Put Gradine 72|21220||vs|j3c|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica Ante Starčevića 7|||y5|iz1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica svetog Petra 9|21220||vn|iws|mo
+Marina Trogir|x|2||Put brodograditelja 16 21220 Trogir|21220||||m|842
+Mary|ap|3|||||xv|iwf|mo
+Palace Central Square|ap|||Matije Gupca 16|21220||wh|iwp|mo
+Viki|ap||||||vt|j39|mo
+Vila Carera|ap|||Ulica Josipa Slade 9|||ve|iwo|mo
+Villa Alajbeg|ap|||Ulica Kralja Tomislava 51A|||ud|iy7|mo
+Villa Barun|ap|||Ulica Kralja Tomislava|||u5|iye|mo
+Villa Fontana|ap||||||wb|iwg|mo
+Villa Makala|ap||||||wj|iwl|mo
+Villa Tonina|ap|||Špira Puovića I 1A|||ui|iyc|mo

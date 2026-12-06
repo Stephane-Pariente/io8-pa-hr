@@ -1,0 +1,74 @@
+@hr_rab|44.6|14.6|hr|Rab
+#5|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IMPERIAL RIVIERA d.d. Jurja Barakovića 2, 51280 Rab (31/10/2026)
+#72|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IMPERIAL RIVIERA d.d. Jurja Barakovića 2, Rab (31/10/2026)
+#107|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI RAB d.o.o. Obala kralja Petra Krešimira IV 4, 51280 Rab (31/10/2026)
+#131|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CILIKA d.o.o Šetalište Markantuna Dominisa bb, 51280 Rab (31/10/2026)
+#310|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STAR TURIST d.o.o. Matka Laginje 1, 47000 Karlovac (31/10/2026)
+#322|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARBIANA d.o.o. Ante Starčevića b.b., 34310 Pleternica (31/10/2026)
+#323|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ARBIANA d.o.o., Ante Starčevića b.b., Pleternica (31/10/2026)
+#479|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GRGUR d.o.o. Lopar 463, 51280 Rab (31/10/2026)
+#620|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BARBAT-IMPERIAL d.o.o. Barbat 366, 51280 Rab (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+#740|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Obrt Sandra Španjol-Pandelo, vl. Sanra Španjol-Pandelo, Banjol 497A, Rab (31/10/2026)
+Arba Resort (ex Eva)|h|4|208|Kampor 78, Rab||||||5
+Valamar Padova Hotel (ex Padova)|h|4|175|Banjol 322 51280 Rab|51280|||||72
+Valamar Carolina Hotel & Villas (ex Carolina)|h|4|152|Kampor 82 51280 Rab|51280|||||72
+Imperial Heritage hotel, Valamar Collection (ex Imperial Valamar Collection Hotel)|h|4|136|Šetalište Markantuna de Dominisa 9 51280 Rab|51280|||||5
+International (ex Ros Maris)|h|3|130|Obala kralja Petra Krešimira IV 4 51280 Rab|51280|||||107
+Istra|h|3|101|Šetalište Markantuna Dominisa bb 51280 Rab|51280|||||131
+Arbiana|h|4|30|Obala kralja Petra Krešimira IV br. 12 51280 Rab|51280||170|193||322
+Arbiana|h|4|30|Obala kralja Petra Krešimira IV br. 12, Rab|||170|193||323
+Epario|h|3|20|Lopar 456 a 51280 Rab|51280|||||479
+Vila Hotel Barbat|h|3|13|Barbat 366 51280 Rab|51280|||||620
+Pension Krstaš|mh||12|Supetraska Draga 258|51280||1kz|tf|o
+Apartmani Ilijic|mh|||Banjol 519 a|51280||16e|1d5|o
+Apartmani J&S|mh|||Banjol 642C|51280||15r|1e1|o
+Apartments Casa Barbara|h|||Barbat 273|51280||12p|1jn|o
+B&B Ruzica|h|||Palit 57|||18y|18p|o
+Debelic Apartments|mh|||Banjol 509|51280||16h|1cu|o
+Dudić Lidija|mh|||Palit 247|||1a4|17w|o
+Green Corner|mh|||266|51280||1le|tv|o
+House Gajarda|mh||||||17q|188|o
+House Lolo|mh|||Banjol 512|51280||16b|1cw|o
+Lux|mo||||||ta|2ap|o
+Padova|h|3|||||17f|1al|o
+Pansion Aco|h|||Barbat 457|51280||112|1lj|o
+Tina|mh||||||18x|17g|o
+Villa Blanka|mh|||banjol 305|51280||17x|1b9|o
+Villa Royal|h|||Supetarska Draga 195|51280||1jp|wm|o
+Villa Tamaris|h|3||Palit 285|||19j|16a|o
+apartmani Milak|mh||||||17d|1au|o
+San Marino Resort (ex San Marino)|x|3|466|Lopar 608 51280 Rab|51280||||m|5
+Suha punta|x|2|40|Suha punta bb 51280 Rab|51280||||m|5
+ACI marina Supetarska Draga|x|3||Supetarska Draga, o. Rab 51280 Rab|51280||||m|727
+Apartman Kuparic|ap|||318b|51280||1ff|ua|mo
+Apartman Matea|ap||||||18n|1bq|mo
+Apartmani Tariba|ap|||Banjol 777|||152|1fx|mo
+Apartments "Villa Pende"|ap|||383|51280||16w|1aw|mo
+Apartments Bruna Šubić|ap|||Supetarska Draga 399|51280||1mi|wi|mo
+Apartments Milica Žentil|ch|||Palit 7|51280||18o|1as|mo
+Apartments Mirjana Dumenčić|ap|||Mundanije 188|51280||1d0|16r|mo
+Apartments Pende|ap|||Banjol 465|||16s|1bh|mo
+Apartments Puljic|ap||||||10a|1nl|mo
+Apartnents ALF|ap||||||1fo|u9|mo
+Appartement touristique (nom non renseigné)|ap||||||y7|2dm|mo
+Appartement touristique (nom non renseigné)|ap||||||17o|183|mo
+Appartement touristique (nom non renseigné)|ap|||Banjol 311|||17r|1b4|mo
+Appartment Suzana Percinic|ap|||Banjol 516|51280||16a|1d4|mo
+Arti|ap|3||Banjol 497a, Rab|||||m|740
+Bosiljka|ap|||Banjol 756|51280||15j|1go|mo
+Halović Nikica|ap|||320|51280||1ex|tk|mo
+Hôtel (nom non renseigné)|h|4|||||18q|17y|mo
+Kriker Apartments Rab|ap||||||12g|1l8|mo
+Lando Resort|cp|4||Kampor, Uvala Mel 51280 Rab|51280||||m|310
+Lila|ap|||375|||1lh|s9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ky|tj|mo
+Maria Cristina|ap|||419|51280||1m1|x0|mo
+Perkić (Marjeta / Tina)|ch|||Palit 39|51280||192|18z|mo
+Rector's Villa Rab|ch|||Put kaldanca 9|51280||173|18t|mo
+Rio|ap|||Palit 57|||18x|18q|mo
+Valamar Camping Padova (ex Padova Premium Camping Resort by Valmar)|cp|4||Banjol 496 51280 Rab|51280||||m|5
+Valamar Camping San Marino (ex San Marino Camping Resort by Valamar)|cp|4||Lopar 488 51280 Rab|51280||||m|5
+Vila Maja - Marija Karac|ap|||Barbat 656|||zu|1nq|mo
+Ville Arbia|ap||||||176|1am|mo
+Vivoda|ap|||407|51280||1m9|x3|mo

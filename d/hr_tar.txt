@@ -1,0 +1,11 @@
+@hr_tar|45.1|13.5|hr|Tar
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#402|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CINQUE TERRE d.o.o. Lanterna 14, Tar (31/10/2026)
+Valamar Club Tamaris s depandansama Casa Agava i Casa Palma (ex Valamar Club Tamaris)|h|4|421|Ul. Lanterna 6, Vabriga 52465 Tar|52465|||||7
+Hotel Delfin Lanterna (ex Imperial)|h|4|24|Lanterna 14, Tar||||||402
+Solaris Camping Resort (ex Solaris)|x|3|140|Solaris 1 52465 Tar|52465||||m|7
+Appartement touristique (nom non renseigné)|ap|||Istarska ulica 47|||1k6|yp|mo
+Green Experience by Interhome|ch|||Stancija Markovica 2|52465||1j0|10w|mo
+Solaris Camping by Valamar (skraćeno: Solaris Camping Resort)|cp|3||Ulica Solaris 1 52465 Tar|52465||||m|7
+Valamar Tamaris Villas (ex Residence Valamar Tamaris)|ap|4||Ulica Lanterna 8 52465 Tar|52465||||m|7
+Villa Bianchera|ch|3|||||1k7|y5|mo

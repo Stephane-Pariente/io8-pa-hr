@@ -1,0 +1,33 @@
+@hr_novivinodolski|45.0|14.6|hr|Novi Vinodolski
+#44|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL LIŠANJ d.d. Zelinska ulica 3, 10000 Zagreb (31/10/2026)
+#57|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NV ADRIA COMPLEX d.o.o. Hrastić 15, Novi Vinodolski (31/10/2026)
+#585|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI NOVI VINODOLSKI j.d.o.o. Ulica kralja Tomislava 14, 51250 Novi Vinodolski (31/10/2026)
+#838|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NAUTICA MARE d.o.o. Planinska 13, 10000 Zagreb (31/10/2026)
+Lišanj s depandansom Horizont|h|4|228|Lišanjska cesta 1 51250 Novi Vinodolski|51250|||||44
+Kvarner Bay|h|4|198|Hrastić 15, Novi Vinodolski||||||57
+Tamaris|h|4|15|Kralja Tomislava 14 51250 Novi Vinodolski|51250|||||585
+Apartment Nensi|mh||||||yo|1j8|o
+Apartment San Marino|mh|||Prisika 9|51250||zi|1iv|o
+Buneta Milivoj Apartment|mh|||Povilska 13|||xc|1mk|o
+Ema|h||||||zo|1f4|o
+G&P Apartments|mh|||Povilska 1|51250||xf|1m4|o
+Hotel Lišanj - Annex|h||||||yl|1hr|o
+Novi Resort "The View" d.o.o.|h|5|||||10z|19w|o
+Pansion Maestral|mh|||Korzo hrvatskih branitelja 45|51250||yt|1i1|o
+Two Palms Apartment|mh|||Ulica Augusta Šenoe 2|||yw|1i7|o
+Villa Kanatal|mh|||Marijana Butkovića 14|||vv|1pk|o
+Villa Rustica|h|||Senjska ulica 5|||xu|1ka|o
+itt lakunk|ah|||Panos 20|||10d|1ec|o
+Vila Jurja|ch||4|56|51250||1bv|1qd|mo
+Skulin|ap||3|Ulica kralja Zvonimira 22|51250||yu|1j4|mo
+Apartman Ankica - Povile|ap||||||wc|1og|mo
+Apartman Elena Mare|ap|||Klančić 10a|51250||ze|1gg|mo
+Appartement touristique (nom non renseigné)|ap||||||sw|1w1|mo
+Appartement touristique (nom non renseigné)|ap|||Krmpotska ulica 8|||zc|1i4|mo
+Appartement touristique (nom non renseigné)|ap||||||yc|1j4|mo
+Danica|ap||||||we|1ow|mo
+Maison d'hôtes (nom non renseigné)|mh||||||y7|1jf|mo
+Marina Novi|x|5||Mel 1b 51250 Novi Vinodolski|51250||||m|838
+Maričić|ap|||Primorska 25|51250||zs|1ev|mo
+Robert Radlowic|ap||||||166|1wo|mo
+Villa Babić|ap|||Gaj 2a|||tg|1wn|mo

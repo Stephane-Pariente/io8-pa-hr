@@ -1,0 +1,3 @@
+@hr_skardin|43.7|15.8|hr|Skardin
+Skradinski buk|h|3|||||x5|y2|o
+Villa Marija|mh||||||x7|y2|o

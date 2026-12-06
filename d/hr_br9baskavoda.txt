@@ -1,0 +1,5 @@
+@hr_br9baskavoda|43.2|16.8|hr|br.9 Baška Voda
+#160|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAREA ALTA d.o.o. Maslinarska 33, Makarska (31/10/2026)
+Family Resort Urania|x|3|77|Kralja Petra Krešimira IV, br.9 Baška Voda|||16e|162|m|160
+Apartmani Ruža 1|ap||||||16r|16c|mo
+Apartmani Ruža 2|ap||||||16s|16g|mo

@@ -1,0 +1,28 @@
+@hr_rabac|44.9|14.0|hr|Rabac
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#30|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MASLINICA d.o.o Rabac bb, 52221 Rabac (31/10/2026)
+#205|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ABC TURIZAM d.o.o. Trnjanska cesta 59, Zagreb (31/10/2026)
+#564|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADORAL d.o.o. Obala maršala Tita 2a, 52221 Rabac (31/10/2026)
+#642|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILLA ANNETTE d.o.o. Raška 24, 52221 Rabac (31/10/2026)
+#694|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NOSTROMO OBRT ZA UGOSTITELJSTVO, vl.Valter Karlović Obala maršala Tita 7, 52221 Rabac (31/10/2026)
+Mimosa Lido Palace (ex Mimosa)|h|4|283|Rabac bb 52221 Rabac|52221|||||30
+Hedera|h|4|276|Rabac bb 52221 Rabac|52221|||||30
+Valamar Sanfior hotel & Casa s depandansom Casa (ex Lanterna)|h|4|242|Rabac bb 52221 Rabac|52221|||||7
+Narcis|h|4|237|Maslinica 3 52221 Rabac|52221||1e5|157||30
+Rabac Sunny Hotel & Residence (ex Allegro Sunny Hotel & Residence)|h|3|180|Sv. Andrije 4 52221 Rabac|52221|||||7
+Miramar Sunny Hotel & Residence (ex Miramar Sunny Plus Hotel & Residence)|h|3|165|Sv. Andrije 1 52221 Rabac|52221|||||7
+Amfora|h|3|54|Rabac bb 52221 Rabac|52221|||||205
+Adoral|h|4|15|Obala maršala Tita 2a 52221 Rabac|52221||1dq|176||564
+Villa Annette|h|4|12|Raška 24 52221 Rabac|52221||1fn|17j||642
+Nostromo|h|3|8|Obala maršala Tita 7 52221 Rabac|52221|||||694
+Girandella Resort, Valamar Collection|h||||||1d3|1au|o
+Marina|h||||||1ci|19m|o
+Mimosa Lido Palace|h||||||1e6|165|o
+Rabac Sunny Hotel & Residence (ex Miramar Sunny Hotel & Residence by Valamar)|ap|3||Sv. Andrije 1 52221 Rabac|52221|||||7
+Riviera Adria|h|||Rabac|52221||1co|18w|o
+Valamar Bellevue|h|4||Ul. Slobode 86|52221||1ds|1bw|o
+Valamar Sanfior|h||||||1ce|1a1|o
+Valamart Bellevue|h||||||1dr|1bl|o
+Valamart Bellevue Reception|h||||||1dv|1bp|o
+Apartments Neva|ap|||Obala Maršala Tita 8|52221||1dk|17q|mo
+Oliva|cp|3||Maslinica 1 52221 Rabac|52221||||m|30

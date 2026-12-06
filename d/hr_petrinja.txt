@@ -1,0 +1,4 @@
+@hr_petrinja|45.2|16.1|hr|Petrinja
+Sobe i apartmani Vadlja|mh||5|Ulica Pavla Štoosa 9|44250||1wg|1fc|o
+Mis|h||||||1ve|1d2|o
+Zelena Dolina|mo||||||19n|1d4|o

@@ -1,0 +1,11 @@
+@hr_zambratija|45.3|13.4|hr|Zambratija
+Hotel Pelegrin - Plava Laguna|h||||||18k|vs|o
+Meliá Coral|h|5||Savudrijska ulica|||18i|vs|o
+Chalet (nom non renseigné)|ch||||||19v|vu|mo
+Chalet (nom non renseigné)|ch||||||1a8|vb|mo
+Chalet (nom non renseigné)|ch||||||19h|wj|mo
+Chalet (nom non renseigné)|ch||||||198|x5|mo
+Chalet (nom non renseigné)|ch||||||1a8|vx|mo
+Chalet (nom non renseigné)|ch||||||1a2|wf|mo
+Marat Residence|ap|||Montenetska ulica 28|52475||1dz|v6|mo
+Reception - Apartments Polynesia - Plava Laguna|ap|||Ulica Katoro 31|||193|x3|mo

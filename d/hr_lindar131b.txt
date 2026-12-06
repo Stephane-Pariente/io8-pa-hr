@@ -1,0 +1,6 @@
+@hr_lindar131b|45.0|13.8|hr|Lindar 131B
+#921|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IN PRINCIPIO SOLIS d.o.o., Vurot (grad Sisak), II. Odvojak 38 (31/10/2026)
+"Poli Luce"|h||||||1pa|1m4|o
+Villa Emanuela|ch|||Most 4c|52333||1iy|1ym|mo
+Villa Helena|ch||||||1ix|1yr|mo
+Vita Mia|cp|3||Pazin, Lindar 131B|||1qi|16l|m|921

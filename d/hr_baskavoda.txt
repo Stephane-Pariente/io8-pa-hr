@@ -1,0 +1,65 @@
+@hr_baskavoda|43.2|16.8|hr|Baška Voda
+#55|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI BAŠKA VODA d.d. Zrinsko Frankopanska 2, 21320 Baška Voda (31/10/2026)
+#168|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TAHOMA d.o.o. Ulica Mate Vladića 33D Veliko Brdo (Grad Makarska) (31/10/2026)
+#181|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRAN d.d., Bana Jelačića 16, Crikvenica (31/10/2026)
+#369|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MATTHAEUS d.o.o. Obala Sv. Nikole 89, 21320 Baška Voda (31/10/2026)
+#400|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PROMAJNA HOTELI d.o.o. Promajna 25/A, 21320 Baška Voda (31/10/2026)
+#462|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KTC-JADRAN d.o.o. Nikole Tesle 18, 48260 Križevci (31/10/2026)
+#506|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PAPAGAJ 2 j.d.o.o. Spiline 18, 21320 Baška Voda (31/10/2026)
+#857|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NOEMIA d.o.o. Radnička cesta 45, 10000 Zagreb (31/10/2026)
+Horizont|h|4|202|Stjepana Radića 2 21320 Baška Voda|21320||16v|15r||55
+Grand Hotel Slavia|h|4|72|Obala sv. Nikole 71 21320 Baška Voda|21320|||||168
+Noemia (ex Gađa)|h|4|63|Stjepana Radića 13 21320 Baška Voda|21320|||||181
+Bacchus|h|4|25|Obala Sv. Nikole 89 21320 Baška Voda|21320||175|15k||369
+Conte|h|4|24|Promajna 25/A 21320 Baška Voda|21320|||||400
+Croatia|h|4|18|Iza Palaca 1 21320 Baška Voda|21320|||||506
+Aparthotel Milenij|h|4||Šetalište kralja Petra Krešimira IV 5|21320||16m|15p|o
+Apartmani Moni|mh||||||z5|1fl|o
+Apartmani Moni|mh|3||Krvavica 20b|21320||zm|1en|o
+Apartmani i Sobe Verdanka Rogosic|mh|||Naputica 45|||193|144|o
+Apartmants Stipic|mh||||||16z|16d|o
+Apartments "Mateo"|mh|||fra Andrije Kačića Miošića 15|||17l|166|o
+Apartments Gavran|mh||||||17k|16s|o
+Apartments Luxury Center|h||||||181|159|o
+Asja Apartments|mh||||||16z|16d|o
+Bistro Berlin|mh||||||z7|1fk|o
+Haus Paula|mh||||||17h|15q|o
+Hotel Dubravka|h||||||18t|13w|o
+Hotel Goran|h||||||18f|150|o
+Hotel Hrvatska|h||||||16n|15z|o
+House Mateljan|mh|3|||||180|15i|o
+Libar Studio Apartments|mh||||||17v|16j|o
+Milenij|h|4||Šetalište Kralja Petra Krešimira IV 21320 Baška Voda|21320|||||462
+Montana|mh|||Krvavica 53|||zb|1ft|o
+Putnik|mh||||||18f|15e|o
+Vila Adrijana|mh|||Put Topića 6|||18b|15s|o
+Vila Marić|h|3|||||191|13c|o
+Villa Anna|mh||||||17t|15o|o
+Villa Bartul|mh||||||1ke|1v7|o
+Villa Kristina|mh||||||16q|15k|o
+Villa Palloma|mh||||||183|161|o
+Villa Rozika|mh||||||17f|15h|o
+Villa Verica|h|4||Šetalište kralja Petra Krešimira IV|21320||16o|15m|o
+Zelic|mh||||||zc|1fv|o
+Villa Martina|ap||10|Krvavica 44|21320||z9|1g4|mo
+Apartmani Šarić|ap|3|5|Naputica 43|21320||18x|14d|mo
+Apartment Ikovac|ap||2|Rogač 53|21320||18u|13j|mo
+Apartman Bruno Leko|ap|||Naputica 23|||18k|14q|mo
+Apartman Medcidovich|ap||||||18t|145|mo
+Apartmani Podest|ap|||Stjepana Radića 5|||176|15v|mo
+Apartment Zara|ap||||||18z|13g|mo
+Apartments Maja|ap|||Obala sv. Nikole 87|||177|15n|mo
+Appartement touristique (nom non renseigné)|ap||||||17j|166|mo
+Appartement touristique (nom non renseigné)|ap||||||187|14t|mo
+Baška Voda apartman|ap|||Fra Andrije Kačića Miošića 34|21320||186|15x|mo
+Fontevita Apartments|ap||||||18p|14i|mo
+Morska Villa|ap|||Obala sv. Nikole 85|||177|15k|mo
+Noemia Apartmani|ap|4||Ikovac 41 21320 Baška Voda|21320||||m|857
+Noemia Resort|ap|4||Dr. Šimuna Sikavice 3 21320 Baška Voda|21320||17a|166|m|857
+Obitelj Beroš apartmani|ap|||Krvavica 94|21320||z0|1fl|mo
+Vida House Pension|ap|3||Stjepana Radića 1|||175|15q|mo
+Villa Mare|ap|||Podluka 27|||18c|14e|mo
+Villa Martina|ap|||Naputica 70a|21320||18z|14g|mo
+Villa Mimoza|ap|3||Stjepana Radića 3|||176|15t|mo
+Zubanovich|ap||||||17q|167|mo
+apartmani radic|ap|||Stjepana Radića 8|||171|15z|mo

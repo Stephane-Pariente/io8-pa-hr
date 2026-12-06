@@ -1,0 +1,9 @@
+@hr_dakovo|45.1|18.3|hr|Đakovo
+#396|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MIMA d.o.o. Nikole Tesle 88, 31400 Đakovo (31/10/2026)
+#505|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BLAŽA, obrt za ugostiteljstvo, građevinarstvo i usluge, vl. Marko Spajić Ante Starčevića 158, 31400 Đakovo (31/10/2026)
+Đakovo|h|3|25|Nikole Tesle 88 31400 Đakovo|31400||1tu|xq||396
+Blaža|h|2|18|Ante Starčevića 158 31400 Đakovo|31400|||||505
+Apartman Dakovo|mh||||||1ne|u2|o
+Pansion Budimir|h|||Ulica Nikole Tesle 90a|||1tz|yd|o
+Appartement touristique (nom non renseigné)|ap||||||1je|uh|mo
+Hôtel (nom non renseigné)|h||||||1mb|vd|mo

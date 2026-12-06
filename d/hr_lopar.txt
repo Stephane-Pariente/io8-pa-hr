@@ -1,0 +1,130 @@
+@hr_lopar|44.7|14.6|hr|Lopar
+#930|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ENVIRODUAL d.o.o. Savska cesta 1A, Zagreb (31/10/2026)
+Ana i Milo Pećarina|mh|||Lopar 276|||10t|106|o
+Apartman Slavica|mh||||||114|zf|o
+Apartmani Skuša|mh||||||128|zg|o
+Apartmani Tomicic|mh|||Lopar 113|||114|z2|o
+Apartmani Vrdoljak|mh|||Lopar 298|||10z|115|o
+Arabela|mh|||Lopar 173|||11w|zv|o
+Borić Josip i Helena|mh|||Lopar 280|||10i|10a|o
+Boričić|mh|||Lopar 159|||114|zr|o
+Duvnjak|mh|||Lopar 204a|||119|zt|o
+Filipaš|mh|||Lopar 164|||11c|zq|o
+Hodalj|mh|||Lopar 280a|||10f|10a|o
+Hotel Lopar|h|||Lopar 606|51281||zg|14r|o
+Hotel Plaža|h|||Lopar 608|51281||z4|14e|o
+Imperial Lopar|h|||Lopar 609|51281||z9|14u|o
+Ivan Matković|mh|||Lopar 220|||10w|zu|o
+Kastell|mh|||Lopar 264|||10k|102|o
+Lino Perić|mh|||Lopar 219|||10x|zz|o
+Lovro|mh|||Lopar 278|||10o|106|o
+Meri|mh|||Lopar 274a|||10o|103|o
+Pansion Dragica|mh|||Lopar 562|||z9|147|o
+Patalić|mh|||Lopar 176|||11v|105|o
+Pension Bellevue|h||||||zm|14l|o
+Pirić|mh|||Lopar 259|||10m|zt|o
+Pičuljan|mh|||Lopar 260|||10m|zv|o
+Rajka|mh|||Lopar 279|||10m|10a|o
+Sahara Hotel|h|||Lopar 610|51281||z8|156|o
+Stolčić|mh|||Lopar 168|||11k|zw|o
+Summer Dream apartments|mh||||||12d|yk|o
+Sunset|mh|||Lopar 166|||11h|zt|o
+Vanessa|mh|||Lopar 261|||10l|zx|o
+VeAn|mh|||Lopar 174|||11v|zz|o
+Vedrić|mh|||Lopar 274|||10q|102|o
+Veli Mel|h|||Lopar 607|51281||z9|14i|o
+Villa Sarah|mh|||Lopar 393a|51281||zs|117|o
+Villa Stančić|mh|||Lopar 258|||10i|zs|o
+Ćućić|mh|||Lopar 204|||11c|zv|o
+Jandric Apartments|ap||2|Lopar 405|51281||zn|11m|mo
+Andreškić|ap|||Lopar 503a|51281||z0|132|mo
+Anica Matahlija|ap|||Lopar 506|51281||z5|133|mo
+Apartements Magdalena|ap|||Lopar 600|||zo|156|mo
+Apartman Taradi|ap|||Lopar 558a|||z8|13s|mo
+Apartman Terezija Maltar|ap|||Lopar 520|||zc|13f|mo
+Apartmani "Lorena"|ap|||Lopar 491|||yw|12z|mo
+Apartmani "Višnja"|ap|||Lopar 565|||zc|147|mo
+Apartmani Alex|ap|||Lopar 558c|||z8|13w|mo
+Apartmani Andreškić|ap|||Lopar 503|51281||z0|12z|mo
+Apartmani Baja|ap|||Lopar 559|||z7|140|mo
+Apartmani Ester Malić|ap|||Lopar 535|||zl|13b|mo
+Apartmani Fam. Andreškić|ap|||Lopar 526|||zn|132|mo
+Apartmani Fam. Perić|ap|||Lopar 532|||zs|131|mo
+Apartmani Gero|ap|||Lopar 419|||101|12p|mo
+Apartmani Goran Škapul|ap|||Lopar 470|51281||z2|12l|mo
+Apartmani Ivana Jakuc-Ćućić|ap||||||yv|13w|mo
+Apartmani Jadranka i Ante Škarić|ap|||Lopar 553|||yy|149|mo
+Apartmani Jerić|ap|||Lopar 557|||yz|140|mo
+Apartmani Jerić Klara & Darko|ap|||Lopar 475|||yy|12k|mo
+Apartmani Josip Ivče|ap|||Lopar 478|51281||yz|12s|mo
+Apartmani Katja Jerić|ap|||Lopar 552|||yw|145|mo
+Apartmani Kuvač|ap|||Lopar 374|||103|11h|mo
+Apartmani Lucia & Josip Škarić|ap|||Lopar 558|||z4|13t|mo
+Apartmani Mira & Ivan Perić|ap|||Lopar 529|||zx|12y|mo
+Apartmani Nataša Paparić|ap|||Lopar 560|||z4|144|mo
+Apartmani Nena|ap|||Lopar 564|||zb|14a|mo
+Apartmani OK|ap|||Lopar 551|||yw|140|mo
+Apartmani Ostrogović|ap|||Lopar 471|51281||z0|12i|mo
+Apartmani Perić|ap|||Lopar 530|||zu|12z|mo
+Apartmani Poldan|ap|||Lopar 490|||yt|12x|mo
+Apartmani Romeo|ap||||||zz|15f|mo
+Apartmani Roza|ap||||||10h|12f|mo
+Apartmani Sabbioso|ap|||Lopar 548a|||z2|13q|mo
+Apartmani Tome & Dominik Paparić|ap|||Lopar 457|51281||zi|11y|mo
+Apartmani Villa Zora|ap|||Lopar 563a|||za|140|mo
+Apartmani ancy|ap|||Lopar 111|||113|zb|mo
+Apartmani Šanić-Creshendo|ap|||Lopar 554|||yz|145|mo
+Apartmani Škapul|ap|||Lopar 493|51281||yz|12y|mo
+Apartmani Željko Paparić|ap|||Lopar 522|||zh|139|mo
+Apartments Anamarija & Ivan Škapul|ap|||Lopar 470a|51281||z0|12g|mo
+Apartments Anka & Vijeko|ap|||Lopar 409|51281||zp|11p|mo
+Apartments Antonija i Ivo Škapul|ap|||Lopar 469|51281||z3|12k|mo
+Apartments Brigita|ap|||Lopar 525a|||zl|134|mo
+Apartments DADA|ap|||Lopar 375|||106|11i|mo
+Apartments Dania|ap|||Lopar 454|51281||zh|11s|mo
+Apartments Daniela Škarić|ap|||Lopar 449|51281||zk|11p|mo
+Apartments Jug|ap|3||Lopar 416|51281||zv|12k|mo
+Apartments Komadina|ap|||345|51281||10l|12d|mo
+Apartments Leona|ap|||Lopar 543|||z9|13g|mo
+Apartments Rajka Paparić|ap|||Lopar 466|51281||z3|12d|mo
+Appartement touristique (nom non renseigné)|ap|||C 36|||yd|11p|mo
+Appartement touristique (nom non renseigné)|ap|||Lopar 539c|||zc|13x|mo
+Appartement touristique (nom non renseigné)|ap|||Lopar 406|51281||zo|11j|mo
+Appartement touristique (nom non renseigné)|ap|||Lopar 458a|51281||zb|120|mo
+Appartement touristique (nom non renseigné)|ap|||Lopar 371|||105|11l|mo
+Appartement touristique (nom non renseigné)|ap|||360a|51281||10g|12b|mo
+Appartement touristique (nom non renseigné)|ap|||Lopar 479|||yx|12r|mo
+Appartement touristique (nom non renseigné)|ap|||Lopar 549b|||yx|13r|mo
+Appartement touristique (nom non renseigné)|ap|||Lopar 521|||ze|13e|mo
+Appartement touristique (nom non renseigné)|ap||||||zz|12t|mo
+Chalet (nom non renseigné)|ch|||Lopar 522a|||zj|139|mo
+Fam. Andreškić|ap|||Lopar 561|||z1|146|mo
+Franelić|ap|||Lopar 517|||z8|13c|mo
+Hôtel (nom non renseigné)|h||||||zz|15e|mo
+Katica & Šime Paparić|ap|||Lopar 445|51281||zm|11u|mo
+Ljubica & Branko Jerić|ap|||Lopar 555|||yx|143|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 190a|||12o|11a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 33a|||12i|yd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||119|za|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 256|||10h|zn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 198|||11n|103|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 180a|||126|106|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 295|||10k|10l|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 338|||10v|114|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lopar 446|51281||zo|11y|mo
+Marija Malic|ap|||427|51281||10c|12j|mo
+Matahlija|ap|||Lopar 540|||zf|13k|mo
+Mistral|ap|||Lopar 273b|51281||10k|104|mo
+Paparić|ap|||Lopar 533|||zq|133|mo
+Slavica i Petar Šanić|ap|||Lopar 537|||zi|13e|mo
+Vedrić|ap|||Lopar 539|||ze|13l|mo
+Vera Borić|ap|||Lopar 545a|||z1|13c|mo
+Verica & Mirko Paparić|ap|||Lopar 435|||100|12y|mo
+Villa Dubravka|ap|||Lopar 558b|||z5|13x|mo
+Villa Luka|ap|||Lopar 390|||zx|11f|mo
+Villa Mali Raj|ap|||Lopar 502|51281||z1|12x|mo
+Villa Radojka|ap|||Lopar 271|||107|102|mo
+Zidine|cp|2||Lopar 2 51281 Lopar|51281||159|xf|m|930
+Zlatni zalaz|ap|||Supetarska Draga 379|51280||wz|v9|mo
+mare e sabia|ap||||51281||zx|159|mo
+Šanić|ap||||||zb|13a|mo

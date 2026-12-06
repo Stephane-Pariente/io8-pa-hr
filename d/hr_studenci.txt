@@ -1,0 +1,3 @@
+@hr_studenci|0|0|hr|Studenci
+#445|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PROBO d.o.o. Batinići 3, Studenci (31/10/2026)
+Hotel Dom|h|4|22|Put Škole 13, Studenci||||||445

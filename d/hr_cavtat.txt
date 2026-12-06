@@ -1,0 +1,55 @@
+@hr_cavtat|42.4|16.4|hr|Cavtat
+#4|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL CROATIA d.d. Frankopanska 10, 20210 Cavtat (31/10/2026)
+#20|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI CAVTAT d.d. Šetalište Žal 4a, Cavtat (31/10/2026)
+#22|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRANSKI LUKSUZNI HOTELI d.d. Masarykov put 20, 20000 Dubrovnik (31/10/2026)
+#27|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI CAVTAT d.d. Šetalište Žal 4a, 20210 Cavtat (31/10/2026)
+#106|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DUBROVNIK SEA SUN HOTELS d.o.o. Šipčine 2, 20000 Dubrovnik (31/10/2026)
+#583|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt RED CORAL, vl. Ana Burđelez Frana Laureana bb, 20210 Cavtat (31/10/2026)
+#644|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Zajednički ugostiteljski obrt DALMACIJA, vl. Snježana Mandić Trumbićev put 9, 20210 Cavtat (31/10/2026)
+Croatia|h|5|487|Frankopanska 10 20210 Cavtat|20210|||||4
+Remisens Epidaurus (ex Iberostar Epidaurus)|h|3|312|Šetalište Žal 4a, Cavtat||||||20
+Remisens Hotel Albatros (ex Iberostar Albatros)|h|4|306|Put Oboda 1 20210 Cavtat|20210|||||27
+Cavtat (ex Iberostar Cavtat)|h|4|130|Put Tihe 8 20210 Cavtat|20210|||||106
+Supetar|h|5|16|Obala dr. Ante Starčevića 27 20210 Cavtat|20210||7le|17g||22
+Seventh|h|4|15|Frana Laureana bb 20210 Cavtat|20210|||||583
+Villa Pattiera|h|4|12|Trumbićev put 9 20210 Cavtat|20210|||||644
+Apartments & Rooms Cina|mh||||||1dv|e1t|o
+Apartments Doris|h||||||1cc|e3e|o
+Brbi|mh||||||1dp|e2e|o
+Castelletto Hotel|h||||||1du|e25|o
+Cozy stone house with lovely view in Cavtat centre|mh|||Prijeko 60|20210||1f0|e0r|o
+Croatia Cvatat|mh||||||1dk|e2b|o
+Hotel Cavtat|h|3|||||1ee|e1y|o
+Hotel Croatia Cavtat|h||||||1dj|dzw|o
+Prijeko, 20210, Cavtat|h|||Prijeko 20210|||1ej|e12|o
+Remisens Albatros|h|4||Od Žala 1|20210||1f8|e36|o
+Stella Maris apartments|h||||||1cd|e37|o
+Villa Karacic|mh|||Iznad Tihe 16|||1e4|e27|o
+Villa Kipre|mh|||Iznad Tihe 18|||1e3|e27|o
+Villa Niki|ah||||||1dm|e2r|o
+Zvrko Apartments|mh|3|||||1ef|e5g|o
+Indigo Cavtat Apartments|ap||2|Ulica Stjepana Radića 17|20210||1cx|e2v|mo
+Apartman Martina|ap||||||1cm|e2w|mo
+Apartments Marlais|ap|||Jurja Klovića 6|||1e7|e20|mo
+Appartement touristique (nom non renseigné)|ap|||30|||1ep|e0w|mo
+Bačan|ap|||Put od Cavtata 15|||1dm|e1z|mo
+Haus Am Meer|ap||||||1dw|e21|mo
+Holiday House Miljanic|ap||||||1eh|e2k|mo
+Indigo Cavtat Aparments Reception|ap|||Antuna Mihanovića 39|20210||1d0|e2x|mo
+Soba|ap||||||1eo|e2q|mo
+Stanovic|ap||||||1e0|e1u|mo
+Sunrise|ap||||||1dx|e1z|mo
+Vacation House Anita|ap|||19|||1fc|e0e|mo
+Vanda Seafront Studio|ap|||Put Tihe 12|||1eh|e24|mo
+Villa Adria Apartments|ap||||||1di|e2m|mo
+Villa Ana|ap||||||1e0|e1w|mo
+Villa Bellevue|ap|||Od Epidaurusa 13|||1fj|e4g|mo
+Villa Filipa|ap|||3|||1f3|e08|mo
+Villa Ista|ap|||12|||1f3|e0l|mo
+Villa Lizza|ap|||12|||1f0|e0m|mo
+Villa Lobe|ap|||26|||1en|e0v|mo
+Villa Magnolia|ap|||28|||1eo|e0v|mo
+Villa Royal|ap||||||1e6|e27|mo
+Villa Schwarz|ap|||Prijeko 12A|||1ek|e0x|mo
+Viola Cavtat Rooms|ap||||||1e4|e3x|mo
+apartment Maria|ap||||||1e4|e27|mo

@@ -1,0 +1,4 @@
+@hr_kostrena|45.2|14.3|hr|Kostrena
+Prenoćište Lucija|h||||||u9|1g0|o
+Apartmani Obradović|ap||4|Ulica Elvira Vrha 20|||tz|1gm|mo
+Strandwohnung Kostrena 2, uvala Žurkovo|ap||2|Ulica Elvira Vrha|||u7|1gd|mo

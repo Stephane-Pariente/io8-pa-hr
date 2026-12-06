@@ -1,0 +1,59 @@
+@hr_medulin|44.7|13.7|hr|Medulin
+#6|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARENA HOSPITALITY GROUP d.d. Smareglina ulica 3, 52100 Pula (31/10/2026)
+#63|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARENA HOSPTALITY GROUP d.d., Smareglina ul. 3, Pula (31/10/2026)
+#330|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MISTRA SUN d.o.o. Stancijeta 11d, 52466 Novigrad (31/10/2026)
+#483|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL KORAL d.o.o. Runjačica 52B, Premantura (31/10/2026)
+#512|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt LIDIJA, vl. Lidija Žmak Brajdine 88, Medulin (31/10/2026)
+#659|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : M & T d.o.o., Pješčana uvala IX ogranak 26, 52203 Medulin (31/10/2026)
+#773|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTOKAMP ISTRA d.o.o. Vinkuran Centar 9, 52203 Medulin (31/10/2026)
+#846|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC YACHT CHARTER d.o.o. Braće Leornadelli 33, 52100 Pula (31/10/2026)
+Park Plaza Belvedere (ex Belvedere)|h|4|427|Osipovica 33 52203 Medulin|52203|||||6
+Holiday (ex Mutila)|h|3|192|Osipovica 32 52203 Medulin|52203|||||6
+TUI blue Medulin|h|4|190|Osipovica 31 52203 Medulin|52203|||||63
+Minerva|h|3|30|Sad 33 52203 Medulin|52203||bno|kz9||330
+Koral|h|3|20|Osipovica 13 52203 Medulin|52203|||||483
+Hilde|h|2|18|Brajdine 88 52203 Medulin|52203|||||512
+Valsabbion|h|4|11|Pješčana uvala IX ogranak 26 52203 Medulin|52203|||||659
+Apartman Perković|mh|||Ližnjanska cesta 35|52203||yt|1vz|o
+Apartment Larst|mh||||||yc|1ti|o
+Apartment medulin 961|mh|||Vrčevan 51|||yi|1v8|o
+Arena Hotel Medulin|h|4||Osipovica 31|52203||vw|1tw|o
+Hotel Arcus|h|||Burle bb|52203||xd|1s1|o
+Hotel Park Plaza Belvedere|h|3|||||v3|1vb|o
+Hotel Restaurant Hilde|h||||||xc|1sm|o
+Laura|h||||||xr|1tt|o
+Palma|mh||||||xf|1sl|o
+Villa 108|mh||||||zl|1sr|o
+Villa Orange|mh||||||zc|1x4|o
+Villa San Rocco|h|||Brajdine 99a|52203||xl|1sd|o
+Villa Velike Stine|mh||||||x8|1u7|o
+Kuca Mila|ap||4|49|52203||ui|1w7|mo
+Apartment Mila|ap||3|42|52203||uk|1w5|mo
+Apartman Natura Medulin|ap|||Fucane 9|52203||wm|1u5|mo
+Apartman valle verde|ap||||||11y|1ck|mo
+Apartmani Anita|ap||||||xb|1so|mo
+Apartmani Benić|ap||||||w3|1ut|mo
+Apartmani CUBE|ap||||||w7|1ua|mo
+Apartment Jan & Enzo|ap||||||w7|1u4|mo
+Apartment Viola 2|ap|||Katikulić bb|52203||yt|1ul|mo
+Apartments Labirint|ap||||||y1|1ty|mo
+Apartments Majda|ap|||Premantura, Munte 84|52203||sq|1o8|mo
+Apartments Viola 1|ap|||Vrčevan 109|52203||yt|1up|mo
+Apartments Zova|ap|||Brajdine 68|52203||xg|1sz|mo
+Appartement touristique (nom non renseigné)|ap||||||vk|1vn|mo
+Appartement touristique (nom non renseigné)|ap||||||u3|1ya|mo
+Arena Grand Kažela Kamp|cp|4||Kapovica 350 52203 Medulin|52203||||m|6
+Arena Medulin Campsite (ex Medulin)|cp|3||Osipovica 30 52203 Medulin|52203||||m|6
+Campsite Piccolo|cp|4||Banjole Indije 102 52203 Medulin|52203||||m|773
+Danya|ch|||Pošesi 189|52100||ud|1vu|mo
+FiMa|ch||||||ud|1vx|mo
+Guesthouse Resan|ap|||Vrčevan 112|52203||z3|1uu|mo
+Medulin|x|2||Osipovica 40 52203 Medulin|52203||||m|846
+Mercedes|ch||||||u9|1vv|mo
+Rigel|ap||||||bkn|kzb|mo
+Villa Antonia|ap||||||w6|1vc|mo
+Villa Cindrić|ap|||Munida 106|52203||yk|1rm|mo
+Villa Fucane Medulin Sea|ap|||Fucane 148|||w5|1uu|mo
+Villa MileManda|ap|||37b|52203||z3|1ea|mo
+Villa Natalija|ap|||Katikulić 82|52203||yr|1uk|mo
+Villa Sole|ch||||||104|1od|mo

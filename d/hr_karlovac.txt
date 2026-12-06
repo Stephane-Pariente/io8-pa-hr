@@ -1,0 +1,19 @@
+@hr_karlovac|45.3|15.3|hr|Karlovac
+#193|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL EUROPA d.o.o. Banija 161, 47000 Karlovac (31/10/2026)
+#262|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MD-047 d.o.o. Ulica Ambroza Vranyczanya 1, 47000 Karlovac (31/10/2026)
+#310|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STAR TURIST d.o.o. Matka Laginje 1, 47000 Karlovac (31/10/2026)
+#516|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SRAKOVČIĆ d.o.o Perivoj Josipa Vrbanića 8, 47000 Karlovac (31/10/2026)
+Europa|h|4|59|Banija 161 47000 Karlovac|47000|||||193
+Carlstadt|h|3|40|Ambroza Vranicanya 1 47000 Karlovac|47000||1hu|1xn||262
+Florian & Godler|h|4|32|Banija 15 47000 Karlovac|47000|||||310
+Korana Srakovčić|h|4|18|Perivoj Josipa Vrbanića 8 47000 Karlovac|47000|||||516
+Apartmani Kuc-Kuc|mh|||Mekušanska cesta 5|47000||1fa|23o|o
+Bed and Breakfast Cindra|mh|||Rakovac 50|47000||1eg|1ze|o
+Hostel Na putu|ah|||Petra Zrinskog 17|47000||1hi|1xk|o
+Hotel Duga Resa|h|||Naselje Curak 6|47250||16g|1hg|o
+Hotel Kadoor|h||||||1h9|1x9|o
+Kod Bakija|h||||||12e|27q|o
+Rooms Ma La|mh|||Sveta Margareta 25a|||1uw|1sq|o
+Sobe Zimmer Rooms Živčić|ap||2|Logorište 3|47000||19j|20t|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Stanka Vraza 3|47000||1jf|1x4|mo
+Hôtel (nom non renseigné)|h|3|||||14a|26n|mo

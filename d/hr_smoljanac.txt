@@ -1,0 +1,14 @@
+@hr_smoljanac|44.8|15.5|hr|Smoljanac
+#767|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SMOLJANAC d.o.o., Smoljanac 67, Smoljanac (31/10/2026)
+Apartment Mikuš|mh||||||133|17b|o
+Appartments Orhideja Smoljanac 60|h||||||10r|100|o
+Guesthouse Bubalo|mh|||Arapov Dol 75|||t8|1d0|o
+House Mirjana|h|||Smoljanac 19|53230||z8|1cn|o
+Apartman Ivan & Iva|ap|||Gornji Vaganac 68|||uw|1ll|mo
+Apartment Filomena|ap|||Smoljanac|53230||12a|11m|mo
+Apartmenti Zafran (House Juliana)|ch|||Smoljanac 88/1|53231||13i|168|mo
+Apartments and Rooms Krizmanic|ap|||Smoljanac 63|53230||12b|11v|mo
+Camping Plitvice|cp|4||Smoljanac 67, Smoljanac|||112|10f|m|767
+Chalet (nom non renseigné)|ch||||||111|10b|mo
+Cherry Hill Loft|ap|||Smoljanac 44/1|53231||130|16y|mo
+Jure|ap|||Smoljanac 78/4|53230||140|14u|mo

@@ -1,0 +1,4 @@
+@hr_grubisnopolje|45.6|16.9|hr|Grubišno Polje
+#371|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL BILOGORA d.o.o. Nikole Šubića Zrinskog 4, 43290 Grubišno Polje (31/10/2026)
+Bilogora|h|3|25|Nikole Šubića Zrinskog 4 43290 Grubišno Polje|43290||sa|240||371
+DadoIra|ap||||||1k4|1b7|mo

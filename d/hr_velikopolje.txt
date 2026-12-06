@@ -1,0 +1,3 @@
+@hr_velikopolje|45.6|15.9|hr|Veliko Polje
+Stella|h|||Maslenička ulica 1|10010||11h|vf|o
+Villa Valentina|mh||||||11k|xl|o

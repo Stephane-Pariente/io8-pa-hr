@@ -1,0 +1,25 @@
+@hr_funtana|45.0|13.4|hr|Funtana
+#3|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAVA LAGUNA d.d. Rade Končara 12, 52440 Poreč (31/10/2026)
+#14|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAISTRA d.d. Obala Vladimira Nazora 6, 52210 Rovinj (31/10/2026)
+#831|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DAVIDOVIĆ d.o.o. Istarska 2A, 52452 Funtana (31/10/2026)
+#876|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MINI KARAVAN SERVIS d.o.o. Bijela uvala 12, 52452 Funtana (31/10/2026)
+Funtana|x|3|228|Valkanela 2 52452 Funtana|52452||1bi|1jz|m|14
+Apartmani "Nena"|ch|||Grgeti 19|52452||1cu|1jl|mo
+Apartmani "Vinka"|ch|||Grgeti 14|52452||1cn|1k0|mo
+Apartmani Alba|ch|||Grgeti 25|52452||1cx|1jf|mo
+Apartmani Budinjas|ch|||Ograde 31|52452||1bf|1m6|mo
+Apartmani Nadja|ch|||Kamearija 12|52452||1bq|1lm|mo
+Chalet (nom non renseigné)|ch|||Grgeti 42|52452||1cs|1js|mo
+Eco Holiday Home Lavanda|ap|||Dalmatinska 17R|||1d7|1p3|mo
+Kovac|ch|||Grgeti 40|52452||1cs|1jt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ribarska 3|52452||1cr|1k0|mo
+Maison d'hôtes (nom non renseigné)|mh|3||Grgeti 56|52452||1cx|1ji|mo
+Mali kamp Funtana|cp|3||Istarska 2A 52452 Funtana|52452||||m|831
+Noa Apartments|ap|||Dalmatinska 16|52452||1cg|1lr|mo
+Polidor (ex Polidor Camping Park)|cp|4||Bijela uvala 12 52452 Funtana|52452||||m|876
+Villa Ampla (Allay Alley Villas Funtana)|ch|||F. Blečića 29A|52452||1cm|1kq|mo
+Villa Copiosa|ch|||F. Blečića|52452||1cm|1kn|mo
+Villa Magnifica (Allay Alley Villas Funtana)|ch|||F. Blečića 29|52452||1cm|1kq|mo
+Villa Venusta|ch|||F. Blečića|52452||1cl|1ko|mo
+Wen|ch|||Istarska 51|52452||1b7|1ly|mo
+Zelena laguna|cp|4||Zelena laguna 24 52452 Funtana|52452||||m|3

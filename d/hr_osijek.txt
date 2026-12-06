@@ -1,0 +1,34 @@
+@hr_osijek|45.4|18.5|hr|Osijek
+#98|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL OSIJEK d.o.o. Šamačka 4, 31000 Osijek (31/10/2026)
+#309|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL CENTRAL d.d. Trg A. Starčevića 6, 31000 Osijek (31/10/2026)
+#439|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROMOS COMMERCE d.o.o. F. Livadića 9, 31000 Osijek (31/10/2026)
+#466|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SREBRO d.o.o Martina Divalta 84, 31000 Osijek (31/10/2026)
+#503|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RIVER SPA d.o.o., Josipa Jurja Strossmayera 337, 31000 Osijek (31/10/2026)
+#535|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HIDRO-M.A.D. d.o.o. Kralja Petra Svačića 12, 31000 Osijek (31/10/2026)
+#568|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HU-BO d.o.o., Sjenjak 49, 31000 Osijek (31/10/2026)
+#673|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARISTON d.o.o. G. Čevapovića 2/a, 31000 Osijek (31/10/2026)
+Osijek|h|4|146|Šamačka 4 31000 Osijek|31000||192|1dy||98
+Central|h|2|32|Trg A. Starčevića 6 31000 Osijek|31000||18v|1cz||309
+Waldinger|h|4|23|Županijska 8 31000 Osijek|31000||183|1cq||439
+Silver|h|3|21|Martina Divalta 84 31000 Osijek|31000||15m|1kl||466
+Zoo|h|4|19|Sjevernodravska obala bb (Tvrđavica) 31000 Osijek|31000|||||503
+Millennium|h|3|17|Kralja Petra Svačića 12 31000 Osijek|31000|||||535
+Boutique hotel Tvrđa|h|4|15|Franjevačka 7 31000 Osijek|31000|||||568
+Vila Ariston|h|3|10|Andrije Kačića Miošića 6 31000 Osijek|31000|||||673
+Apartman Novi Grad|mh|3||Ulica Ivana Zajca 42|31000||16b|1k1|o
+Hotel Drava|h|3||Ulica Ivana Gundulića 25a|||177|1dc|o
+Hotel Millenium|h|3||Ulica kralja Petra Svačića 12|31000||15x|1l2|o
+Maksimilian|mh|||Franjevačka ulica 12|31000||18l|1ir|o
+Perla|ah|||Zrinjevac 9|31000||173|1ec|o
+Prenoćište Lipe|mh||||||15o|1mc|o
+Regina|mh|||Županijska ulica 6|31000||185|1cq|o
+Ritam|h||||||18p|169|o
+Sobe Lišnić|h|||Ulica Josipa Jurja Strossmayera 15|31000||191|1ck|o
+Sobe Novi Grad|mh|2||Baranjska ulica 28|31000||16a|1ll|o
+Strossmayer Bischof|h|||Ulica Josipa Jurja Strossmayera 11|31000||191|1cn|o
+Tufna|ah|||Ulica Franje Kuhača 10|31000||18l|1i1|o
+Villa Ariston|h|||Ulica fra Andrije Kačića Miošića 6|31000||16v|1e8|o
+Zrinjevac|ah||||||170|1ed|o
+Appartement touristique (nom non renseigné)|ap|||Vinkovačka cesta 35|31000||155|1dp|mo
+NFM apartmani|ap||||||17m|1dr|mo
+Rooms Rebolj|ap|||Ulica Josipa Jurja Strossmayera 313|||19p|130|mo

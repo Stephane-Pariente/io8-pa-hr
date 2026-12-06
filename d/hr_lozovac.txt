@@ -1,0 +1,6 @@
+@hr_lozovac|43.6|15.8|hr|Lozovac
+#348|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VRATA KRKE d.o.o. Put Bioca 15/a, 22000 Šibenik (31/10/2026)
+Vrata Krke|h|4|28|Lozovac 2e 22221 Lozovac|22221||1i9|1ag||348
+Agro Tourism Obitelj Kalpić|mh||||||1a3|1ty|o
+Rooms Marija|mh||||||1j8|14v|o
+Apartments Village|ap||1|Ercezi 70|22221||1ml|12s|mo

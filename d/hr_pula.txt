@@ -1,0 +1,105 @@
+@hr_pula|44.7|13.4|hr|Pula
+#6|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARENA HOSPITALITY GROUP d.d. Smareglina ulica 3, 52100 Pula (31/10/2026)
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#70|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : B.M.V. INŽENJERING d.o.o. Zavrtnica 17, 10000 Zagreb (31/10/2026)
+#135|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KERMAS ISTRA d.o.o. Divkovićeva 2C, Pula (31/10/2026)
+#138|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JAVNA USTANOVA NACIONALNI PARK BRIJUNI Brijuni, 52100 Pula (31/10/2026)
+#165|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLETER USLUGE d.o.o. Čerinina 23, Zagreb (31/10/2026)
+#356|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MILAN d.o.o. Stoja 4, Pula (31/10/2026)
+#454|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : THOLOS INVEST d.o.o. Valturska ulica 12, Pula (31/10/2026)
+#504|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL AMFITEATAR d.o.o. Korzo 30, Rijeka (31/10/2026)
+#594|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GALIJA ugostiteljski obrt, vl. Eljver Rača Epulonova 3, 52100 Pula (31/10/2026)
+#613|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VLATEX d.o.o. Put od fortica 98, 52100 Pula (31/10/2026)
+#637|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUNAETERNA, ugostiteljski obrt, vl. Leandro Lekaj Flavijevska ulica 26, Pula (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+#733|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRION APARTHOTEL d.o.o. Puntižela 40, 52100 Pula (31/10/2026)
+#817|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRANJSKI KAMP D.O.O. Runke 52, 52100 Pula (31/10/2026)
+#843|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TEHNOMONT d.o.o. Industrijska 4, 52100 Pula (31/10/2026)
+Park Plaza Histria s depandansom Marina Wing (ex Park Plaza Histria )|h|4|368|Ulica Verudella 17 52100 Pula|52100|||||6
+Grand Hotel Brioni Pula, A Radisson Collection Hotel (ex Hotel Grand Brioni)|h|4|227|Ulica Verudela 16 52100 Pula|52100|||||6
+Park Plaza Arena s dvije depandanse Garden Suit (ex Park)|h|3|188|Verudela 31 52100 Pula|52100|||||6
+Pula|h|3|179|Sisplac 31 52100 Pula|52100||16m|3c6||70
+Monumenti s depandansom|h|5|98|Vallelunga 89, Pula||||||135
+Istra (ex Neptun-Istra)|h|3|96|Veli Brijun 52100 Pula|52100|||||138
+Veli Jože|h|2|74|Bečka 9 52100 Pula|52100||659|s3||165
+Monte Zaro|ah||60|Kovačićeva 8|52100||190|3g6|o
+Milan|h|4|27|Stoja 4 52100 Pula|52100|||||356
+Artena|h|3|21|Valturska ulica 12, Pula||||||454
+Amfiteatar|h|3|18|Amfiteatarska 6 52100 Pula|52100||1bv|3gl||504
+Galija|h|3|14|Epulonova 3 52100 Pula|52100||2j3|92b||594
+Aurora|h|3|13|Put od fortica 98 52100 Pula|52100|||||613
+Scaletta|h|3|12|Flavijevska 26 52100 Pula|52100||1cq|3h8||637
+Adrion Aparthotel|h|4||Puntižela 40 52100 Pula|52100|||||733
+Apartment "Tina"|h|||Jadreski 6|||1az|402|o
+Apartment Sunčica|mh||||||18k|3uh|o
+Apartment beside Arena in center of Pula|mh||||52100||1c0|3hc|o
+Art Hostel Pipištrelo|ah|||Flaciusova 6|52100||1b2|3er|o
+Boutique Hotel Placa|h|||Ribarska 5|51500||2ik|926|o
+Cool Book Hostel|mo|||Valica 12|52100||1fo|3lt|o
+Crazy House Hostel|ah||||||1db|3gp|o
+Hostel Antique|ah|||Anticova ulica 5|52100||1ak|3fv|o
+Hostel Enjoy|ah||||||1be|3ik|o
+Hostel Joyce|ah|||Trg Portarata 3|52100||1as|3g6|o
+Hotel Brioni|h||||||12e|3be|o
+Hotel Park Plaza Arena Pula|h||||||11v|3bc|o
+Hotel Riviera|h|||Splitska ulica 1|52100||1cx|3gq|o
+Jírovcová - Štinjan|mh||||||1j0|398|o
+Lodging room hostel style|ah||||||1bf|3f2|o
+Marasi|mh||||||1qv|3ng|o
+Modo|h||||||18l|379|o
+Omir|h||||||1ay|3gu|o
+Omladinski hostel Pula|ah|||Zaljev Valsaline 4|||15l|3dd|o
+Park Plaza Histria Pula|h||||||11u|3e2|o
+Park Plaza Verudela|h|4|||||11u|3dg|o
+Partizanski Put|mh|||Partizanski Put 208|52100||1li|3jo|o
+Pula Art Hostel|ah|||Marulićeva 41|52100||18k|3gc|o
+Ribarska Koliba Resort|h|||Verudela 3|52100||138|3e3|o
+SKABE - Farmhouse B&B|h|||32a|52100||1qf|48f|o
+Sfinga Verudela|h||||||13r|3dz|o
+Sobe Matea|mh||||||1mt|3h0|o
+Sol Garden Hostel|ah|||Tršćanska ulica 1|52100||1da|3gp|o
+Studio apartman "Iva "|mh||||||199|3tz|o
+Underground Hostel|ah||||||1de|3gm|o
+Villa 109|mh||||||17k|3nr|o
+Villa 116|mh||||||119|3cu|o
+Villa Brandestini|h|||Sergijevaca 45|||1as|3fq|o
+Villa Carla|h|3||Benussijeva 48|||15z|3fi|o
+Villa Nicole|mh|||Šišanska cesta 80c|52100||19h|3q7|o
+vila|h|||De Franceschijeva 24|||157|3h5|o
+Baretini - Studio Lungomare|ap||1|Gortanova 12|52100||17c|3c6|mo
+Greenhill|ap||1|Benčićeva 66|||1eh|3jm|mo
+ACI marina Pomer|x|3||52100 Pula|52100||||m|727
+ACI marina Pula|x|3||Riva 1 52100 Pula|52100||||m|727
+Apartman Elis|ap||||||15i|3h6|mo
+Apartmani Pula Arena|ap|3|||||19p|3od|mo
+Apartment Falu|ap|||Šurida 3|52212||1jh|38f|mo
+Apartments Antons|ap||||||1bi|3f3|mo
+Apartments TONI|ch|3|||||66l|sv|mo
+Apartments Villa Bubi|ap|||Trsine 21|52212||1ij|36r|mo
+Apartments with pool in Pula|ap||||||1lh|3h5|mo
+Appartement touristique (nom non renseigné)|ap||||||1d4|3hu|mo
+Appartement touristique (nom non renseigné)|ap||||||1mg|3ia|mo
+Arena kamp Stoja (ex Stoja)|cp|4||Stoja 37 52100 Pula|52100||||m|6
+Auberge de jeunesse (nom non renseigné)|ah||||||169|3hx|mo
+Brioni Sunny Camping by Valamar (ex Brioni)|cp|2||Puntižela 155 52100 Pula|52100||||m|7
+Chalet (nom non renseigné)|ch||||||1kq|3b3|mo
+Chalet (nom non renseigné)|ch||||||1gg|3f2|mo
+Ferienhaus Pula-Marcana|ap||||||1yg|4b6|mo
+Fortin-Apartments Stinjan|ap|||Fortin 32|52100||1hq|38y|mo
+Funcic Apartments|ap||||||1ju|3dc|mo
+Horizont (ex Horizont-Splendid)|ap|2||Verudella 6b 52100 Pula|52100||||m|6
+Hôtel (nom non renseigné)|h||||||1ju|399|mo
+Hôtel (nom non renseigné)|h|||23|||1kh|3ak|mo
+Kranjski kamp|cp|3||Runke 52 52100 Pula|52100||tm|3zs|m|817
+Maison d'hôtes (nom non renseigné)|mh||||||19m|3ki|mo
+Mar Mar Apartments|ap|||Bečka 1|52100||19a|3e8|mo
+Marina Veruda|x|3||Cesta prekomorskih brigada 12 52100 Pula|52100||||m|843
+Morivo apatrman|ap|||Koparska 44|52100||1cq|3jg|mo
+Park Plaza Verudela (ex Punta Plaza Verudela)|x|3||Ulica Verudela 11 52100 Pula|52100||||m|6
+Splendid (ex Horizont Splendid)|ap|3||Verudela 6b 52100 Pula|52100||||m|6
+Studio 7even|ap||||||16e|3i0|mo
+Sweet Apartment Tony|ap|||Orbanin 65|52100||19o|3nr|mo
+Vea Histria Apartments Pula|ap||||||18c|3l3|mo
+Verudela Beach & Villa Resort (ex Europa)|ap|3||Verudela 11 52100 Pula|52100||||m|6
+Villa Elite|ch||||||1jo|3df|mo
+Villa Iria Bella|ap||||||1y6|4c6|mo

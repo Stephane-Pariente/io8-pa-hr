@@ -1,0 +1,5 @@
+@hr_kuciste|0|0|hr|Kučište
+#820|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OPAČAK PERNA d.o.o. Kučište 183, 20267 Kučište (31/10/2026)
+#864|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMP PALME d.o.o. Kućište, 20000 Dubrovnik (31/10/2026)
+Lavanda|cp|4||Dubravica 34 20267 Kučište|20267||||m|820
+Palme|cp|3||Kučište 45 20267 Kučište|20267||||m|864

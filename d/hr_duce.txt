@@ -1,0 +1,29 @@
+@hr_duce|43.3|16.5|hr|Duće
+#129|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANDRO INTERNACIONAL d.o.o., Trg kralja Tomislava 6, 21310 Omiš (31/10/2026)
+#320|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDAN d.o.o. 9. rujan 1/H, Žminj (31/10/2026)
+#625|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DAMJAN d.o.o. Poljička cesta Golubinka 11a, 21315 Duće (31/10/2026)
+Hotel Plaža|h|4|103|Poljička cesta 79, Luka III, Dugi Rat 21315 Duće|21315|||||129
+Nestos|h|4|31|Poljička cesta - Rogač 47, Duće|||135|18v||320
+Damianii|h|5|12|Poljićka cesta Golubinka 11a 21315 Duće|21315||12w|1ao||625
+Apartmani Stanić|mh|||Luka III 6|||13e|17m|o
+Apartmani TABAK|mh|||Luka I 2|21310||13e|15y|o
+Apartments Rica|mh|||Poljička cesta - Golubinka 7|21310||12w|1ag|o
+Hotel Plaža Duće|h|4||Poljička cesta - Luka 79|21310||13a|17n|o
+Pansion Begić|mh|||Poljička cesta - Rogač 3|21310||13a|17x|o
+Tomislav|mh|||Put stare Duće 37|21310||13d|1c2|o
+Vila Jozo|mh||||||13a|19b|o
+Vila More|mh||||||13c|16c|o
+Vila Zvone|mh||||||13b|16e|o
+Villa Brigita|h|||Rogač II 7|21310||13i|18a|o
+Villa Diana|mh|||Poljička cesta - Luka 36|21310||13a|16q|o
+Villa Tina|mh||||||13h|16r|o
+Apartman Cvitanović|ap||||||15a|101|mo
+Apartman Marko|ap||||21315||14p|13l|mo
+Apartmani Babić|ap||||21314||157|zx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14j|109|mo
+Mira apartment|ap||||||14u|13f|mo
+Vila Toni|ap||||||14d|12k|mo
+Villa Ankora|ap|||Poljička cesta - Glavica 14|21310||12t|1c5|mo
+Villa Leonore|ch|||Glavica II 2c|21310||133|1ce|mo
+Villa Lovrić|ap||||21252||19t|187|mo
+apartmani Šimun|ap||||||16p|xz|mo

@@ -1,0 +1,3 @@
+@hr_grizane|45.1|14.6|hr|Grižane
+Apartments Dijana|ap||3|Grižane 59|51244||sd|wy|mo
+Villa Maja|ap||1|Grižane 76a|51244||t3|w8|mo

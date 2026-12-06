@@ -1,0 +1,19 @@
+@hr_jastrebarsko|45.4|15.4|hr|Jastrebarsko
+#143|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VUČKOVIĆ d.o.o. Kozlikovo 63a, 10450 Jastrebarsko (31/10/2026)
+Princess|h|4|93|Cvetković 85a 10450 Jastrebarsko|10450||1ym|1z0||143
+Kolarić small farm|mh|4|15|Hrastje Plešivičko 24|10450||26f|1qv|o
+Pastuh Pub|mh||9|Franje Tudmana 31|10450||22w|1x6|o
+Španić Winery***|mh||8|Prhoć 35|10450||2bb|286|o
+Guest House Šeperić|mh||3|Trešnjevka 33|10450||20k|1v3|o
+Fairy tale *** - Vacation rentals|mh||2|Vranov Dol 51|10450||2il|1r5|o
+Šumski dvor|mh||||||2hw|1ij|o
+Bajadera|ch||||||1jv|36m|mo
+Chalet (nom non renseigné)|ch||||||33s|14l|mo
+Chalet (nom non renseigné)|ch||||||1jh|35i|mo
+Dorina|ch||||||1jv|36r|mo
+Griotte|ch||||||1k7|36l|mo
+Krašotica|ch||||||1k2|36q|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1r4|3c6|mo
+Napolitanka|ch||||||1jy|36p|mo
+Slatka tajna|ch||||||1jj|36b|mo
+Tortica|ch||||||1k4|36p|mo

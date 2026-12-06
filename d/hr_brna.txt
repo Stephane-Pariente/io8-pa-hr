@@ -1,0 +1,9 @@
+@hr_brna|42.8|16.7|hr|Brna
+Aminess Lume Hotel|h|||Brna 400|20272||sx|17h|o
+Aminess Younique Lume Hotel|h|||Brna 400|20272||sw|17c|o
+Bleus Apartments|h||||||sv|18o|o
+Maison d'hôtes (nom non renseigné)|mh||||||tg|18z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tj|17x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tb|17e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tl|18g|mo
+Maison d'hôtes (nom non renseigné)|mh||||||st|18i|mo

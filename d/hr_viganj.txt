@@ -1,0 +1,19 @@
+@hr_viganj|42.8|16.9|hr|Viganj
+#738|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTO PLETER d.o.o. Bednjanska 2, 10000 Zagreb (31/10/2026)
+#829|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAESTRAL ugostiteljsko trgovački obrt, vl. Slaven Njakara i Luka Cvitanović Viganj bb, Orebić (31/10/2026)
+Apartments Kuća nebeska|mh||||||1fp|1fw|o
+Antony Boy|cp|3||Viganj b.b., Viganj|||1dv|1lu|m|738
+Apartament Sanja|ap||||||1dq|1m5|mo
+Apartmani Vicelić|ap||||||1ee|1kh|mo
+Appartement touristique (nom non renseigné)|ap||||||1ey|1jp|mo
+Appartement touristique (nom non renseigné)|ap||||||1ev|1k8|mo
+Appartement touristique (nom non renseigné)|ap||||||1el|1kp|mo
+Appartement touristique (nom non renseigné)|ap||||||1dw|1l6|mo
+Appartement touristique (nom non renseigné)|ap||||||1e7|1o1|mo
+Appartement touristique (nom non renseigné)|ap||||||1ei|1k1|mo
+Appartement touristique (nom non renseigné)|ap||||||1dk|1qp|mo
+Liberan|cp|2||Viganj 20267 Viganj|20267||1e8|1kl|m|738
+Lira Villa & apartments|ap||||||1dv|1l8|mo
+Maestral|cp|3||Viganj bb 20267 Viganj|20267||||m|829
+Mala Ponta|ap||||||1di|1qs|mo
+Pelješac Apartment - Orsula|ap||||||1e9|1nx|mo

@@ -1,0 +1,19 @@
+@hr_velilosinj|44.3|14.4|hr|Veli Lošinj
+#9|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRANKA HOTELI d.o.o Dražica 1, 51550 Mali Lošinj (31/10/2026)
+#528|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DOLPHINSUITES d.o.o. Slavojna 14, 51551 Veli Lošinj (31/10/2026)
+#664|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : IVANA I PETRA d.o.o., Ulica Josipa Marohnića 8, Zagreb (31/10/2026)
+Vitality Hotel Punta (ex Punta)|h|4|364|Šestavine 17 51551 Veli Lošinj|51551|||||9
+Hotel Dolphin Suites|h|4|17|Slavojna 14 51551 Veli Lošinj|51551|||||528
+Captain's Villa|h||10|Vladimira Nazora 28, Veli Lošinj||||||664
+Delphin Suites|h|||Slavojna 14|||1ow|rw|o
+Family Kastelan|mh|||16|||1oz|ru|o
+Hostel Zlatokrila|ah|||Ulica kaciol 26|51551||1pg|su|o
+Omladinski hostel Veli Lošinj|ah|||Kaciol 4|||1pm|sb|o
+Pansion Veli Losinj|h|||Slavojna 6a|51551||1p0|s2|o
+Apartman Kornu|ap||2||||1ft|yl|mo
+Apartment Letfus|ap|||Ulica Slavojna 8|||1oz|s0|mo
+Apertements Ida|ap|||Kunsil 35a|||1nk|t8|mo
+Betanija|ap||||||1p9|sv|mo
+Mandarina Veli Lošinj|ap|||Ul. Vladimira Nazora 2|51551||1pa|sa|mo
+Trasorka|ap|||37|51551||1h6|12s|mo
+Villa Perla|ch||||||19c|14n|mo

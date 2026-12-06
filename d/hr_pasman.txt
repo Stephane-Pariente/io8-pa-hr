@@ -1,0 +1,9 @@
+@hr_pasman|43.8|15.2|hr|Pašman
+#765|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIA ART d.o.o. Sveti Martin 34D, Neviđane, Pašman (31/10/2026)
+#828|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Obrt turističke usluge LUČINA, vl.Vesna Stagličić, Put Sv.Marije 30, 23262 Pašman (31/10/2026)
+#865|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : 2 DOOR d.o.o. Neviđane 211, 23264 Neviđane (31/10/2026)
+Villa Flaveico|ch|3|3|27|23262||182|1ak|mo
+Apartman Kavala|ap||||||136|1ft|mo
+Camping Nevia|cp|4||Sveti Martin 34D, Neviđane, Pašman|||||m|765
+Lučina|cp|2||Pašman 145 23262 Pašman|23262||||m|828
+Pašman|cp|4||Lučina 155/B 23262 Pašman|23262||||m|865

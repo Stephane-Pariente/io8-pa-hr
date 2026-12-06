@@ -1,0 +1,7 @@
+@hr_sinj|43.5|16.5|hr|Sinj
+#211|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PAMBI TABAK d.o.o. Vrlička 50, 21230 Sinj (31/10/2026)
+Alkar|h|3|52|Vrlička ulica 50 21230 Sinj|21230||1kt|12t||211
+Apartman Ivan|mh|||Bajagić 9|21230||1xb|1bc|o
+Fantazija|mh||||||1j9|15q|o
+Masle|mh||||||1e2|15m|o
+Matanovi dvori|mh||||||1o0|19p|o

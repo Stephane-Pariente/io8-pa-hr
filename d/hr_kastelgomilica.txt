@@ -1,0 +1,8 @@
+@hr_kastelgomilica|43.4|16.2|hr|Kaštel Gomilica
+#810|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARINA KAŠTELA d.o.o. 21213 Kaštel Gomilica (31/10/2026)
+Villa Simbioza|mh||4|Priovo 16|21213||17t|1ia|o
+Nike house|mh|||Zvonimirova 16|21202||1ip|1mf|o
+Apartman Priska|ap|||Priovo 11|21213||17k|1i7|mo
+Appartement touristique (nom non renseigné)|ap||||||16b|1jo|mo
+Kaštela|x|3||21213 Kaštel Gomilica|21213||||m|810
+Maison d'hôtes (nom non renseigné)|mh||||||17c|1lc|mo

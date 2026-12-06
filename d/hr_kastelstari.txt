@@ -1,0 +1,4 @@
+@hr_kastelstari|43.4|16.2|hr|Kaštel Stari
+Apartmeni Ivan|mh||||||164|16f|o
+Kristal|ap|||Cesta pape Ivana Pavla II. 308|21216||188|12m|mo
+Villa ORNAMENTA|ap|||Baranjska ulica 18|21216||174|15z|mo

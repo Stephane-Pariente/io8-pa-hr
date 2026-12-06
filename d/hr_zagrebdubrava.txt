@@ -1,0 +1,5 @@
+@hr_zagrebdubrava|45.7|15.9|hr|Zagreb-Dubrava
+Hotel "Dubrava"|h||||||10u|12u|o
+Vila svetog Ante|mh|||Maunska ulica odvojak 2|||11x|11w|o
+Youthhostel Ravnice|ah||||||x1|104|o
+Maison d'hôtes (nom non renseigné)|mh||||||w7|16q|mo

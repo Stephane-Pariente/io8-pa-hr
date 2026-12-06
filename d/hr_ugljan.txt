@@ -1,0 +1,16 @@
+@hr_ugljan|43.9|14.9|hr|Ugljan
+#771|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NATURA ADRIATICA d.o.o. Put Uvale Suha 1, 23275 Ugljan (31/10/2026)
+#822|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LIOQA MANAGEMENT SERVICES d.o.o. Ulica Josipa Marohnića 1/1, Zagreb (31/10/2026)
+#861|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARINA SIGNUM d.d. Tina Ujevića 1, 23000 Zadar (31/10/2026)
+#879|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : U.T.O. PORAT, vl. Igor Rebac Kapetanovo šetalište 8, 23275 Ugljan (31/10/2026)
+Apartman Stella|mh|||Ulica Gaj 20|23275||1r7|1ke|o
+Ugljan|h|1|||||1sa|1l6|o
+Villa Stari Dvor|h|3|||||1t7|1iy|o
+Apartments KUS Ugljan|ap|||Tratica 50a|||1ra|1mu|mo
+Appartement touristique (nom non renseigné)|ap|||3a|||18x|y9|mo
+Camping Ugljan Resort|cp|4||Put uvale suha 1 23275 Ugljan|23275||1mf|1ki|m|771
+Lioqa Resort|x|4||Put Kralješine 37, Ugljan|||||m|822
+Olive Island Marina|x|3||Otok Ugljan 23275 Ugljan|23275||||m|861
+Porat|cp|2||23275 Ugljan|23275||||m|879
+Vila Oleandar|ap|2|||||1sf|1l7|mo
+Villa Drugidom|ap|||Put Kalješine|||1qo|1e1|mo

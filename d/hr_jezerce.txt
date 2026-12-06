@@ -1,0 +1,31 @@
+@hr_jezerce|44.7|15.5|hr|Jezerce
+Adriana Guesthouse|mh||||||17o|15t|o
+Ana|mh||||||17x|15w|o
+Apartments Brajković|mh||||||1au|11p|o
+Bed & Breakfast Dada House|mh||||||1as|11s|o
+Bed and Breakfest Jannie Rapaic|mh||||||1b1|11a|o
+Ethno House|mh||||||1af|12c|o
+Golden Lake Rooms|mh||||||1b0|11r|o
+Guest House Konak Daic|mh||||||1b0|11l|o
+Guest House Plitvice Villa Verde|mh|||Jezerce 19|||1ar|127|o
+Guest House Slavica|mh||||||1b1|11f|o
+Guest House Wolf|mh||||||1b4|11f|o
+House Boro|mh|||Jezerce 20|53231||1am|125|o
+House Dado|mh||||||1bc|115|o
+House Javorina|mh||||||1ac|124|o
+House Samardzic|mh||||||1b5|11b|o
+Kajfes|mh||||||18n|15d|o
+Lady of the Lake|mh|||Jezerce 23|53230||1aa|125|o
+Lake House|mh||||||17s|15v|o
+Lucijana|mh||||||18l|15c|o
+Marton|mh||||||191|156|o
+Mirić Inn|h|||Jezerce 18|53230||1ao|11t|o
+Nature|mh||||||18b|15z|o
+Plitvice Holiday Lodge|mo|||Jezerce 42a|53231||18b|15w|o
+Plitvice Waterfall|mh||||||193|150|o
+Rada|mh||||||1as|11v|o
+Tomljanovic|mh||||||18b|165|o
+Villa Jezerka|mh||||||1av|11k|o
+Villa Lykos|mh||||||1b2|11k|o
+Višnjić Family House|mh||||||1bc|10u|o
+Rapaic|ch||||||18i|15g|mo

@@ -1,0 +1,7 @@
+@hr_trpanj|42.9|17.1|hr|Trpanj
+#119|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI JADRAN d.d. Jadranska 2, 21330 Gradac (31/10/2026)
+Faraon s depandansom|h|3|115|Put Vila 1 20240 Trpanj|20240|||||119
+Apartments Senko|mh||||||tu|1ce|o
+Faraon|h||||||u3|19t|o
+House Ivandić|mh|||Put Zaborča 26|20240||ub|1bq|o
+Vila Nikol|ap||||||t0|1ds|mo

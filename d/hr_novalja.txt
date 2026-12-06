@@ -1,0 +1,52 @@
+@hr_novalja|44.4|14.6|hr|Novalja
+#82|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRUDENTIA d.o.o. Obala kralja Petra Krešimira IV br. 17, 53291 Novalja (31/10/2026)
+#122|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI ML d.o.o. Škalnica 65, 51217 Klana (31/10/2026)
+#139|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PUNTA LONGA d.o.o. Kruge 46a, 10000 Zagreb (31/10/2026)
+#164|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IN LUX d.o.o. Zavrtnica 17, 10000 Zagreb (31/10/2026)
+#285|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EVENTYVAL d.o.o. Miramarska 24, 10000 Zagreb (31/10/2026)
+#587|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRIME NOVA PARTNERS d.o.o. Obilaznica 42A, Novalja (31/10/2026)
+#649|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CISSA d.o.o. Škopaljska ulica 30, 53291 Novalja (31/10/2026)
+#784|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Dubac, obrt za ugostiteljstvo Javori 0, Varsan, 53291 Novalja (31/10/2026)
+#799|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JOEL HOTEL d.o.o. Jadranski put 17, 53291 Novalja (31/10/2026)
+#819|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LASTURA, obrt za ugostiteljstvo, vl.Josip i Ivan Vidas Murve 4, Dubac, 53291 Novalja (31/10/2026)
+#862|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HADRIA d.o.o. Trg Lože 1, 53291 Novalja (31/10/2026)
+#909|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TERRA PARK d.o.o. Primorska ulica 8, Novalja (31/10/2026)
+#925|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UVALA VILLAGE PAG d.o.o. Ulica Ive Senjanina 12A, Zadar (31/10/2026)
+Liberty S Hotel Resort & Spa s depandansama (ex Liberty Hotel, ex Liburnija)|h|3|162|Lokunje 7 53291 Novalja|53291|||||82
+Olea s depandansom Olea|h|4|112|Burin bok 35 53291 Novalja|53291|||||122
+La Luna Hotel (ex Luna Island Hotel)|h|4|96|Jakišnica 289A 53291 Novalja|53291|||||139
+In Excelsis|h|4|75|Lunjski put 91 53291 Novalja|53291||1af|246||164
+Loža|h|2|37|Trg Loža 1 53291 Novalja|53291|||||285
+Kaneo|h|4|24|Lokunje 8 53291 Novalja|53291|||||285
+Terra Nova (ex Terra)|h|4|15|Slatinska 51 53291 Novalja|53291|||||587
+Villa Mediteran|h||12||||1qe|1jg|o
+Boškinac|h|4|11|Škopaljska ulica 220 53291 Novalja|53291||1bx|2be||649
+Hostel Providenca|ah||||||17j|26q|o
+Joel|h||||||15d|269|o
+Joel s depandansom|h|4||Jadranski put 17 53291 Novalja|53291|||||799
+Liberty Hotel|h|3|||||15v|26k|o
+Mala vila|mh|||Dabovi Stani 11|||1jz|1v1|o
+Obiteljski hotel Pansion Villa Bok|mh||||||16f|28g|o
+Olea|h|||Burin Bok 35|53291||16c|29c|o
+Terra|h|4|||||15i|27o|o
+Villa Margareta Novalja|mh||||||156|27a|o
+Apartmani Lolita|ap||6|Ulica Ivana Gundulića 3|53291||16t|27z|mo
+Apartment Ma&Ra|ap||6|Škuncini Stani Sajužni 2|53291||12b|2as|mo
+Apartmani Antonia|ap|||Ulica kneza Trpimira 14|53291||18u|25v|mo
+Apartmani Ivan|ap|||Samorašnji put 11|53291||18w|250|mo
+Apartmani Marija|ap|||Ulica kneza Branimira 19|53291||18j|25j|mo
+Apartmant Zrce|ap|||Skuncini stani-sajuznj 6 6|||120|2as|mo
+Apartment Cherish|ap||||||16i|27j|mo
+BulaVip Apartment|ap|||Samorašnji put 97|53291||19k|23n|mo
+Chalet (nom non renseigné)|ch||||||1bm|270|mo
+Dubac|cp|2||53291 Novalja|53291||||m|784
+Hôtel (nom non renseigné)|h||||||15w|26d|mo
+Lastura|ap|4||Murve 4, Dubac 53291 Novalja|53291||1nd|1nj|m|819
+Miljan|ap|||Dubrovačka 2|||198|231|mo
+NAVALIS Bay Residence,Stara Novalja|ap|||Put Žanjeve Drage 4B|53291||1c0|291|mo
+Pansion Maria|ch||||||15x|277|mo
+Straško|cp|4||Zeleni put 7 53291 Novalja|53291||||m|862
+Terra Park Phalaris|cp|3||Škuncini Stani - Samorašnji 100, Novalja|||1dt|1xy|m|909
+Vila Ani|ch|||Slatinska Ulica 45|53291||15k|27m|mo
+Vila Palme|ch||||||15l|280|mo
+Youvala Beach Resort|cp|2||Dabovi stani 69, Novalja|||||m|925

@@ -1,0 +1,5 @@
+@hr_cepin|45.4|18.4|hr|Čepin
+#189|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŽITO d.d., Đakoviština 3, Osijek (31/10/2026)
+#395|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ORION, obrt za ugostiteljsku djelatnost , vl. Krešimir Letica i Marko Letica Osječka 167, Čepin (31/10/2026)
+Materra|h|4|61|Ovčara 5, Čepin||||||189
+Zelenkrov|h|4|25|Osječka 167 31431 Čepin|31431||zf|1ii||395

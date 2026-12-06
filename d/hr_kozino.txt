@@ -1,0 +1,11 @@
+@hr_kozino|44.0|15.0|hr|Kožino
+Apartman Senka|ap||||||1bh|1e1|mo
+Apartmani Buljan|ap|||Put svetog Bartula 53|||1at|1fb|mo
+Apartments ISA|ap||||||1bz|1cr|mo
+Appartement touristique (nom non renseigné)|ap||||||1bw|1dt|mo
+Appartement touristique (nom non renseigné)|ap||||||1ap|1eh|mo
+Buljan|ap||||||1b2|1hn|mo
+Lela apartments|ap||||||1a1|1fs|mo
+Villa Luna|ap||||||19n|1g6|mo
+Villa Marnii|ap|||Put Staničke 6|||1cf|1f5|mo
+Villa Zara|ap||||||19n|1gc|mo

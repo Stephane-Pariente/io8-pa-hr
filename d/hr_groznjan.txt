@@ -1,0 +1,8 @@
+@hr_groznjan|45.2|13.6|hr|Grožnjan
+Villa Portole|ch||5||||1e8|1gv|mo
+Appartement Bellevue|ap|||13b|52429||1fa|vx|mo
+Appartements Smile|ap|||Bujska cesta 2|52429||1ee|y8|mo
+Chalet (nom non renseigné)|ch||||||1ho|10o|mo
+Damiani|ap||||||1f2|vl|mo
+Villa Monticello|ap|||59|52429||1d7|1cb|mo
+Villa San Vito|ap|||Park Spinotti-Morteania 2|52429||1du|y3|mo

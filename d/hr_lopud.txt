@@ -1,0 +1,33 @@
+@hr_lopud|42.5|17.8|hr|Lopud
+#67|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANKER GRUPA d.o.o Obala Ivana Kuljevana 51, 20222 Lopud (31/10/2026)
+#629|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KUK GLAVOVIĆ d.o.o. Obala Ivana Kuljevana 20/b, 20222 Lopud (31/10/2026)
+Lafodia|h|4|182|Obala I. Kuljevana 35 20222 Lopud|20222||1fj|11o||67
+Glavović|h|3|12|Obala I. Kuljevana bb 20222 Lopud|20222||1gq|13k||629
+Apartment Tina|mh|||Obala I. Kuljevana 22|20222||1gg|13f|o
+Apartments Ana|mh|||Ulica od polja 2a|20222||1fj|12x|o
+Apartments Cervelin|mh|||Getina ulica 5|20222||1gj|14j|o
+Apartments Mihajlovic|mh|||Narikla 28|20222||1hc|13u|o
+Apartments T&D|mh|||Getina ulica 10|20222||1gm|13t|o
+Guest House Tomić|mh|||Obala I. Kuljevana 49|20222||1fi|129|o
+Guest House Zec|mh|||Ulica od Šunja 1|20222||1fq|13g|o
+Guesthouse Storelli|mh|||Ulica Miha Pracata 18|20222||1g6|14e|o
+Lazure Luxury apartments|h|||Obala Iva Kuljevana|20222||1fk|11c|o
+Lopud 1483|h|||Obala I. Kuljevana 33|20222||1hb|137|o
+Lopud Residence|h|||Obala I. Kuljevana 5|20222||1hf|13q|o
+Pansion Tereza|mh|||Obala I. Kuljevana 46|20222||1fl|12i|o
+Pinos Haus|mh|||Ulica Miha Pracata 6|20222||1g7|13i|o
+Rooms Milena|mh|||Zlatarska 1|20222||1gq|13m|o
+Skipper's Suite|mh|||Obala I. Kuljevana 24|20222||1ge|13g|o
+Villa Aska|mh|||Narikla 28b|20222||1h9|13y|o
+Villa Authentica|mh|||Ulica od Šunja 19a|20222||1fd|14d|o
+Villa Birimiša|mh|||Obala I. Kuljevana 49|20222||1fl|123|o
+Villa Divine|mh|||Getina ulica|20222||1gi|14a|o
+Villa Lola|mh|||Obala I. Kuljevana 27|20222||1g6|137|o
+Villa Lopud|h|||Ulica Skalini 3|20222||1f5|12x|o
+Villa Mandofia|mh|||Ulica Miha Pracata 5a|20222||1g6|13y|o
+Villa Mirjana|mh|||Ulica od polja 5a|20222||1fd|13k|o
+Villa Nisha|mh|||Biskupija 1|20222||1gr|140|o
+Villa Pincevic|mh|||Ulica od Šunja 23|20222||1fb|13z|o
+Villa Vilina|h|||Obala I. Kuljevana 5|20222||1h4|13g|o
+Villa tete Mare|mh|||Ulica Miha Pracata 3|20222||1g8|13f|o
+White House Lopud|h|||Ulica od Šunja 25|20222||1f9|143|o

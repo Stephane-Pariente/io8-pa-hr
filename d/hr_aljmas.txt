@@ -1,0 +1,10 @@
+@hr_aljmas|45.3|18.8|hr|Aljmaš
+Bakina kuća Dalj|mh|||Petra Kovčalije Pere 101|||1g8|1h7|o
+Kuća za odmor Kod Štefa|mh|||Šetalište Josipa Kemenji - Joce 12|||1gn|1hn|o
+Kuća za odmor Pod dudom|mh|||Ulica Mladena Palinkaša 32|31205||1rk|16y|o
+OPG Siniša Petrijevčanin|mh|||Ulica Mladena Palinkaša 20|||1rg|16d|o
+Seljačko domaćinstvo Kod Mare Bure|mh|||Ulica Mladena Palinkaša 25|31205||1rl|16m|o
+Seoski turizam Kod Joze Trskana|mh|||Ulica Mladena Palinkaša 21|31205||1rl|16i|o
+Zeko|mh||||||1rc|15i|o
+Seljačko domaćinstvo Silvana Gostić|ap|||Zlatna ulica 50|||1rf|14e|mo
+Sobe za odmor Vila Katarina|ap|||Ruina Balinac 33|||1rb|1bg|mo

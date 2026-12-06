@@ -1,0 +1,4 @@
+@hr_molve|46.0|16.9|hr|Molve
+Country House Ivančan|mh|3|2|Molve Ledine 35|48327||x2|1bn|o
+Bike and Bed|mh|||Repaš 88|||166|1et|o
+Kod Kraljevih|ap||||||1iz|17s|mo

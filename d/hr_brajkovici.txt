@@ -1,0 +1,8 @@
+@hr_brajkovici|45.0|13.6|hr|Brajkovići
+Dva Baladura|h||||||uv|1fd|o
+Villa Lastine|mh||||||uj|1et|o
+Appartement touristique (nom non renseigné)|ap|||Brajkovići 6|52352||ue|17y|mo
+Appartement touristique (nom non renseigné)|ap|||Brajkovići 6|52352||uo|198|mo
+Stancija Zavod|ch||||||1b2|1qr|mo
+Villa Fjord|ap|||Brajkovići|52352||uq|193|mo
+Villa Putina|ap|||Brajkovići 23A|52352||ua|18f|mo

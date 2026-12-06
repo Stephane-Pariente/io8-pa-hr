@@ -1,0 +1,5 @@
+@hr_sevidnamoru|43.3|15.9|hr|Sevid na Moru
+Apartments Gavran|mh|||Oštrica Mala 52|||1fs|x9|o
+Villa Neda|mh||||||1g5|wx|o
+Marko|ap||||||1gw|xd|mo
+Villa Scandalli|ap|||Svrda 18|21222||1hr|yu|mo

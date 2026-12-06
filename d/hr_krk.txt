@@ -1,0 +1,53 @@
+@hr_krk|44.9|14.3|hr|Krk
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#13|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, Poreč (31/10/2026)
+#41|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI KRK d.o.o. Ružmarinska 6, 51500 Krk (31/10/2026)
+#279|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VESPERAL d.o.o. Braće Linardić 10, 51500 Krk (31/10/2026)
+#633|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt MARITIM, vl.Josip Brusić Braće Linardića 10, 51500 Krk (31/10/2026)
+#760|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MATEO d.o.o. Crikvenička 10, 51500 Krk (31/10/2026)
+#789|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GLAVOTOK d.o.o. Glavotok 4, 51500 Krk (31/10/2026)
+Dražica s depandansama Tamaris i Lovorika|h|3|236|Ružmarinska 6 51500 Krk|51500|||||41
+Krk Sunny Hotel by Valamar (ex Valamar Koralj)|h|3|194|Vlade Tomašića 38 51500 Krk|51500|||||7
+Dražica|h|3|137||||yt|26h|o
+Bor|h|3|38|Šetalište Dražica 5 51500 Krk|51500|||||279
+Maritim|h|4|12|Lukobran 2 51500 Krk|51500|||||633
+Marina|h|4|10|Obala hrvatske mornarice 8 51500 Krk|51500|||||41
+Marina Hotel & Restaurant|h|4|10||||yu|24f|o
+Apartments "Adrijan"|mh||||||x3|21j|o
+Apartments Sanbrandin|h||||||yc|22a|o
+Dep. Tamaris|h||||||yq|267|o
+Dep. Villa Lovorka|h||||||yw|265|o
+Mario|mh||||||zb|26a|o
+Maritime|h|||Lukobran 2|51500||y9|23c|o
+Sunny Krk by Valamar|h||||||yt|27g|o
+Apartmani Nadia|ap||2|Vršak 5|51500||141|1f8|mo
+Adria Danka|ap|||Ulica Braće Juras 7|||ym|22s|mo
+Ane|ap||||||15n|1s1|mo
+Apartmaji Lukačič|ap|||Ulica Omišaljska 3|||zt|270|mo
+Apartmani Familija Oršić|ap|||Ulica Josipa Pupačića 6|51500||zb|21l|mo
+Apartment Tomić Krk|ap|||Ulica Krčkih Iseljenika 6|51500||zr|25q|mo
+Apartment Veja|ap|||Ulica Ivana Meštrovića 21A|51500||zy|21j|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Slavka Nikolića 20|||z0|228|mo
+Appartement touristique (nom non renseigné)|ap||||||z7|24k|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Braće Juras 5|||yn|22u|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Mate Balote 26|||zx|25d|mo
+Bartol|ap|||Ulica Mate Balote 35C|||10g|25e|mo
+Camp Bor (ex Bor)|cp|3||Crikvenička 10 51500 Krk|51500||||m|760
+Ceciliya Zuzic, Skrbcici, 42|ap|||Krč Skrbcici, 42|||15d|1h9|mo
+Chalet (nom non renseigné)|ch||||||ym|28q|mo
+D&d|ap|||Na Placu 53|51500||15x|1sx|mo
+Dobbi|ap|||Na Placu 51|51500||15z|1sw|mo
+Glavotok|cp|3||Glavotok 4 51500 Krk|51500||||m|789
+Hadrie|ap||||||zb|25s|mo
+Haus Magdalena|ap|||Ulica Josipa Pupačića 72|51500||zc|20t|mo
+Irena|ap|||Ulica Ježevac 20a|||xx|235|mo
+Julia Krk Apartment|ap|||Frankopanska ulica 4|||z7|24p|mo
+Krk Townhouse|ap|4|||||z3|24q|mo
+Laura|ap|||Ulica Braće Linardić 7|||xx|233|mo
+Stone House Krk|ap|||Galija 16|51500||zf|24p|mo
+Studio Apartman|ap||||||106|21t|mo
+Valamar Camping Ježevac (ex Ježevac Premium Camping Resort by Valamar)|cp|4||Plavnička 37 51500 Krk|51500||||m|7
+Valamar Camping Krk (ex Krk Premium Camping Resort by Valamar)|cp|5||Narodnog preporoda 80 51500 Krk|51500||||m|13
+Villa Ela|ch|||59b|||10m|26d|mo
+Villa Palma Krk|ch|||Ulica Mate Balote 44|||10f|25u|mo
+Villa Val|ap|||Ulica Braće Linardić 1|||y5|237|mo

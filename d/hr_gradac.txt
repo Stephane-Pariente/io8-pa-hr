@@ -1,0 +1,27 @@
+@hr_gradac|42.9|17.2|hr|Gradac
+#191|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SONNEN KLAR d.o.o. Biokovska 1, Gospodarska zona Ravča, Vrgorac (31/10/2026)
+#269|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljsko turistički obrt SUNCE, vl. Tonćo Raspudić Obala 36, 21330 Gradac (31/10/2026)
+#386|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : POLO TRAVEL d.o.o. Obala 15, Gradac (31/10/2026)
+#408|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUKAS d.o.o. Draževitići 47, 21277 Draževitići (31/10/2026)
+#412|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANDRIJAŠEVIĆ d.o.o. Ulica šetalište Nike Andrijaševića 44, 21330 Gradac (31/10/2026)
+#463|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ESTATE d.o.o. Jadranska 151, 21330 Gradac (31/10/2026)
+Gradac|h|3|60|Jadranska 139a 21330 Gradac|21330||1k8|151||191
+Sunce s depandansama|h|3|40|Obala 36 21330 Gradac|21330|||||269
+Marco Polo|h|4|25|Obala 15 21330 Gradac|21330||1kv|13x||386
+Lukas|h|3|24|Magistrala 1a 21330 Gradac|21330|||||408
+Saudade|h|4|24|Ulica šetalište dr. Nike Andrijaševića 11 21330 Gradac|21330||1jo|159||412
+Neptun|h|3|21|Jadranska 141 21330 Gradac|21330||1k5|14z||463
+Hostel Jedro Gradac|ah|||Jadranska ulica 107|||1kz|14g|o
+House Knezović|mh||||||1kv|14b|o
+Labineca|h||||||1md|12m|o
+Laguna|h||||||1lq|133|o
+Staševica kuća|mh||||||1ue|1qg|o
+Tona|mh||||||1lu|12s|o
+Villa Amalia|h|||Obala Bošac 21|21330||1m3|12r|o
+pansion Posejdon|mh||||||1jy|14z|o
+Lora apartments Gradac|ap||5|Jadranska 75|21330||1l6|13t|mo
+Lidija|ap||||||1m0|12s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ek|1aa|mo
+Vesna|ap||||||1ky|143|mo
+Villa Amfora|ap||||||1kh|14u|mo
+Villa Marnna|ap||||||1l4|13s|mo

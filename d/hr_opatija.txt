@@ -1,0 +1,103 @@
+@hr_opatija|45.2|14.1|hr|Opatija
+#19|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GRAND HOTEL ADRIATIC d.d. Ulica maršalaTita 200, 51410 Opatija (31/10/2026)
+#37|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LIBURNIA RIVIERA HOTELI d.d. Ulica maršala Tita 198, 51410 Opatija (31/10/2026)
+#62|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MILENIJ HOTELI d.o.o. Viktora cara Emina 6, 51410 Opatija (31/10/2026)
+#124|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MIRAMAR PLAŽA d.o.o. Ilica 1, Zagreb (31/10/2026)
+#144|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PALISADA d.o.o. Vladimira Nazora 1, 51410 Opatija (31/10/2026)
+#157|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OHM MANAGEMENT GROUP d.o.o. Trg Vladimira Gortana 2/1, 51410 Opatija (31/10/2026)
+#206|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KATARINA LINE d.o.o. Vjekoslava Spinčića 13 Opatija (31/10/2026)
+#217|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUMINOR HOTEL COLLECTION d.o.o., Savska cesta 32, Zagreb (31/10/2026)
+#250|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILLA KAPETANOVIĆ d.o.o. Nova Cesta 12a, 51410 Opatija (31/10/2026)
+#313|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : B.N.L. d.o.o. Ulica Maršala Tita 129, 51410 Opatija (31/10/2026)
+#361|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL GALEB d.o.o. Maršala Tita 160, 51410 Opatija (31/10/2026)
+#491|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DOMINO OPATIJA d.o.o. Maršala Tita 147, 51410 Opatija (31/10/2026)
+#577|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL - RESTORAN MALI RAJ MS d.o.o. Maršala Tita 191, 51410 Opatija (31/10/2026)
+#611|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VANITA d.o.o Maršala Tita 179, Opatija (31/10/2026)
+#663|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BEVANDA BAR d.o.o. Zert 8, 51410 Opatija (31/10/2026)
+#923|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MENS d.o.o. Črnikovica 9/a, Volosko, 51410 Opatija (31/10/2026)
+Grand Hotel Adriatic|h|4|315|Ulica maršalaTita 200 51410 Opatija|51410||z1|1j9||19
+Ambasador|h|5|243|Feliksa Peršića 1 51410 Opatija|51410|||||37
+Admiral|h|4|200|Ulica maršala Tita 139 51410 Opatija|51410||zk|1jl||37
+Amadria Park Grand Hotel 4 Opatijska Cvijeta s depandansom Villa Camellia (ex Milenij Grand Hotel 4 Opatijska Cvijeta s depandansom Magnolija)|h|4|191|Viktora Cara Emina 6 51410 Opatija|51410|||||62
+Istra|h|3|168|Ulica maršala Tita 145 51410 Opatija|51410|||||37
+Hotel Kristal|h|3|130|Maršala Tita 135, Opatija||||||37
+Remisens Premium Heritage Hotel Imperial (ex Imperial)|h|4|121|Ul. Maršala Tita 124/3 51410 Opatija|51410|||||37
+Miramar|h|4|107|Ive Kaline 11 51410 Opatija|51410|||||124
+Amadria Park Hotel Milenij (ex Milenij)|h|5|96|Maršala Tita 109 51410 Opatija|51410|||||62
+Paris|h|4|90|Vladimira Nazora 1 51410 Opatija|51410|||||144
+Amadria Park Hotel Continetal s dep. Villa Continental (ex Gardenija s depandansom Continental)|h|3|85|Maršala Tita 85 51410 Opatija|51410|||||62
+Kvarner s depandansom Vila Amalia|h|4|82|Pave Tomašića 2/2 51410 Opatija|51410|||||37
+Bristol|h|4|78|Maršala Tita 108 51410 Opatija|51410|||||157
+Agava|h|4|75|Maršala Tita 89 51410 Opatija|51410|||||62
+Keight Hotel Opatija, Curio Collection by Hilton|h|5|54|Veli Jože2, Opatija|||112|1k2||206
+Royal|h|4|54|Viktora Cara Emina 10 51410 Opatija|51410|||||62
+Astoria|h|4|51|Ulica maršala Tita 174 51410 Opatija|51410|||||217
+Lungomare (ex Residenz)|h|3|49|Maršala Tita 133 51410 Opatija|51410|||||37
+Navis|h|5|44|Ulica Ivana Matetića Ronjgova 10 51410 Opatija|51410|||||250
+Savoy|h|4|32|Ulica Maršala Tita 129 51410 Opatija|51410|||||313
+Galeb|h|3|26|Maršala Tita 160 51410 Opatija|51410|||||361
+Milenij Sveti Jakov|h|5|25|Pava Tomašića 1 51410 Opatija|51410|||||62
+Laurus (ex Hotel Villa Kapetanović)|h|4|24|Nova Cesta 12a 51410 Opatija|51410|||||37
+Domino|h|4|19|Maršala Tita 147 51410 Opatija|51410|||||491
+Mali Raj|h|4|15|Maršala Tita 191 51410 Opatija|51410|||||577
+Villa Ariston|h|4|14|Maršala Tita 179 51410 Opatija|51410|||||611
+Bevanda|h|5|10|Zert 8 51410 Opatija|51410||11h|1ml||663
+Aparthotel Mare Sano|h|||Javni put|||177|1so|o
+Apartmani Darinka|mh|||Ulica Antona Raspora 3|||xp|1iq|o
+Apartmani Irena|ah||||||117|1h9|o
+Apartmani Kestenovi dvori|mh||||||uy|1b1|o
+Apartmani Liburnija|mh|||Ulica Joakima Rakovca 7|||10m|1jz|o
+Apartmani Melani|mh|||Oprić 77B|||ut|1ax|o
+Apartments Green Garden|mh|3||Uliza Dr. Ante Mandića 3|||16g|1pv|o
+Grand Hotel Palace|h||||||10q|1k6|o
+Hotel Imperial|h|3||Ulica maršala Tita 124/3|||11d|1l4|o
+Hotel Kvarner|h|3||Ulica Pava Tomašića 2|||11g|1lp|o
+Hotel Sveti Jakov|h|||Ulica Pava Tomašića 1|||11e|1lg|o
+Lungomare|h|||Ulica maršala Tita 133|||101|1jz|o
+Put za forticu 22 pobri|mh||||||15v|1mu|o
+Villa Amalia|h|||Ulica Pava Tomašića 2/2|||11m|1ls|o
+Villa Dinka|mh||||||167|1pu|o
+Villa Dubrava|h|||Ulica maršala Tita 188|51410||zq|1jj|o
+Villa Isabella|h||||||xs|1iy|o
+Apartmani Komel|ap|||Put uz Dol 8|51410||15h|1on|mo
+Apartmani Olga|ap|||Stubište Baredi 5|51410||10m|1j8|mo
+Apartment Inga|ap||||||10r|1in|mo
+Apartment Villa Ana|ap|||Nova cesta 212|51410||zm|1iv|mo
+Appartement touristique (nom non renseigné)|ap||||||11r|1kd|mo
+Appartement touristique (nom non renseigné)|ap||||||11f|1kl|mo
+Appartement touristique (nom non renseigné)|ap||||||11h|1iv|mo
+Appartement touristique (nom non renseigné)|ap||||||126|1k5|mo
+Appartement touristique (nom non renseigné)|ap||||||11k|1lm|mo
+Appartement touristique (nom non renseigné)|ap||||||11q|1kx|mo
+Appartement touristique (nom non renseigné)|ap||||||yz|1g3|mo
+Appartement touristique (nom non renseigné)|ap||||||z8|1gk|mo
+Appartement touristique (nom non renseigné)|ap||||||za|1in|mo
+Appartement touristique (nom non renseigné)|ap||||||110|1ib|mo
+Appartement touristique (nom non renseigné)|ap||||||10z|1j7|mo
+Appartement touristique (nom non renseigné)|ap||||||xq|1im|mo
+Appartement touristique (nom non renseigné)|ap||||||yi|1j8|mo
+Appartement touristique (nom non renseigné)|ap||||||zo|1ji|mo
+Camellia|ap||||||y8|1ja|mo
+Casa Particular|ap||||||yn|1jg|mo
+Fiorentina|ap||||||10p|1jw|mo
+Galatea|ap||||||112|1jr|mo
+Hôtel (nom non renseigné)|h||||||10z|1k2|mo
+Josephine's Garden|ap||||||yc|1j7|mo
+Lola|ap||||||116|1jk|mo
+Lusetic|ap||||||11g|1jx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11c|1ko|mo
+Marina Admiral|x|4||Maršala Tita 139 51410 Opatija|51410||||m|37
+Marjanovic|ap|||Put Vrutki 5|||10y|1js|mo
+Punta Kolova|ap||||||ya|1j5|mo
+Ranch|ap||||||yh|1jd|mo
+Rose|ap||||||10o|1jy|mo
+Sea View|ap||||||105|1jz|mo
+Studio Apartments Skoric|ap|||Ulica dr. Andrije Mohorovičića 7|51410||151|1p1|mo
+Villa Elizabeta|ap||||||11l|1l5|mo
+Villa Flora|ap||||||11p|1l2|mo
+Villa Floramy|ap||||||10v|1k1|mo
+Villa Irina|ap||||||11j|1ku|mo
+Villa Marta|ap||||||11e|1j8|mo
+Villa Palme|ap||||||11y|1km|mo
+Villa Ziza|ap||||||117|1je|mo
+Volosko|ap|3||Črnikovica 11, Volosko 51410 Opatija|51410||||m|923

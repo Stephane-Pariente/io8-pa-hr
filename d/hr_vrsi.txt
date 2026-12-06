@@ -1,0 +1,11 @@
+@hr_vrsi|44.1|15.1|hr|Vrsi
+#430|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : APART VRSI d.o.o. Ulica kneza Branimira 29, 23000 Zadar (31/10/2026)
+Beni|h|3|23|Ulica kneza Branimira 29 23235 Vrsi|23235||17y|vl||430
+Apratments "Mirjana"|mh|||Ulica dr. Ante Starčevića 12|23235||18z|vh|o
+Veronika|ap||2|33. ulica 18|23235||16c|uu|mo
+Apartman Ružmarin|ap|||Ulica don Ive Prodana 12|23235||1a7|ua|mo
+Apartmani Dario|ap|||Ul. Malog Jaza 19|23235||1al|ue|mo
+Apartmani Eden|ap|||Ulica don Ive Prodana 8|23235||1aa|ue|mo
+Apartmeni Knežević|ap||||||1a2|tw|mo
+Apartments Luca|ap||||||14e|sq|mo
+Penthouse Colombo|ap||||||14t|ss|mo

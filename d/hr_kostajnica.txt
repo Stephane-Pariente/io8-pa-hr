@@ -1,0 +1,3 @@
+@hr_kostajnica|0|0|hr|Kostajnica
+#542|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UP CENTRAL d.o.o. Vladimira Nazora 1, 44430 Kostajnica (31/10/2026)
+Central|h|2|16|Vladimira Nazora 1 44430 Kostajnica|44430|||||542

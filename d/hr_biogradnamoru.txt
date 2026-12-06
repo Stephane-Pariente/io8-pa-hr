@@ -1,0 +1,65 @@
+@hr_biogradnamoru|43.8|14.7|hr|Biograd na moru
+#60|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDAN d.o.o., 9.rujan 1/h Žminj (31/10/2026)
+#90|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ILIRIJA d.d. Tina Ujevića 7, 23210 Biograd na moru (31/10/2026)
+#161|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZADRO TURIST d.o.o. Zagrebačka cesta 149, 10000 Zagreb (31/10/2026)
+#172|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CRVENA LUKA d.d. Crvena luka 1, 23210 Biograd na moru (31/10/2026)
+#176|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MIBAT d.o.o. Milana Rendića 10, 10430 Samobor (31/10/2026)
+#248|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CRVENA LUKA d.d. Crvena luka 1 Biogad na Moru (31/10/2026)
+#272|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JEDINSTVO KRAPINA d.o.o. Mihaljekov Jarek 33, 49000 Krapina (31/10/2026)
+#481|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL HYGGE d.o.o. Vlahe Bukovca 3, Biograd na Moru (31/10/2026)
+#524|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT ZA UGOSTITELJSTVO, TURIZAM I TRGOVINU ŽUĆO, vl. Marko Žutelija Augusta Šenoe 25, 23210 Biograd na moru (31/10/2026)
+#555|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKI OBRT MEDUZA, vl. Miroslav Uskok Augusta Šenoe 24, 23210 Biograd na moru (31/10/2026)
+#677|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CARPI MORE d.o.o. Kralja Tvrtka 10, 23210 Biograd na moru (31/10/2026)
+#750|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŠANGULIN KAMP d.o.o. Obala kralja Petra Krešimira IV 3, Biograd na moru (31/10/2026)
+#781|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BIOLINE d.o.o. Put Solina 32, 23210 Biograd na moru (31/10/2026)
+#823|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IGAL ROVINJ d.o.o. Stjepana Radića 10, 52210 Rovinj (31/10/2026)
+Adria|h|4|195|Put Kumenta 4, Biograd na Moru|||112|5te||60
+Ilirija|h|4|157|Tina Ujevića 7 23210 Biograd na moru|23210|||||90
+Kornati|h|4|106|Tina Ujevića 7 23210 Biograd na moru|23210||11q|5ql||90
+Adriatic|h|3|105|Tina Ujevića 2 23210 Biograd na moru|23210|||||90
+Bolero|h|3|76|Ivana Meštrovića 1 23210 Biograd na moru|23210||13c|5s8||161
+In|h|4|44|Šetalište kneza Branimira 32 23210 Biograd na moru|23210|||||248
+Albamaris|h|3|39|Augusta Šenoe 40 23210 Biograd na moru|23210|||||272
+Hygge (ex Palma)|h|3|20|Vlahe Bukovca 3 23210 Biograd na moru|23210|||||481
+Žućo|h|3|18|Augusta Šenoe 25 23210 Biograd na moru|23210|||||524
+Meduza|h|3|16|Augusta Šenoe 24 23210 Biograd na moru|23210||96c|1jc||555
+Carpymore|h|3|9|Kralja Tvrtka 10 23210 Biograd na moru|23210|||||677
+Soba 2+2|mh||1||||11w|5qw|o
+Apartman Joso Barbara|mh|||Ulica Ante Kovačića 1|||11v|5r2|o
+Art Hotel|h||||||96f|1j8|o
+Bura/45°N|h|4|||||96g|1jn|o
+Guest House Dia|mh|||Otona Ivekovića 4|||13m|5so|o
+Hrid|ah||||||13k|5sb|o
+Vila Medvedec|ah|2|||||13e|5s0|o
+Vila Nikolina|ah|||Zadarska ulica 76|||13k|5ru|o
+Villa Maimare|mh||||||11r|5ra|o
+apartman|h||||||146|5rq|o
+Crvena Luka|x|4|69|Crvena luka 1 23210 Biograd na moru|23210||x7|604|m|172
+San Antonio|x|3|67|Put Solina 49 23210 Biograd na moru|23210||||m|176
+Moja Ti 1830|ap||3||||961|1l6|mo
+Antea|ap||||||12a|5rq|mo
+Apartman Zeljka Vidac|ap||||||10y|5sy|mo
+Apartmani Ana|ap|||Ribarska|||137|5rn|mo
+Apartment Mladen|ap|||Portoruša 27|23210||yz|5v3|mo
+Apartmány Lucie|ap||||||15f|5qk|mo
+Appartement touristique (nom non renseigné)|ap||||||12f|5pv|mo
+Appartement touristique (nom non renseigné)|ap|||ulica doktora Franje Tuđmana 74|||138|5sb|mo
+Appartement touristique (nom non renseigné)|ap||||||14g|5sm|mo
+Appartement touristique (nom non renseigné)|ap||||||111|5ux|mo
+Biograd|cp|3||Put Solina 51 23210 Biograd na moru|23210||||m|750
+Chalet (nom non renseigné)|ch|||Ivana Meštrovića 11|||13n|5s0|mo
+Coastal Comfort Family Apartment|ap||||||ym|5uu|mo
+Diana&Josip|cp|2||Put Solina 55 23210 Biograd na moru|23210||||m|781
+Haus Marijan|ch|||Zadarska ulica 39|23210||14h|5r3|mo
+Hôtel (nom non renseigné)|h||||||96t|1l7|mo
+Hôtel (nom non renseigné)|h||||||11x|5u2|mo
+Kornati|x|4||Šetalište kneza Branimira 1 23210 Biograd na moru|23210||11q|5ql|m|90
+Ljutić|cp|3||Slanica 1 23210 Biograd na moru|23210||||m|823
+Maison d'hôtes (nom non renseigné)|mh||||||12y|5t0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11r|5r9|mo
+Mia|cp|2||Put Solina 47 23210 Biograd na moru|23210||||m|781
+Mobile Home Nensi|ap|||Put Kumenta 16 Parcel 799|23210||zy|5tp|mo
+Mobile Home Starfish IV Camp Soline|ch||||||zs|5ta|mo
+Park Soline|cp|4||Put Kumenta 16 23210 Biograd na moru|23210||||m|90
+Villa Odor|ap||||||11j|5uj|mo
+apartmani Grcić|ap||||||13n|5rc|mo

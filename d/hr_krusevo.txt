@@ -1,0 +1,8 @@
+@hr_krusevo|44.0|15.4|hr|Kruševo
+Apartman Goran|mh||||||16a|1r2|o
+Apartmani Marina|mh||||||1b7|1le|o
+Holiday house Manuela|ch||3||||1eu|1tt|mo
+Appartement touristique (nom non renseigné)|ap|||put Ćuskijaša 25|||154|1jc|mo
+Chalet (nom non renseigné)|ch|||Maslenička ulica|23452||18l|1n1|mo
+Marija Apartments|ap|||Glavna ulica 3|||17g|1ph|mo
+Villa Lucija Apartments|ap||||||17b|1pq|mo

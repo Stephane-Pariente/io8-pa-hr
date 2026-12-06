@@ -1,0 +1,3 @@
+@hr_horvatsko|0|0|hr|Horvatsko
+#434|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Hotel ORION, obrt za ugostiteljstvo i turizam, vl. Tea Molnar, Horvatsko 28, Horvatsko (31/10/2026)
+Orion|h|3|23|Horvatsko 28, Horvatsko||||||434

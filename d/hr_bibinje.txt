@@ -1,0 +1,15 @@
+@hr_bibinje|43.9|15.1|hr|Bibinje
+Apartman Tomik|h||||||1bh|1eq|o
+Apartmani Gaga|h|||Ulica kralja Petra Krešimira IV. 58|||1de|1e6|o
+Sandra Petkovic apartments|mh||||||19t|1ep|o
+Dalmatia Infinity|ap||8|Punta Rožica 5|23205||19o|1ek|mo
+Apartmani Puzek|ap||4|Brižić 7|23205||19d|1fk|mo
+Apartmani Sikirić|ap||3|Trsina 2|23205||1a2|1es|mo
+Apartmani Martin|ap|||Ulica Petra Zoranića 22|23205||1d8|1fm|mo
+Apartment Lisica|ap|||Ulica Franka Lisice 34|||1b8|1fy|mo
+Apartment Tindorf|ap|||Ulica Antuna Gustava Matoša 14|23205||1dl|1ex|mo
+Apartment Šime Bibinje|ap|||Kralja Dmitra Zvonimira 5|||1b6|1gd|mo
+Apartments Bruno Bibinje|ap||||||1b2|1gt|mo
+Apartments Cvita|ch||||||1al|1ea|mo
+Apartmány na pláži 'BRALIC'|ap||||||1dh|1d4|mo
+Appartmani roko kolinda|ch||||||1aw|1f5|mo

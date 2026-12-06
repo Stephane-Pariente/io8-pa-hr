@@ -1,0 +1,8 @@
+@hr_durdevac|45.8|16.7|hr|Đurđevac
+#151|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL PICOK d.o.o. Trg sv. Jurja 6, 48350 Đurđevac (31/10/2026)
+Picok|h|4|84|Trg Sv. Jurja 6 48350 Đurđevac|48350||1vj|2um||151
+Bed&Breakfast Vinarija Coner|mh||||||1om|1jg|o
+Hostel Borik|ah|||Ul. Matije Gupca 135|||1xj|2w5|o
+Auberge de jeunesse (nom non renseigné)|ah||||||213|29d|mo
+Kuća za odmor Ziva|ap||||||zn|1zh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1re|48d|mo

@@ -1,0 +1,6 @@
+@hr_brtonigla|45.2|13.5|hr|Brtonigla
+#608|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRIMIZIA d.o.o., Bunarska 2, Brtonigla (31/10/2026)
+San Rocco|h|4|14|Ulica Srednja 2 52474 Brtonigla|52474|||||608
+Cattunar|h||||||1ar|140|o
+Konoba Astarea|mh|||Ulica Ronko 9|52474||1dp|y6|o
+Hôtel (nom non renseigné)|h||||||1da|yb|mo

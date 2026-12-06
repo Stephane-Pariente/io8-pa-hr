@@ -1,0 +1,4 @@
+@hr_oprtalj|45.2|13.7|hr|Oprtalj
+Palazzo Angelica|mh||6|Ulica Matka Laginje 25A|52428||1dx|yo|o
+Palazzo Portole|mh|||Oprtalj 32|52428||1ei|yr|o
+Laganis|ap|||Ulica Matka Laginje 19|||1e6|ye|mo

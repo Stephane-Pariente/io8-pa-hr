@@ -1,0 +1,9 @@
+@hr_ston|42.7|17.5|hr|Ston
+#38|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DUBROVAČKO PRIMORJE d.d. Od Svetog Mihajla 12, 20000 Dubrovnik (31/10/2026)
+#603|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OSTREA d.o.o. Donja ulica 21, Ston (31/10/2026)
+Ostrea s depandansom|h|3|14|Obala dr. Ante Starčevića 9, Mali Ston bb, Ston||||||603
+Apartments Villa Siga|h|||Put od Siga 1 1|20230||14b|1ld|o
+Ostrea|h|3|||||14w|1kl|o
+Apartment Rita|ap|||Put Braće Mihanovića 10|||118|1jg|mo
+Prapratno|cp|2||20230 Ston|20230||||m|38
+Rooms and apartments Tomic|ap||||||12l|1ih|mo

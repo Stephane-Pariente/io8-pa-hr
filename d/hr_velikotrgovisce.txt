@@ -1,0 +1,4 @@
+@hr_velikotrgovisce|45.8|15.7|hr|Veliko Trgovišće
+#696|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL & RESTAURANT SE - MI d.o.o. S. Radića 166, 49214 Veliko Trgovišće (31/10/2026)
+Se - Mi|h|3|8|Stjepana Radića 166 49214 Veliko Trgovišće|49214|||||696
+Hotel & Restaurant Se-Mi|h|||Ulica Stjepana Radića 166|49214||1ej|128|o

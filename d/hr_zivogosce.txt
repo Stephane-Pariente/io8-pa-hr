@@ -1,0 +1,6 @@
+@hr_zivogosce|0|0|hr|Živogošće
+#51|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI ŽIVOGOŠĆE d.d. Porat 136, 21329 Živogošće (31/10/2026)
+#751|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTOCAMP BOBAN, vl. Denis Glučina Dole bb, 21329 Živogošće (31/10/2026)
+Tui Blue Adriatic Beach s depandansama Azul, Blue i Cedar|h|4|209|Porat 136 21329 Živogošće|21329|||||51
+Boban|cp|2||Donja Vala 2a 21329 Živogošće|21329||||m|751
+Dole|cp|2||Živogošće 21329 Živogošće|21329||||m|51

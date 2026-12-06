@@ -1,0 +1,11 @@
+@hr_stobrec|43.4|16.4|hr|Stobreč
+#905|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EXCELSUS d.o.o. Sv. Lovre 6, 21311 Stobreč (31/10/2026)
+Ark partmani|mh||||||s2|wd|o
+sobe anđa|mh||||||se|xl|o
+Apartmani Biočić|ap||3|Ivankova ulica 110c|21311||sg|vf|mo
+Apartman Sobe|ap|||Ivankova ulica 14|21311||rt|xf|mo
+Apartments Lara & EM|ap|||Zagrebačka ulica 15|21311||s3|xg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ivankova ulica 18|21311||ru|xf|mo
+Slava Apartment|ap|||Biokovska ulica 2|21311||sx|xo|mo
+Solar Beach Inn|ap|||Ivankova ulica 28|21311||rv|x9|mo
+Stobreč - Split|cp|4||Sv. Lovre 6 21311 Stobreč|21311||||m|905

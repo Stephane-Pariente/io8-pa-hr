@@ -1,0 +1,8 @@
+@hr_komiza|42.9|15.9|hr|Komiža
+#105|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MODRA ŠPILJA d.d. Ribarska ulica 72, 21485 Komiža (31/10/2026)
+Biševo|h|2|131|Ribarska 72 21485 Komiža|21485||154|1fn||105
+Air B&B|h||||||14z|1fw|o
+Country House Speedy|mh||||||y9|1rj|o
+Ribarska Villa|mh||||||14e|1gk|o
+Gala apartment|ap||||21485||146|1gp|mo
+Suho|ap||||||15i|1fp|mo

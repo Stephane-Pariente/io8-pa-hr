@@ -1,0 +1,6 @@
+@hr_tribalj|45.1|14.5|hr|Tribalj
+#662|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : METAFORA d.o.o., Mali Sušik 2/A, Tribalj (31/10/2026)
+Balatura|h||10|Mali Sušik 2, Tribalj|||yu|1dz||662
+Pansion Mirna Dolina|h|3|||||uv|1f3|o
+Chalet (nom non renseigné)|ch||||||ye|1eb|mo
+Villa Stone Castle|ch|||Katrići 1|51243||vt|1d5|mo

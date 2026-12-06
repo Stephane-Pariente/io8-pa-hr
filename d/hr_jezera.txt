@@ -1,0 +1,12 @@
+@hr_jezera|43.6|15.5|hr|Jezera
+#632|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HADRIA d.o.o. Zeleni put 7, Novalja (31/10/2026)
+Apartmani Nataša Nino|mh||||||1ei|13j|o
+Say|h||||||1eh|145|o
+Jezera Village (ex Jezera Lovišća)|x|2|12|Uvala Lovišća 22242 Jezera|22242||||m|632
+Apartman Boris|ap|||Ulica Drakovci 5|||1e6|13m|mo
+Apartmani Slavica|ap||||||1ei|14j|mo
+Appartement touristique (nom non renseigné)|ap||||||1g4|14s|mo
+Appartements|ap||||||1fn|13h|mo
+Appartements|ap||||||1fe|12r|mo
+Carevi dvori|ap|||Domagojeva ulica 2|22242||1g0|137|mo
+Jezera Lovišća (ex Jezera Village)|cp|3||Uvala Lovišća 1B 22242 Jezera|22242||||m|632

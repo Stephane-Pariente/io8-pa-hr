@@ -1,0 +1,5 @@
+@hr_lepoglava|46.0|15.8|hr|Lepoglava
+Prenoćište "Ivančica"|mo|||Ulica hrvatskih pavlina 1|42250||1m1|1ud|o
+Smrečkov melin|mh||||||1dy|18q|o
+Sobe "Funda"|mo|||Trg 1. Hrvatskog Sveučilišta 4|42250||1me|1u4|o
+Apartman Eva|ap||||||1rk|1s2|mo

@@ -1,0 +1,4 @@
+@hr_gromacnik|45.0|17.7|hr|Gromačnik
+#426|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BRODOK j.d.o.o. Frane Bulića 21, 35000 Slavonski Brod (31/10/2026)
+Zovko|h|3|24|Zvonka Bušića 11 35000 Gromačnik|35000||1b7|1xo||426
+Maison d'hôtes (nom non renseigné)|mh|||Ilije Martinovića 44|35253||1f0|19o|mo

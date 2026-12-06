@@ -1,0 +1,10 @@
+@hr_zuljana|42.7|17.3|hr|Žuljana
+Villa Filipović|mh||17|Polje 6|20247||1gk|16u|o
+Apartments and rooms by the sea|mh|||Kraj 39|||1h1|174|o
+Cavelis|mh||||||1hp|16x|o
+Villa|mh||||||1go|18b|o
+Villa Skrivena|mh||||||1gp|189|o
+Adrialuka Apartments|ap|||Luka Dubrava|20248||1nf|1co|mo
+Apartmani Maslina Žuljana|ap||||||1gf|17r|mo
+Apartmani Tamaris|ap||||||1ge|17o|mo
+Korda|ap||||||1gl|17b|mo

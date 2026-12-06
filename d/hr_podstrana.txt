@@ -1,0 +1,85 @@
+@hr_podstrana|43.3|16.4|hr|Podstrana
+#11|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GRAND HOTEL LAV d.o.o., Grljevačka 2/a, 21312 Podstrana (31/10/2026)
+#267|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL SAN ANTONIO d.o.o. Grljevačka 22, 21312 Podstrana (31/10/2026)
+#268|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CINDRO RIVIERA d.o.o. Strožanačka 20, Podstrana (31/10/2026)
+#367|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAGDALENA d.o.o. Sv. Martina 2, Podstrana - Grbavac (31/10/2026)
+#374|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KREŠIMIR KOMERC d.o.o., Strožanačka cesta 76, 21312 Podstrana (31/10/2026)
+#496|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AVENTADOR d.o.o. Poljička cesta Bajnice 90, 21314 Jesenice (31/10/2026)
+#560|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljsko-turistički obrt HOTEL SUNCE, vl. Mira Boras Grljevačka 146, 21312 Podstrana (31/10/2026)
+Le Meridien Lav|h|5|378|Grljevačka 2/a 21312 Podstrana|21312|||||11
+San Antonio s depandansom Gala Split (ex San Antonio)|h|4|40|Grljevačka 22 i 24 21312 Podstrana|21312|||||267
+Split|h|4|40|Strožanačka 20 21312 Podstrana|21312||1j2|11q||268
+Aria|h|4|25|Sv. Martina 2, Podstrana||||||367
+Eden|h|4|25|Strožanska cesta 76 21312 Podstrana|21312||1ic|121||374
+Neva|h|3|19|Cesta Mutogras 26 21312 Podstrana|21312|||||496
+Sunce|h|3|16|Grljevačka 146 21312 Podstrana|21312||1f7|16c||560
+Villa Mario|mh|3|12|Ulica sv. Martina 4|21312||1ek|17f|o
+Beach House Ivan & Maca|mh||9|Ulica sv. Martina 12|21312||1ed|17q|o
+Ferienhaus Paula|mh||6|Blato 35|21312||1k7|11q|o
+Apartments Nina|mh|3|5|Ulica sv. Martina 91|21312||1dc|193|o
+Apartmani Ante Božiković|mh|3||Ulica sv. Martina 90|21312||1d3|198|o
+Apartmani Baki|mh|3||Ulica sv. Martina 13|21312||1em|17l|o
+Apartmani Lavica|mh||||||1i1|11z|o
+Apartmani Minigo|h|||Grljevačka ulica 128|21312||1fb|15m|o
+Apartments Ada|mh|||Grljevačka ulica 113|21312||1f4|16t|o
+Apartments Banovac|mh|||Ulica sv. Martina 62|21312||1de|18u|o
+Apartments Bruna|mh|||Ulica sv. Martina 10|21312||1ef|17n|o
+Apartments Car|mh|||Grljevačka ulica 52|21312||1g7|148|o
+Apartments Casablanca|mh|||Grljevačka ulica 38|21312||1gd|13x|o
+Apartments Dr. Vlašić|mh|||Grljevačka ulica 60|21312||1g5|14e|o
+Apartments Johnny|mh|||Grljevačka Cesta 3A|21312||1gv|13j|o
+Apartments Palme|mh|||Grljevačka ulica 88|21312||1fs|150|o
+Apartments Stella|mh||||||1k6|11g|o
+Apartments Toni 2000|mh|||Grljevačka ulica 33|21312||1g9|14l|o
+Beach Apartments Toni|mh|3||Grljevačka ulica 106|21312||1fm|157|o
+Beach Villa Bozikovic|mh|||Ulica sv. Martina 86|21312||1d5|192|o
+Guesthouse Mediteran|h|3||Grljevačka ulica 30|21312||1gd|13s|o
+Hotel San Antonio|h|4||Grljevačka ulica 30|21312||1gf|13q|o
+Le Méridien Lav Split|h|5||Grljevačka ulica 2A|21312||1hf|12e|o
+Luxury Apartments Lea|mh|4||Grljevačka ulica 132|21312||1fb|15o|o
+Miramare|mh|||Grljevačka ulica 74|21312||1fz|14q|o
+Pansion Dioklecijan|mh|||Grljevačka Cesta 115|21312||1f2|16v|o
+Pansion Martin|mh|||Grljevačka ulica 152|21312||1f5|16i|o
+Pansion Žanić|mh|||Grljevačka ulica 162|21312||1f1|16p|o
+Restoran & Pansion Amigos|mh|4||Grljevačka ulica 126|21312||1fc|15i|o
+Ringo Apartments|mh|||Ulica Mile Gojsalić 1|21312||1f2|16w|o
+Rooms Belmondo|mh|||Grljevačka ulica 111|21312||1f6|16q|o
+Senator|h|||Bartola Kašića 9|||1h8|149|o
+Tanita Apartments|mh|||Grljevačka ulica 136|21312||1fa|15v|o
+The Pink Inn|h|||Strožanačka ulica 56|||1ih|123|o
+The Residence|h|||Grljevačka ulica 2b|21312||1hy|12e|o
+Villa Juradin|mh|||Grljevačka ulica 42|21312||1gd|142|o
+Villa Lucas|mh|4||Ulica sv. Martina 13A|21312||1ek|17n|o
+Villa Pinocchio|mh|3||Grljevačka ulica 26|21312||1gg|13u|o
+Villa Pitomcia|mh|3||Ulica sv. Martina 158|21312||1ci|1a3|o
+Villa Tamaris|mh|||Grljevačka ulica 158a|21312||1f3|16k|o
+Garden Residence ****|ap||2|Put Starog sela 39|21312||1jl|12z|mo
+Apartman Lucia|ap|||Ulica sv. Martina 121|21312||1cv|19t|mo
+Apartman Perija|ap|||Grljevačka ulica 112|21312||1fk|159|mo
+Apartman Rino|ap|3||Ulica sv. Martina 115|21312||1cy|19p|mo
+Apartman Zvijezdica|ap|||Domovinskog rata 6|21312||1jp|11x|mo
+Apartmani Doris i Iris|ap|3||Ulica sv. Martina 78|21312||1d9|18z|mo
+Apartmani Lela|ap|||Ulica sv. Martina 113|21312||1d1|19p|mo
+Apartmani More|ap|3||Cesta Sv. Martina 164|21312||1ch|1a9|mo
+Apartmani Renić|ap|||Ulica sv. Martina 137|21312||1cp|1ac|mo
+Apartmani Sara|ap|||Ulica sv. Martina 154a|21312||1cm|1a1|mo
+Apartmani Vladimir|ap|||Ulica sv. Martina 104|21312||1cv|19c|mo
+Apartment Bruna|ap|3||Ulica sv. Martina 144|21312||1cp|19x|mo
+Apartment St. Martin|ap|||Ulica sv. Martina 127|21312||1cu|1a6|mo
+Apartments & Rooms Tomas|ap|3||Ulica sv. Martina 156|21312||1ch|19y|mo
+Apartments Aloha|ap|3||Ulica sv. Martina 87|21312||1dg|196|mo
+Apartments Antonia|ap|||Grljevačka ulica 92|21312||1fq|151|mo
+Apartments Blaf|ap|||Cesta Sv. Martina 146|21312||1cq|19x|mo
+Apartments Krnić|ap|||Strožanačka 4|21312||1jl|11j|mo
+Appartement touristique (nom non renseigné)|ap|||Vinine 1|21312||1ck|1aj|mo
+Bikić Apartments|ap|||Ulica sv. Martina 6|21312||1ei|17j|mo
+Dalmatia Apartment|ap|||Put Galije 5|21312||1i1|12t|mo
+Hôtel (nom non renseigné)|h||||||1bk|1by|mo
+LM apartment|ap||||||1kb|11e|mo
+Matej Apartments|ap|||Grljevačka ulica 105|21312||1ff|16d|mo
+Mira|ap|4||Grljevačka ulica 134|21312||1fa|15p|mo
+Sobe Rooms|ap|||Strožanačka|21312||1j7|11o|mo
+Villa Ester|ap|||Ulica sv. Martina 131|21312||1cs|1ab|mo
+Villa GG|ch|||Mažuranićeva ulica 20|21312||1gd|14q|mo
+Vipo Prestige|ap|||Ulica sv. Martina 31|||1dz|186|mo
+stella mare|ap||||||1k3|11i|mo

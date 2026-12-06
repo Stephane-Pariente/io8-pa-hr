@@ -1,0 +1,20 @@
+@hr_savudrija|45.3|13.3|hr|Savudrija
+#3|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAVA LAGUNA d.d. Rade Končara 12, 52440 Poreč (31/10/2026)
+#64|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SKIPER OPERACIJE d.o.o. Alberi 300a, 52475 Savudrija (31/10/2026)
+#259|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZAGREBAČKI HOLDING d.o.o. Podružnica Vladimir Nazor, Maksimirska 51, 10000 Zagreb (31/10/2026)
+#423|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KANOVELE d.o.o. Crvena uvala 31, Zambratija, 52475 Savudrija (31/10/2026)
+#867|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ČISTA VODA PROJEKT d.o.o., Alberi 300, Savudrija (31/10/2026)
+Kempinski Hotel Adriatic|h|5|186|Alberi 300a 52475 Savudrija|52475||1iy|1rg||64
+Villa Rosetta|h|4|24|Crvena uvala 31, Zambratija 52475 Savudrija|52475||1d1|1l1||423
+Emi|ah||||||1f7|1js|o
+Pansion Gisella|mh|||2|||1c5|1mn|o
+Petram resort s depandansom|h|4||Vila Cijani 35, Crveni Vrh, Savudrija||||||867
+Rezidencija Skiper|h||||||1ip|1sc|o
+Valdepian|h||||||1h3|1i1|o
+Savudrija|x|3|107|Mojmirska 22 52475 Savudrija|52475||1gu|1h5|m|3
+Apartmaji Orietta|ap|||ulica Belveder 5|||1fd|1jr|mo
+Apartments Savudrija Plava Laguna|ap||||||1eu|1j1|mo
+Apartments Victoria|ap|||Ravna dolina 132|52475||1ho|1k7|mo
+Apertments Mimoza|ap||||||1f2|1j1|mo
+Camping Savudrija (ex CampingIN Pineta)|cp|4||Istarska 19 52475 Savudrija|52475||||m|3
+Veli Jože|cp|3||Borozija 3c 52475 Savudrija|52475||1il|1jv|m|259

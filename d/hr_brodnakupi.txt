@@ -1,0 +1,4 @@
+@hr_brodnakupi|45.3|14.7|hr|Brod na Kupi
+#713|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MANCE d.o.o. Severinska 16, 51301 Brod na Kupi (31/10/2026)
+Mance|h|3|6|Trg kralja Tomislava 2 51301 Brod na Kupi|51301|||||713
+Vila Viktorija|mh|||Frankopanska ulica 1|||19g|16n|o

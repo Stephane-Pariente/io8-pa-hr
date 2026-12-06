@@ -1,0 +1,19 @@
+@hr_velaluka|42.8|16.5|hr|Vela Luka
+#111|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI VELA LUKA d.o.o., Obala 1 br. 42, Vela Luka (31/10/2026)
+#195|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FACTA VERA d.o.o. Jarunska cesta 31, 10000 Zagreb (31/10/2026)
+#812|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OVALIS NOVA d.o.o. Ulica 58 br. 15, 20270 Vela Luka (31/10/2026)
+#848|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : U.O. KAMP MINDEL, vl. Ana Marija Maričić Stani 192, 20270 Vela Luka (31/10/2026)
+Adria|h|2|127|Uvala Plitvine 5 20270 Vela Luka|20270||1at|1jj||111
+Korkyra|h|4|58|Obala 3 broj 21 20270 Vela Luka|20270||18t|1nr||195
+Agro turizam Potirna|mh||||||10a|1i9|o
+Apartmani Vala|h||||||190|1lr|o
+Posejdon|h||||||19a|1n4|o
+Villa Telenta|h||||||190|1lo|o
+Holiday Home Liberan|ch||2||||18e|1ww|mo
+Apartments Jobst|ap|||Ulica 69 65|||19i|1n2|mo
+B&B Vela Luka|ap|||Obala 3|20270||18t|1o1|mo
+Dvi obale|ap||||||zt|1ac|mo
+Korkyra|x|2||20270 Vela Luka|20270||18t|1nr|m|812
+Maison d'hôtes (nom non renseigné)|mh||||||1ah|1mj|mo
+Marica|ap||||||1cy|1xz|mo
+Mindel|cp|2||20270 Vela Luka|20270||||m|848

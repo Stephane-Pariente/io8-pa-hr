@@ -1,0 +1,29 @@
+@hr_selce|45.0|14.6|hr|Selce
+#17|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRAN d.d. Bana Jelačića 16, 51260 Crikvenica (31/10/2026)
+#145|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NATALI-TOUR d.o.o. Stenjevečka 8D, 10000 Zagreb (31/10/2026)
+#197|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MGL INTERNATIONAL d.o.o. Ožujska 4, 10000 Zagreb (31/10/2026)
+#222|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ELEZ d.o.o., Eugena Kumičića 9, 10361 Sesvetski Kraljevac (31/10/2026)
+#354|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL ESPERANTO turistička agencija d.o.o. Emila Antića 24, 51266 Selce (31/10/2026)
+#804|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRAN d.d. Bana Jelačića 16, Crikvenica (31/10/2026)
+Katarina (ex Varaždin)|h|4|152|Mihovila Jeličića 14 51266 Selce|51266|||||17
+Selce|h|3|90|Šetalište I. Jeličića 14 51266 Selce|51266|||||145
+Amabilis|h|5|57|Emila Antića 68 51266 Selce|51266||198|v0||197
+Marina|h|4|50|Emila Antića 78 51266 Selce|51266|||||222
+Slaven|h|3|50|Ivana Jeličića 37 51266 Selce|51266||16u|wr||17
+Hotel Marina Selce|h|4|44|Emila Antića 73|51266||19k|uk|o
+Esperanto|h|3|27|Emila Antića 24 51266 Selce|51266||189|wn||354
+Apartmani i sobe Beata|mh||12|Matkino 24|51266||170|yb|o
+Biker's B&B Mihajlović|mh||||51266||17f|y9|o
+Hostel Karlovac|ah||||||19f|v2|o
+Hotel Millenium deluxe|h|||Emila Antića 48a|51266||18c|w6|o
+Iva Trajkovski|mh|||Matkino 20|51266||16y|y6|o
+Pansion Selce Hotel|h|||Šetalište Ivana Jeličića 18,|51266||17d|x5|o
+Villa Maria|mh||||||189|wk|o
+Studio Apartments Jasminka|ap||4|Andrije Antića 41|51266||178|xd|mo
+Apartment Olive|ap||1|Maršala Tita 26|51266||18j|wt|mo
+Apartment Slavica|ap||1|Maršala Tita 30|51266||18h|ww|mo
+Apartmani Matkino 22|ap|||Matkino 22|51266||16z|y8|mo
+Apartmany Milica|ap||||||1a9|uo|mo
+Kamp Selce|cp|3||Jasenova 19, Selce|||||m|804
+Mirna Apartments|ap|||Mihovila Jeličića 17|51266||18i|wp|mo
+Selce|cp|3||Jasenova 19 51266 Selce|51266||||m|17

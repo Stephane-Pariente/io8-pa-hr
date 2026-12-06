@@ -1,0 +1,12 @@
+@hr_potomje|42.8|17.2|hr|Potomje
+Apartmány Vedrana|ap|||Dingač - Borak|20244||ys|14a|mo
+Chalet (nom non renseigné)|ch||||||y4|14v|mo
+Jadranka|ap||||||yb|14i|mo
+Nikolica|ap||||||ya|14k|mo
+Simunovic|ap||||||y8|14i|mo
+Villa Ana - Dingač|ap||||||xg|15o|mo
+Villa Dingac|ap||||||y9|153|mo
+Villa Gloria|ap||||||xw|15a|mo
+Villa Maslina|ap||||||yd|14g|mo
+Villa Plavac Mali|ch||||||y5|14t|mo
+Vinca Dingac|ap||||||xn|15b|mo

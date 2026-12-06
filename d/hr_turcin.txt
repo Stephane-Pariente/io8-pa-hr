@@ -1,0 +1,7 @@
+@hr_turcin|46.0|16.1|hr|Turčin
+#336|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LAGUS d.o.o. Glavić 1/a, 42204 Turčin (31/10/2026)
+La´Gus|h|3|29|Glavić 1/a 42204 Turčin|42204|||||336
+Lagus|h|||Ulica Glavić 1/A|||1x2|1zj|o
+Grebengradska Medna Hiža|ch||||||19s|1gu|mo
+Jacin Ranch|ch|||Halić 77|42204||1ub|29c|mo
+Vineyard Villa Varaždin|ch||||||1sm|27f|mo

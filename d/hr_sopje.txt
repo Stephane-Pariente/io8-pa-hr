@@ -1,0 +1,4 @@
+@hr_sopje|45.6|17.5|hr|Sopje
+#522|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PUSTARA VIŠNJICA d.o.o. Višnjica bb, 33525 Sopje (31/10/2026)
+Višnjica|h|3|18|Višnjica bb 33525 Sopje|33525||1cb|yu||522
+Buisness Club|mo||||||th|1kc|o

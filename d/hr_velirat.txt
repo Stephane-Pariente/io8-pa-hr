@@ -1,0 +1,6 @@
+@hr_velirat|44.0|14.7|hr|Veli Rat
+#801|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KARGITA, ribarski obrt i autokamp, vl. Dražen Mirković Veli klanac 105, 23287 Veli Rat (31/10/2026)
+Apartman Nada|mh|||Put Kalinih 5|23287||139|168|o
+Apartmani Medini|ap||||||136|16k|mo
+Kamp Kargita|cp|3||Veli klanac 105 23287 Veli Rat|23287||||m|801
+Maison d'hôtes (nom non renseigné)|mh||||||168|xf|mo

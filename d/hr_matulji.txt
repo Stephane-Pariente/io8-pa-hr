@@ -1,0 +1,4 @@
+@hr_matulji|45.2|14.2|hr|Matulji
+Hotel Navis|h|||Ulica Ivana Matetića Ronjgova 10|||178|za|o
+La Dolce Vita Opatija Apartman|h|||Kvarnerska cesta 47a|||181|101|o
+Apartment Sandra by Interhome|ap|||Rukavac 7|51211||197|so|mo

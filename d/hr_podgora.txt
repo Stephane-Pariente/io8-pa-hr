@@ -1,0 +1,70 @@
+@hr_podgora|43.1|16.9|hr|Podgora
+#34|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MEDORA HOTELI I LJETOVALIŠTA d.d. Mrkušića dvori 2, 21327 Podgora (31/10/2026)
+#95|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MISTRAL d.o.o. Gajevo šetalište 18, 51260 Crikvenica (31/10/2026)
+#338|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : NEMČIĆ d.o.o. Branimirova obala 111, Podgora (31/10/2026)
+#845|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MEDORA HOTELI I LJETOVALIŠTA d.d., Mrkušića dvori 2, 21327 Podgora (31/10/2026)
+#854|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GRAND HOTEL PARK d.o.o. Šetalište kralja Zvonimira 39, 20000 Dubrovnik (31/10/2026)
+Medora Auri s depandansama Agava, Oliva i Mimoza (ex Minerva)|h|4|253|Tina Ujevića 7 21327 Podgora|21327|||||34
+Aurora|h|3|150|Branimirova obala 115 21327 Podgora|21327||12a|1d8||95
+Primordia|h|3|29|Branimirova obala 111, Podgora|||12l|1d6||338
+Forever Paula|mh||||||15p|1gz|o
+Hotel California|h||||||10r|1g1|o
+Hotel Medora Auri|h|||Ulica Tina Ujevića 7|21327||121|1d9|o
+Hotel Podgorka|h|2||Branimirova obala 87|21327||12z|1d8|o
+Hotel Salines|h|||Branimirova obala 119|21327||11m|1df|o
+Hotel Sirena|h|||Obala Petra Krešimira IV 3|21327||142|1b4|o
+Landhaus Buche|mh||||||12k|1ft|o
+Vila Pasko|mh|||Obala Petra Krešimira IV 5|21327||141|1b9|o
+Villa Mandarina|mh|||Ulica Marka Marulića 12|21327||13l|1cs|o
+Villa Mozart|h|4||Kaštel 15|21327||12d|1de|o
+Villa Poquito|mh||||||1j0|26e|o
+Villa Ribar|mh|||Obala Petra Krešimira IV 81|||142|1bz|o
+Villa Stella-Anna|mh||||||10s|1g4|o
+Adria Apartmani|ap|||Ulica Marka Marulića 23|21327||13t|1cr|mo
+Apartman Senka|ap|||Prilaz Borku 3|21327||139|1dg|mo
+Apartmani Albatros|ap|||Obala Kralja Tomislava 15|21327||10v|1f0|mo
+Apartmani Boric|ap|||Ulica Ruđera Boškovića 14|21327||13d|1d9|mo
+Apartmani Dado|ap|||Ulica Marka Marulića 45|21327||13i|1d3|mo
+Apartmani Daniela|ap|||Ulica Marka Marulića 5A|21327||144|1cn|mo
+Apartmani Gabrijela|ap|||Obala Kralja Tomislava 47|21327||10y|1fi|mo
+Apartmani Kovačević|ap|||Ulica Vladimira Nazora 19|21327||120|1e4|mo
+Apartmani Lucija|ap|||Ulica Dr. Ivana Sisarića 11|21327||135|1de|mo
+Apartmani Mišo|ap|||Ulica Dr. Ivana Sisarića 13|21327||135|1df|mo
+Apartmani Slaven|ap|||Ulica Ivana Meštrovića 25|21327||11h|1e3|mo
+Apartmani Suzy|ap||||||136|1da|mo
+Apartmani Vranjes|ap|||Ulica Marka Marulića 27|21327||13q|1cs|mo
+Apartments Ante Kržanić|ap|||Put Sv. Vicenca 8|21327||11l|1e2|mo
+Apartments Boric|ap|||Hvarska ulica 3|21327||148|1c7|mo
+Apartments Garden House|ap|||Na Luci 2|21327||146|1c4|mo
+Apartments Lara|ap|||Ulica Marka Marulića 6|21327||13q|1cq|mo
+Apartments Mali Janko|ap|||Obala Petra Krešimira IV 21|21327||140|1bf|mo
+Apartments Marina|ap|||Ulica Marka Marulića 4|21327||13s|1cp|mo
+Appartement touristique (nom non renseigné)|ap|||Branimirova obala 77|21327||135|1d3|mo
+Bellevue Apartments|ap||||||112|1f3|mo
+Centar|ap|||Branimirova obala 11|21327||13s|1cd|mo
+Chalet Vrata Biokovo (Kamena Kuća)|ch|||Biokovska cesta|21327||18d|1l0|mo
+Hilda Vela|ap|||Ulica I. G. Kovačića 19|21327||14a|1ci|mo
+Medora Orbis (ex Sutikla)|cp|4||Put Sv. Vicenca 1 21327 Podgora|21327||||m|845
+Mrkušić Apartmani|ap|||Ulica Dr. Ivana Sisarića 5|21327||136|1db|mo
+Natalia|ap|4||Branimirova obala 57 21327 Podgora|21327||13f|1cv|m|854
+Orange Apartments|ap|||Ulica I. G. Kovačića 24|21327||148|1cu|mo
+Podgora Apartments Sapunarić|ap|||Ulica Ivana Meštrovića 13|21327||11p|1dt|mo
+Roko|ap|||Branimirova obala 43|21327||13m|1co|mo
+Seaside Home Apartments|ap|||Obala kralja Tomislava 23|21327||10x|1f6|mo
+Srećko|ap|||Branimirova obala 11|21327||13r|1ch|mo
+Sunce|ap|||Branimirova obala 75|21327||136|1d2|mo
+Vila Kelava|ap|||Ulica I. G. Kovačića 31|21327||14d|1cq|mo
+Villa Antunović Apartments|ap|||Prilaz Borku 1|21327||139|1de|mo
+Villa David|ap|||Branimirova obala 49|21327||13k|1cp|mo
+Villa Davorka|ap||||||14a|1fe|mo
+Villa Karmela|ap|||Obala Kralja Tomislava 33|21327||10x|1fc|mo
+Villa Lasić|ap|||Vida Mihotica 4|21327||129|1ds|mo
+Villa Maja|ap||||||153|1fc|mo
+Villa Mel|ap|||Branimirova obala 21|21327||13r|1cg|mo
+Villa Nedika|ch|||Ulica Marka Marulića 15|21327||13w|1cn|mo
+Villa Nola|ap|||Ulica I. G. Kovačića 23|21327||14a|1cr|mo
+Villa Norah|ap|||Ulica Andrije Kačića Miošića 3|21327||13a|1d6|mo
+Villa Podgorka|ap|4||Ulica I. G. Kovačića 6|21327||13x|1cb|mo
+Villa Siesta|ap||||||128|1g6|mo
+Villa Sirena|ap|||Ulica I. G. Kovačića 28|21327||148|1cx|mo
+Villa Spomenka|ap|||Branimirova obala 71|21327||137|1d1|mo

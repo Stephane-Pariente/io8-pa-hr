@@ -1,0 +1,22 @@
+@hr_cres|44.8|14.2|hr|Cres
+#59|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CRESANKA d.d. Varozina 25, 51557 Cres (31/10/2026)
+#233|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALDARKE d.o.o. Melin II/33 Cres (31/10/2026)
+#341|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GEO-TEO d.o.o. Put Brajdi 16, 51557 Cres (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+#754|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt Brajdi, v. Bruno Šare Beli bb, 51557 Cres (31/10/2026)
+Kimen s depandansom|h|3|197|Melin 1/16 51557 Cres|51557|||||59
+The Isolano, Cres, Autograph Collection|h|5|49|Lungo mare Sv. Mikule 17, Cres||||||233
+Zlatni Lav|h|4|29|Martinšćica 18d 51557 Cres|51557|||||341
+Apartmani Erdelja|h|||Melin 2 31|51557||17v|1k1|o
+Cres|h||||||188|1lz|o
+Hotel Kimen|h||||||18g|1j6|o
+House Tomic|h|||Sveti Sidar 24|||18g|1m4|o
+Mamin San|h||||||17l|1kf|o
+Mareta|mh||||||181|1lh|o
+The Isolano|h||||||17v|1jq|o
+ACI marina Cres|x|5||Obala Sv. Benedikta 3 51557 Cres|51557||||m|727
+Apartments Villa Marija Cres|ap|||Melin 2 11|51557||184|1kv|mo
+Brajdi|cp|2||Beli bb 51557 Cres|51557||||m|754
+Chalet (nom non renseigné)|ch|||Stara Gavza|51557||1be|1hb|mo
+Kovačine|cp|4||Melin 1/20 51557 Cres|51557||194|1i7|m|59
+Stara Gavza|ap|||Stara Gavza|51557||1b4|1hr|mo

@@ -1,0 +1,14 @@
+@hr_metkovic|42.9|17.4|hr|Metković
+#337|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DANAK d.o.o. Splitska 57/A, 20350 Metković (31/10/2026)
+#578|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SOKO COMMERCE d.o.o. Splitska 55, 20350 Metković (31/10/2026)
+#598|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MB obrt za ugostiteljstvo, vl. Ivana Bajo Matice Hrvatske 6, 20350 Metković (31/10/2026)
+#711|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL RESTAURANT TURIZAM VILLA NERETVA d.o.o. Splitska ulica 14, Krvavac II, 20350 Metković (31/10/2026)
+Narenta (ex Dalmacija)|h|3|29|Splitska 57/A 20350 Metković|20350|||||337
+Metković (ex Metković s depandansom)|h|3|15|Splitska 55 20350 Metković|20350|||||578
+Mb|h|3|14|Matice Hrvatske 6 20350 Metković|20350|||||598
+Hotel Restaurant Villa Neretva|h|3|6|Krvavac II, Splitska 14 20350 Metković|20350||xg|1gn||711
+Hotel Narona|h||||||16u|1xe|o
+Metković|h|3|||||145|1q7|o
+Narenta|h||||||13u|1q4|o
+Napuštena vojna baraka|ch||||||17g|1d6|mo
+Studio apartman Antonio|ap||||||14u|1v2|mo

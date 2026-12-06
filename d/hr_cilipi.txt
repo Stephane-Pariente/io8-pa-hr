@@ -1,0 +1,7 @@
+@hr_cilipi|42.4|18.1|hr|Čilipi
+#595|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OKUSI KONAVALA d.o.o. Bistroče 67, 20213 Čilipi (31/10/2026)
+Konavle|h|3|14|Bistroće 67 20213 Čilipi|20213|||||595
+Le Petit Apartment & Room|ap||2|Močići 3b|20213||185|183|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16d|19u|mo
+Sky Apartments|ap||||||19d|15m|mo
+Villa Tereza|ch|||Rusići 2|20213||17p|19p|mo

@@ -1,0 +1,6 @@
+@hr_rozat|42.5|18.0|hr|Rožat
+Hostel Dubrovnik Central|ah||||||1c0|11s|o
+Marine Hostel Dubrovnik|ah||||||1c1|11s|o
+RozART apartment|ap||2|Rožat Donji 11|20236||1c3|10q|mo
+Apartments|ap||||||1ay|10p|mo
+Apartments Silvija|ap|||Rožat gornji 81|||1bz|z5|mo

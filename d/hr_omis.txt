@@ -1,0 +1,50 @@
+@hr_omis|43.3|16.5|hr|Omiš
+#129|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANDRO INTERNACIONAL d.o.o., Trg kralja Tomislava 6, 21310 Omiš (31/10/2026)
+#147|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DALMA BRZET d.o.o. Put Skalica 5, 21310 Omiš (31/10/2026)
+#438|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Hotel VILLA DVOR, obrt za ugostiteljstvo, građevinarstvo i proizvodnju, vl. Matej Ćurlin Mosorska 13, 21310 Omiš (31/10/2026)
+#759|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDAN d.o.o., 9. rujan 1/H, Žminj (31/10/2026)
+#795|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HRBAT d.o.o. Gajeva 48, 21209 Mravince (31/10/2026)
+Plaža|h|4|90|Trg kralja Tomislava 6 21310 Omiš|21310||13o|1hg||129
+Villa Dvor|h|3|23|Mosorska c. 13 21310 Omiš|21310||14v|1hh||438
+Mima's Rooms|mh|4|3|Matije Gubca 1|21310||142|1hg|o
+Apartman Lola|mh||||||140|1hn|o
+Apartman Tanja|mh||||||13k|1i5|o
+Villa Denis|mh|2|||||xh|1mk|o
+Villa Lana|mh|4|||||xk|1mn|o
+Villa MiraMar|h|||Put Nemire 63|21310||y8|1mg|o
+Brzet|x|3|88|Brzet 13 21310 Omiš|21310||11b|1kn|m|147
+Pansion Star|ap||9||||xp|1n6|mo
+Apartmani Mateo & Andrea|ap||6||||xy|1mj|mo
+Villa Zdenko|ap||3||||ya|1mk|mo
+Apartman Emmi|ap|||Zakučac 20|21310||16n|1iw|mo
+Apartman Živković|ap||||||y0|1mi|mo
+Apartmani Ani|ap||||||xw|1mk|mo
+Apartmani Golubica|ap||||||ye|1mf|mo
+Apartmani Ivana i Darko Zeljković|ap||||||yf|1mo|mo
+Apartmani Kojan|ap||||||xu|1mv|mo
+Apartmani Marija & Filip Tomasović|ap||||||xr|1n2|mo
+Apartmani Mušac|ap|||Nemira IX 4|21310||y3|1mu|mo
+Apartmani Panorama|ap||||||xo|1mh|mo
+Apartments A & L Šabić|ap||||||xj|1na|mo
+Apartments Marušić|ap||||||xa|1n4|mo
+Apartments Perdijic Nemira|ap||||||ya|1mp|mo
+Appartement touristique (nom non renseigné)|ap||||||13b|1in|mo
+Appartement touristique (nom non renseigné)|ap||||||xu|1mm|mo
+Atila Damir|ap||||||y5|1mt|mo
+Camp Almissa (ex Galeb)|cp|4||Vukovarska 7, Omiš|||||m|759
+Chalet (nom non renseigné)|ch||||||16h|1uo|mo
+Galeb|cp|3||Vukovarska 7 21310 Omiš|21310||||m|759
+Hrbat|ap|3||Put Nemire 61 21310 Omiš|21310||||m|795
+Sea Star Beach Apartments|ap||||||y5|1mg|mo
+Studio Apartman|ap||||||xm|1mn|mo
+Urban Edge Apartmani|ap||||||xr|1ml|mo
+Villa Angels|ap||||||xo|1mp|mo
+Villa Begic|ap||||||y5|1md|mo
+Villa Daniel|ap||||||xq|1mq|mo
+Villa Romana|ap||||||yb|1mf|mo
+Villa Sunset|ap||||||yn|1mc|mo
+Villa Veronika|ap||||||xz|1mf|mo
+Villla Ina|ap||||||xe|1n1|mo
+Villla Marija|ap||||||x9|1mw|mo
+Villla Zrinka|ap||||||xc|1n3|mo
+Vukasović|ap||||||xr|1mz|mo

@@ -1,0 +1,4 @@
+@hr_brinje|0|0|hr|Brinje
+#654|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MILLEM INŽENJERING d.o.o. Dr. Franje Tuđmana 10, 53000 Gospić (31/10/2026)
+Lika Jug|h|3|11|Odmorište jug, PUO Brinje, Autocesta ZG-ST, Dionica Tunel Mala Kapela-Žuta Lokva 53260 Brinje|53260|||||654
+Lika Sjever|h|3|11|Odmorište sjever, PUO Brinje, Autocesta ZG-ST, Dionica Tunel Mala Kapela-Žuta Lokva 53260 Brinje|53260|||||654

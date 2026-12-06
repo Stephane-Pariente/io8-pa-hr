@@ -1,0 +1,10 @@
+@hr_mimice|43.3|16.7|hr|Mimice
+#298|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TIHA UVALA d.o.o. Mišina 46, 21000 Split (31/10/2026)
+Pleter s depandansom|h|4|35|Prilaz moru 68 21318 Mimice|21318|||||298
+Apartments Tom|mh||4|Kralja Tomislava 38|21318||sx|st|o
+Apartments Mara|mh||3|Kralja Tomislava 31|21318||t0|sm|o
+Apartmani Lucija|ap|||Kralja Tomislava 46|21318||t3|ui|mo
+Apartmani Sovulj|ap||||||12i|sz|mo
+Apartments Ljiljana|ap|||Prilaz moru 64|21318||t6|u6|mo
+Appartement touristique (nom non renseigné)|ap||||||t7|u1|mo
+Kennedy Apartments|ap||||||sy|vn|mo

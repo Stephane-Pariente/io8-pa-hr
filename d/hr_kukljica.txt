@@ -1,0 +1,5 @@
+@hr_kukljica|43.9|15.1|hr|Kukljica
+Maria|mh||||||129|158|o
+App. Martinovic|ch|3|3|Ulica VIII 22A|||10y|155|mo
+Apartmani Sapina|ap|||Ulica IX 36c|||103|15u|mo
+Villa Sonya|ch|||2|||10u|154|mo

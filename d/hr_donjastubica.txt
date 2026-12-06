@@ -1,0 +1,14 @@
+@hr_donjastubica|45.8|15.8|hr|Donja Stubica
+#254|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDAN d.o.o., 9.rujna 1/H, 52341 Žminj (31/10/2026)
+Terme Jezerčica|h|4|43|Toplička cesta 80, 49240 Donja Stubica|49240||1eo|17d||254
+Hiže na bregu|mh||||||1b0|1kr|o
+10|ch||||||1ek|16w|mo
+11|ch||||||1ej|16v|mo
+12|ch||||||1ej|16t|mo
+13|ch||||||1ei|16r|mo
+14|ch||||||1eh|16q|mo
+15|ch||||||1eh|16o|mo
+6|ch||||||1ek|16u|mo
+7|ch||||||1en|16y|mo
+8|ch||||||1em|16x|mo
+Terme Jezerčica|cp|4||Toplička 80 49240 Donja Stubica|49240||1eo|17d|m|254

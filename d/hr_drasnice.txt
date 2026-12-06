@@ -1,0 +1,8 @@
+@hr_drasnice|43.1|17.0|hr|Drašnice
+Leut|mh||||||vd|v4|o
+Plaža|h||||||vi|uy|o
+Apartman Blaženka|ap|||Soline 37|21328||wt|tz|mo
+Apartmani Petra|ap||||||x6|u3|mo
+Hrstich apartments|ap|||Soline 103|21328||wu|ub|mo
+Villa Leona|ap||||||v7|va|mo
+Villa St. George|ap||||||wp|ub|mo

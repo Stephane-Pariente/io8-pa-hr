@@ -1,0 +1,17 @@
+@hr_opuzen|42.8|17.3|hr|Opuzen
+#534|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : COGITO j.d.o.o. Zrinsko-frankopanska 101/1, 20355 Opuzen (31/10/2026)
+#892|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKI OBRT LUI, vl.Luka Zonjić Stjepana Radića 9, 20355 Opuzen (31/10/2026)
+Merlot|h|3|17|Podgradina 179/1 20355 Opuzen|20355||1lt|1xq||534
+Delta|mo||11|Fort Opus|20355||1oc|21h|o
+Bonaca Rezeption Ferien Appartments|mh||||||14k|21b|o
+Casa Topic|h|||Vale 24|||1ir|1dq|o
+Guest house FOŠA|mo||||||1ok|20z|o
+Vila Cares|mo||||||14h|21h|o
+Vila Čović|mh||||||13z|21i|o
+Apartment Christina|ap||1||||1hv|1hy|mo
+Apartman IVKA|ap|||Trg kralja Tomislava 10|20355||1oa|21a|mo
+Hôtel (nom non renseigné)|h||||||13w|21a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1va|1k4|mo
+Rio|cp|2||Ušće 20355 Opuzen|20355||||m|892
+Villa Marija|ap|||Duboka 144|||14l|1uv|mo
+Villa Opuzen|ap|||Prantrnovo 7|20355||1ny|21b|mo

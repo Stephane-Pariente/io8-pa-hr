@@ -1,0 +1,6 @@
+@hr_kozarica|42.6|17.3|hr|Kozarica
+Apartmani Dora|mh||||||1cy|19c|o
+Apartmani Kristijan|mh||||||1d0|199|o
+Pansion Hazdovac|mh||||||1cy|19p|o
+Villa Radulj|h|||Kozarica 1|||1ct|19o|o
+Villa Vincencia|mh|||6|||1cy|19l|o

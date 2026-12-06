@@ -1,0 +1,23 @@
+@hr_arbanija|43.4|16.1|hr|Arbanija
+#260|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BLIZINA d.o.o. Cesta Kaštel Kambelovac bb, 21214 Kaštel Kambelovac (31/10/2026)
+#489|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL VILA TINA, obrt za ugostiteljstvo, vl. Krešimir Šalov Cesta Domovinske zahvalnosti 63, 21224 Arbanija (31/10/2026)
+Sveti Križ|h|4|41|Ulica domovinske zahvalnosti 1 21224 Arbanija|21224||vi|1he||260
+Vila Tina|h|3|20|Cesta Domovinske zahvalnosti 63 21224 Arbanija|21224||v1|1kx||489
+Apartments by the sea Mastrinka - 1005|mh|3|||||v8|1fi|o
+Vila Rozarija|mh|||Belasova ulica 19|||v7|1jy|o
+Villa Malo More|h||||||uu|1ld|o
+Villa Sv. Križ|h|||Domovinske zahvalnosti 1|21224||vm|1ha|o
+Apartman Maša|ap|||Belasova ulica 20|||uz|1k1|mo
+Apartment Aida|ap|||Put Krčića 11|21220||ut|1kv|mo
+Apartment Arbanija 35|ap|||Put Krčića 23a|||ur|1kr|mo
+Apartment Boris|ap||||||ut|1la|mo
+Apartment Nola|ap|||Put Krčića 38|21220||uk|1l1|mo
+Apartments David|ap||||||uv|1l7|mo
+Apartments Jelica|ap|||Put Krčića 29|21220||ur|1kp|mo
+Apartments Tamaris|ap|||Put Krčića 20|21220||un|1ks|mo
+Apartments in Villa Top Trogir|ap|||Put Krčića 30|21220||ul|1ky|mo
+Appartement touristique (nom non renseigné)|ap||||||ut|1la|mo
+Maribela Apartment|ap||||||ut|1lb|mo
+Villa Bua|ap||||||ux|1l5|mo
+Villa Gloria|ap|||Put Krčića 33|21220||ul|1l9|mo
+Villa Nostra|ap|||Put Krčića 11a|||uu|1l1|mo

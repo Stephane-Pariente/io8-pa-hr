@@ -1,0 +1,6 @@
+@hr_povljana|44.2|14.9|hr|Povljana
+#736|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NOVA CAMPING d.o.o. Put Rastavca 10, Povljana (31/10/2026)
+#880|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ČISTOĆA POVLJANA d.o.o. Trg bana Josipa Jelačića 13A, Povljana (31/10/2026)
+Aminess Avalona Camping Resort|cp|5||Put Rastavnca 10, Povljana|||12b|1im|m|736
+Porat|cp|2||Put Hršice 2a, Povljana|||||m|880
+Talaferna Residences|ch||||||11t|1kj|mo

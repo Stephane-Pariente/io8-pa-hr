@@ -1,0 +1,15 @@
+@hr_kaldanija|45.3|13.5|hr|Kaldanija
+Ankica app|mh||||||144|16a|o
+Apartments & Restaurant "Lovac"|mh|||31|||13n|10c|o
+Casa Maria|mh||||||13q|14v|o
+Ferienhaus Bučić|mh||||||14l|144|o
+Ferienhaus Mira|mh||||||14s|154|o
+Holiday home Suzana|mh||||||14o|14z|o
+House Kalin|mh||||||14s|14v|o
+Pure Luxury Villa|mh||||||13y|14w|o
+Tri palme|mh|||28c|||149|107|o
+Villa Eva|mh||||||146|169|o
+Villa Martina|mh||||||14b|15u|o
+Villa Morena|mh||||||14a|165|o
+Villa Palma|mh||||||141|14o|o
+Villa dolcea Kastl|mh||||||14c|16p|o

@@ -1,0 +1,9 @@
+@hr_cizici|45.0|14.4|hr|Čižići
+Villa Roze|mh|||Tribulje 15|||12i|1fk|o
+Villa Argenta|ap|4|3|Čižići 310E|51514||178|1ik|mo
+Villa Lavandula|ap|4|3|Čižići 310E|51514||178|1ij|mo
+Villa Rosa|ap|4|3|Čižići 310E|51514||179|1il|mo
+Villa Aurea|ap|5|2|Čižići 310E|51514||178|1il|mo
+Villa Olea|ap|4|2|Čižići 310E|51514||178|1ik|mo
+Apartmani Citković|ap|||315|51514||17k|1j3|mo
+Appartement touristique (nom non renseigné)|ap||||||16p|1iu|mo

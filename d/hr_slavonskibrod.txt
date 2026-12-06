@@ -1,0 +1,19 @@
+@hr_slavonskibrod|45.0|17.9|hr|Slavonski Brod
+#281|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ĐURO ĐAKOVIĆ STAN d.o.o. Dr. Mile Budaka 1, 35000 Slavonski Brod (31/10/2026)
+#527|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT HOTEL LUCIĆ, vl. Ruža Lucić Petra Krešimira IV br. 45, 35000 Slavonski Brod (31/10/2026)
+#529|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EKO GARTEN d.o.o., Maka Dizdara 2, Slavonski Brod (31/10/2026)
+Art|h|4|37|Nikole Zrinskog 44 35000 Slavonski Brod|35000||17m|wz||281
+Central|h|3|17|Petra Krešimira IV br. 45 35000 Slavonski Brod|35000|||||527
+Hotel Garten s depandansama|h|3|17|Vinogorska 69, Slavonski Brod||||||529
+Savus|h|4|13|Dr. Ante Starčevića 2a 35000 Slavonski Brod|35000||16n|v6||281
+Hostel Levicki|ah||7|Trg Stjepana Miletića 1|35000||16l|uv|o
+Apartmani na Savi|mh|||Šetalište braće Radić|35000||16f|vt|o
+Apartment "Dina"|mh||||||1aj|11h|o
+Apartment Val|mh||||||18o|xp|o
+Hotel Garten|h|||Vinogorska 69|35000||1fa|su|o
+Pansion Antonio|mh|||Frane Bulića 22|35000||1gj|up|o
+Sobe Levicki|mh|||Ante Starčevića 4|35000||16m|v8|o
+Villa Herbarium|mh|||Ulica Svetog Florijana|35000||167|x6|o
+Zvjezdane noći|mh||||||1e6|12w|o
+Apartmani Peyton|ap|||Ulica Nikole Zrinskog 80|35000||17z|y2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica dr. Mile Budaka 89|||19l|yj|mo

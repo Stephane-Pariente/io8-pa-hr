@@ -1,0 +1,5 @@
+@hr_jadranovo|45.1|14.5|hr|Jadranovo
+Apartments Oaza|mh||||||za|x5|o
+Villa Ana|h||||||yl|x9|o
+Appartement touristique (nom non renseigné)|ap|||Primorska 28|51264||10e|w1|mo
+Villa Americana|ap|||Popovici 1|||108|xw|mo

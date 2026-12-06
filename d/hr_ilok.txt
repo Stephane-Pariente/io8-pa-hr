@@ -1,0 +1,10 @@
+@hr_ilok|45.1|19.2|hr|Ilok
+#333|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ILOČKI PODRUMI d.d. Dr. Franje Tuđmana 72, 32236 Ilok (31/10/2026)
+#545|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TOKA-PROMET d.o.o. Kralja Tomislava 23, 32236 Ilok (31/10/2026)
+Dunav s depandansom|h|4|16|Julija Benešića 62 32236 Ilok|32236|||||545
+Dunav|h|3|||32236||103|1e2|o
+Hostel Old Town Cinema|ah|||Ulica Julija Benešića 42|32236||yo|1e1|o
+Pansion Masarini|mh||||||y3|1d9|o
+Stari podrumi|h|||Šetalište o. Mladena Barbarića 6|32236||yk|1bq|o
+Stari podrum|x|3|30|Šetalište O. M. Barbarića 4 32236 Ilok|32236||||m|333
+Ladanjsko imanje Principovac|x|4|6|Principovac 1 32236 Ilok|32236||||m|333

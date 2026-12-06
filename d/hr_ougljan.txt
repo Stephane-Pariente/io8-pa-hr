@@ -1,0 +1,8 @@
+@hr_ougljan|43.9|15.0|hr|o.Ugljan
+#627|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DUNATOVI DVORI d.o.o., Kod Sv. Ante 1, Preko, o.Ugljan (31/10/2026)
+#628|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : DUNATOVI DVORI d.o.o., Kod Sv. Ante 1, Preko, o.Ugljan (31/10/2026)
+Dunatovi Dvori|h|4|12|Kod Sv. Ante 1, Preko, o.Ugljan|||1e1|1gu||627
+Dunatovi dvori|h|4|12|Kod Sv.Ante 1, Preko, o.Ugljan|||1e1|1gu||628
+Dom na Mediteranu|ah||||||18y|1m5|o
+Apartman Mate|ap||||||1do|1gu|mo
+Villa Dinastija|ap|||Otočka cesta 2|23273||1aw|1j2|mo

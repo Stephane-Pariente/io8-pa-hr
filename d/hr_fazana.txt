@@ -1,0 +1,31 @@
+@hr_fazana|44.8|13.5|hr|Fažana
+#679|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TERRA REX d.o.o. Trg Stare škole 2, Fažana (31/10/2026)
+#722|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : KERŠIN TURIZAM d.o.o., Piazza Grande 8, Fažana (31/10/2026)
+#747|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : INDUSTRIAL PROJECTS industrijski, komercijalni projekti i putnička agencija d.o.o. Dragonja 115, 52212 Fažana (31/10/2026)
+#871|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BRIJUNI RIVIJERA d.o.o. Riva 8, 52100 Pula (31/10/2026)
+Marina|h|3|9|Trg Stare škole2 52212 Fažana|52212|||||679
+Chersin|h||4|Piazza Grande 8, Fažana|||zk|2cd||722
+Apartman Goga|mh||||||xd|2fj|o
+Apartments Škoravić|mh||||||y8|2de|o
+Croatia|mh||||||10v|2d7|o
+Hotel Karmen|h|2|||||wr|22d|o
+Hotel Neptun-Istra|h|3|||||wb|22x|o
+Konoba Feral|h|||Ulica boraca 11|||z2|2c9|o
+Milovan|mh||||||wn|2gl|o
+Vila Dubravka|h||||||t8|23d|o
+Vila Lovorka|h||||||tq|23j|o
+Vila Primorka|h||||||t5|23h|o
+Villetta Phasiana|h|||Trg Sv. Kuzme i Damjana 1|||zf|2c5|o
+Apartmani Milić|ap||8|Matije Vlačića Flaciusa 8|52212||yf|2dg|mo
+Baretini - Holiday Home|ch||5|Proštin 18|52212||11b|2d6|mo
+Baretini - Fažana guesthouse|ap||4|Proštin 18A|52212||11d|2d7|mo
+Apartmani Vila in Lavanda|ap||||||u6|2hm|mo
+Appartement touristique (nom non renseigné)|ap||||||yi|2d4|mo
+Bi Village|ap|3||Dragonja 115 52212 Fažana|52212||wd|2ds|m|747
+Bi Village|cp|4||Dragonja 115 (Valbandon) 52212 Fažana|52212||wd|2ds|m|747
+Drandic|ch|||Ruže Petrović 21|52212||117|2cn|mo
+Pineta|cp|2||Perojska šuma bb 52212 Fažana|52212||2ol|s3|m|871
+Villa Asteria|ch||||||10e|2bu|mo
+Villa Nina|ap|||Braće Ilić 52b|52212||y3|2cp|mo
+Villa Tereza|ch|||Proštin 22|52212||11d|2db|mo
+Villa Velina|ap|||Istarska 28|52212||y9|2cv|mo

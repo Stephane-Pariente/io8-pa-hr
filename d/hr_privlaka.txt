@@ -1,0 +1,24 @@
+@hr_privlaka|44.1|15.0|hr|Privlaka
+#380|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZOBIĆ INVEST d.o.o. Miklavac 139, 40315 Mursko Središće (31/10/2026)
+#742|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TELUM TURIZAM d.o.o. Sv. Vinka Paulskog 14a, 23000 Zadar (31/10/2026)
+#777|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DALMACIJA TURIZAM d.o.o. Put Podvornic 37, 23233 Privlaka (31/10/2026)
+#907|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANTE I IVAN j.d.o.o. Ulica put mula 26, 23233 Privlaka (31/10/2026)
+Laguna|h|4|25|Put Bilotinjaka 4 23233 Privlaka|23233|||||380
+ELLA mobile home|mh||2|Ulica Ivana Pavla II. 40|23233||17n|yr|o
+Apartmani Dujlović|mh|||Sabunike I 32|23223||16s|184|o
+Apartmani Kruna|mh|||Sabunike VI 35|23223||188|19d|o
+Plava Laguna|h|||Sabunike VI 18|23223||186|194|o
+Villa Casa Mia|mh|||Sabunike V 65|23223||182|193|o
+Apartment Lucija|ap||1|Stjepana Radića 4|||19q|x5|mo
+Anin apartman|ap||||||12v|155|mo
+Appartement touristique (nom non renseigné)|ap||||||187|18o|mo
+Appartement touristique (nom non renseigné)|ap||||||17x|193|mo
+Autocamp Arcadia|cp|3||Put Mula 50 23233 Privlaka|23233||||m|742
+Dalmacija (ex Maritime)|cp|2||Ivana Pavla II 23233 Privlaka|23233||||m|777
+Fabijan|ap||||||17w|18e|mo
+Florijan apartments|ap|||23232|||12u|15t|mo
+Holiday Apartment Privlaka 05|ap||||||12s|155|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17q|19n|mo
+Murgic|ap||||||17v|195|mo
+Stari Jadran|ap||||||18g|198|mo
+Tabor|cp|3||Put mula 36 23233 Privlaka|23233||||m|907

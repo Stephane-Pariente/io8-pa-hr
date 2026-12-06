@@ -1,0 +1,139 @@
+@hr_rovinj|44.9|13.5|hr|Rovinj
+#14|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAISTRA d.d. Obala Vladimira Nazora 6, 52210 Rovinj (31/10/2026)
+#48|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALALTA d.o.o. Lim 7, 52210 Rovinj (31/10/2026)
+#427|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : PINE BEACH d.d. 9. rujan 1H, Žminj (31/10/2026)
+#472|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PROVIDUS d.o.o. Pusta 5a, 52210 Rovinj (31/10/2026)
+#474|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BOUTIQUE HOTEL LILI, obrt za ugostiteljstvo, vl. Marijan Starešinić Andrije Mohorovčića 16, 52210 Rovinj (31/10/2026)
+#487|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŠKVER, Obrt za ugostiteljstvo, vl. Serđo Pifar, Nazorova ulica 16, Rovinj (31/10/2026)
+#521|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MAJON d.o.o., Bregovita 1, Rovinj (31/10/2026)
+#626|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL DELFIN d.o.o. Obala Vladimira Nazora 4, 52210 Rovinj (31/10/2026)
+#708|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DILIGO B. d.o.o. Grisia 28, 52210 Rovinj (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+#850|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MON PARADIS, obrt za ugpstiteljstvo, vl. Aurora Cetinski Veštar 6, 52210 Rovinj (31/10/2026)
+#881|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ČIČILO d.o.o. Aleja Porton Biondi 1, 52210 Rovinj (31/10/2026)
+#914|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NERINA, Obrt za ugostiteljstvo, vl. Sandi Zović Polari 5, 52210 Rovinj (31/10/2026)
+#915|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STUDIO D.P. d.o.o. M. Benussi 15, 52210 Rovinj (31/10/2026)
+Island hotel Istra s depandansom All Suites Hotel Istra|h|4|358|Crveni otok 1 52210 Rovinj|52210|||||14
+Eden|h|4|325|Luja Adamovića 33 52210 Rovinj|52210|||||14
+Amarin|h|4|280|T.N. "Val de Lesso" 5 52210 Rovinj|52210||1kz|y3||14
+Grand Park Hotel Rovinj|h|5|209|1|||1cq|121|o
+Grand Park Hotel Rovinj (ex Park)|h|5|209|Smareglijeva ulica - Via Antonio Smareglia 1A 52210 Rovinj|52210|||||14
+Katarina s depandansom|h|3|120|Otok Katarina 1 52210 Rovinj|52210|||||14
+Monte Mulini|h|5|101|A. Smareglia 3 52210 Rovinj|52210||1bz|120||14
+Angelo D'Oro|h||23|V.Švalbe br. 38-42, Rovinj|||1f4|10m||427
+Arupinum|h|4|20|Luje Adamovića 29 52210 Rovinj|52210||1cp|139||472
+Boutique Hotel Lili|h|4|20|Andrije Mohorovičića 16 52210 Rovinj|52210|||||474
+Squero|h|4|20|Nazorova ulica 16, Rovinj||||||487
+Adriatic|h|4|18|Obala Pina Budicina 16, Rovinj||||||14
+Villa Valdibora|h||18|Silvano Chiurco 8, Rovinj|||1eu|10y||521
+Delfin|h|4|12|Obala Vladimira Nazora 4 52210 Rovinj|52210|||||626
+Hotel Boutique Natka|h|4|6|Žminjska 6 52210 Rovinj|52210|||||708
+Tre Porte Rovinj|h||6|Zdenac 9|52210||1ep|116|o
+Casa Amando|h|4|5|Ulica Bregovita 9|52210||1ey|10s|o
+Apartments iskra|mh||4|Mohorovičića ulica 24|52210||1cr|13g|o
+AURA Residence|ah||||||1c3|148|o
+Amarin Family Hotel|h|4||Val de Lesso 5|52210||1k9|yl|o
+Apartman Norina|mh||||||1bn|16w|o
+Apartmani Massimo|mh|||Laste 5|52210||1hc|13w|o
+Apartmani Mirko Rovinj|mh|||Ulica Campolongo 7|||1gz|157|o
+Apartmani Ređina|mh||||||1bt|14q|o
+Apartmani Vidaković|mh||||||1fw|14w|o
+Apartments DAvorka|h|||Ulica Andrija Mohorovičić 8|52210||1cs|13s|o
+Appartments Lea|mh|||Vjekoslava Spincica 28|52210||1cm|16m|o
+B&B Valbruna|mh||||||1cf|16h|o
+Baron Gautsch|mh|||Ulica Ivana Matetića-Ronjgova 7|52210||1cz|132|o
+Bluebini Heritage Hotel|h|||Poljana Sv. Tome 3a;3b|52210||1ex|10t|o
+CUVI appartments|ah||||||1ah|14n|o
+Casa Garzotto Boutique Hotel|h|||Ulica Garzotto 8|||1em|10y|o
+Casa Ivona|mh||||||1en|10l|o
+Casa Saina|mh|||Ulica Centener 1|52210||1cy|14d|o
+Central Apartments Circolo|mh|||Andree Milosse 2|52210||1ej|126|o
+Emilia apartments|mh|||Ulica Lacosercio 9|52210||1g0|15z|o
+Guest House Aurora|mh|||Prolaz Milana Macana 8|||1en|13r|o
+Island Hotel Istra****|h|4|||||188|yk|o
+Island Hotel Katarina|h|3|||||1db|103|o
+Latis apartment|ah||||||1e8|15w|o
+Lone|h||||||1c1|12m|o
+Number 9|mh|||Ulica Ivana Matetića-Ronjgova 9|52210||1cz|12z|o
+Pansion Vega|mh|||Ulica Braće Pesel 1|||1eb|14p|o
+Porta Antica|h||||52210||1eh|113|o
+Residence Rovinj &|h|4|||||1cj|15y|o
+Romano|mh|||Ulica Eugena Kumičića 1|52210||1bo|15o|o
+Rooms Erik|mh||||||1fa|14i|o
+Studio Ana|mh|||Zdenac 2|||1eo|115|o
+Studio Apartman DALINO|mh||||||1ey|11i|o
+Sveti Ivan|mh||||||13r|vp|o
+Vila Marija|mh|||Ulica Richarda Schaudina 3|52210||1gg|13g|o
+Villa Ema|mh||||||1kj|zr|o
+Villa Istria Rovinj|mh||||||1c2|14l|o
+Villa Kristina|h|||Ulica Luje Adamovića 16|52210||1co|13g|o
+Villa Ladavac|mh||||||1ed|14k|o
+Villa Lili|h|||Mohorovičića ulica 16|52210||1ct|13m|o
+Villa Mara|mh|||Fažanska ulica 3b|52210||1dv|180|o
+Villa Marea|mh|||Vukovarska ulica 8|52210||1bl|15y|o
+Villa Mathohanca|h|||Ulica Ivana Matetića-Ronjgova 8|52210||1cw|12x|o
+Villa Mattossi|mh|||Zagrebačka 39|52210||1cr|140|o
+Villa tuttorotto|h|||Dvor Massatto 4|52210||1ei|110|o
+casa a Rovigno|mh|||Zagrebačka 21|||1cr|14a|o
+Valalta|x|3|219|Cesta za Valaltu - Lim 7 52210 Rovinj|52210||1qp|zq|m|48
+Villas Rubin|x|3|85|Villas Rubin 1 52210 Rovinj|52210||||m|14
+Apartments Alea|ap||3|Ulica Eugena Kumičića 4|52210||1bn|15i|mo
+Studio Istra|ap||3|Ulica Ljudevita Gaja 12|52210||1d1|16m|mo
+Mima|ap||2|Vijenac Franje Glavinića 19|52210||1fh|14g|mo
+ACI marina Rovinj|x|5||Šetalište Vijeća Europe 1 52210 Rovinj|52210||||m|727
+Alba Apartments|ap||||||1cq|14e|mo
+Amarin|x|4||T.N. "Monsena" 2 52210 Rovinj|52210||1kz|y3|m|14
+Amarin|cp|4||T.N.Monsena 1, Rovinj|||1kz|y3|m|14
+Apartman Sobe|ap||||||1ds|13k|mo
+Apartmani Kimi|ap||||||19b|1h0|mo
+Apartmani Palma|ap|||Labinske Republike 4|52210||1gm|13u|mo
+Apartment Krizmanić|ap|||Fontana 2a|52210||1dv|139|mo
+Apartment Mirela|ap|||Naselje Cocaletto 4a|52210||19f|1gt|mo
+Apartment The Golden Well|ap|||Naselje Cocaletto 4|52210||19e|1gu|mo
+Apartments Ares|ap||||||1br|15t|mo
+Apartments Kump|ap|||Monpeloso 4|52210||1k5|109|mo
+Apartments Ragusa|ap|||Ulica Dubrovačka 15|52210||1ew|152|mo
+Apartments and Rooms Villa Rosa|ap|||Istarska ulica 32A|52210||1e7|14i|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Garzotto 13|||1en|10t|mo
+Appartement touristique (nom non renseigné)|ap|3||Ulica Mattea Benussija 8|52210||1e0|136|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1f0|15e|mo
+Auberge de jeunesse (nom non renseigné)|ah|||16|||1bx|151|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1c7|14n|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1bf|15m|mo
+Bazilika|ch|||Bazilika 4|52210||1ln|13c|mo
+Casa Allegra - House da mamma|ch|||Ulica Savičentska 13|52210||1ep|10q|mo
+Casa Allegra - House da papa|ch|||Ulica Savičentska 17|52210||1ep|10p|mo
+Casa Matteotti|ap|3||Trg Matteotti 8|52210||1eo|114|mo
+Casa Paola|ap|3||Stube iza tvrđave 3|52210||1f3|10j|mo
+Casa Vittoria|ap|||Ulica Remigija Devescovija 8|52210||1ek|10w|mo
+Celestina|ch|3||Braće Pesel 5|||1e8|14n|mo
+Cvek 2|ap|||Ljudevita Gaja 3|||1d1|16e|mo
+Figarola|ap||||||1jp|105|mo
+Guest house Subiak|ap|||Ulica Domenica Medelina 6|52210||1en|14g|mo
+Hôtel (nom non renseigné)|h||||||1bk|15j|mo
+Hôtel (nom non renseigné)|h||||||1pv|10c|mo
+Hôtel (nom non renseigné)|h||||||1c2|15b|mo
+Il giardino degli ulivi|ap|||Put Valsaresi 4|||1kw|125|mo
+Krelja|ap|2||Ulica Bregovita 35|52210||1f1|10l|mo
+Kseni Accommodation|ap||||||1dq|139|mo
+Maison d'hôtes (nom non renseigné)|mh|||Žminjska 45|52210||1di|171|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica Josipa Tankovića 4|52210||1ge|13g|mo
+Meynuel|ap||||||1es|10u|mo
+Mon Paradis|cp|2||Veštar 6 52210 Rovinj|52210||15j|1gp|m|850
+Monte Holiday Home|ap|||Montalbano 46|52210||1er|10d|mo
+Oaza|ap|3||Edmonda De Amicisa 10|52210||1et|11j|mo
+Polari|cp|4||Polari 1 52210 Rovinj|52210||180|1c5|m|14
+Porat|ap|3||Trg Matteotti 3|52210||1en|113|mo
+Porton Biondi|cp|2||Aleja Porton Biondi 1 52210 Rovinj|52210||1i8|13p|m|881
+Rovinj apartman|ap|||Domenica Segalla 2|52210||1ew|13z|mo
+Sanja|ap|2||Ulica Antonia Coane 3|52210||1ff|14t|mo
+Seaview|ap|4||Ulica Vladimira Švalbe 5|52210||1ew|112|mo
+Tamburini|ap|4||Ulica Antonia Coane 12|52210||1fm|14f|mo
+Tre Marie|ap||||||1k3|117|mo
+Ulika|cp|4||Polari 5 52210 Rovinj|52210||||m|914
+Val Saline|cp|4||Cesta za Valaltu Lim 7A 52210 Rovinj|52210||1ol|z9|m|48
+Val Vidal|cp|2||Veštar 5a 52210 Rovinj|52210||15q|1hh|m|915
+Vanda|ap|||Ulica Antonia Coane 6|52210||1fe|14q|mo
+Veštar|cp|5||Veštar 1 52210 Rovinj|52210||16b|1g1|m|14
+Villa Purić|ap||||||1gh|14u|mo
+Zaharija|ap|||Ulica Antonia Coane 8|52210||1fi|14i|mo

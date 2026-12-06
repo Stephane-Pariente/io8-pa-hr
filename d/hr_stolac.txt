@@ -1,0 +1,5 @@
+@hr_stolac|44.8|14.8|hr|Stolac
+Kuća za odmor ARIJA|mh||4|Stolac 74 A|||194|175|o
+Jablan|mh|3||seniska draga 21|||1bc|1c2|o
+Putnik|mh|3|||||1d0|1ie|o
+Maison d'hôtes (nom non renseigné)|mh||||||1i0|2eh|mo

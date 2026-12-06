@@ -1,0 +1,4 @@
+@hr_tuheljsketoplice|0|0|hr|Tuheljske Toplice
+#32|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TERME TUHELJ d.o.o. Ljudevita Gaja 4, Tuheljske toplice, 49215 Tuhelj (31/10/2026)
+Well (ex Terme Tuhelj)|h|4|264|Ljudevita Gaja 4 49215 Tuheljske Toplice|49215|||||32
+Vita|cp|5||Ljudevita Gaja 4 49215 Tuheljske Toplice|49215||||m|32

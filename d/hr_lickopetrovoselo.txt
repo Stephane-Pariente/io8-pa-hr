@@ -1,0 +1,6 @@
+@hr_lickopetrovoselo|44.7|15.6|hr|Ličko Petrovo Selo
+#196|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HAPPY TOURS d.o.o. Ličko Petrovo Selo 52, 53233 Ličko Petrovo Selo (31/10/2026)
+Lyra Hotel Plitvice|h|4|58|Ličko Petrovo Selo 52 53233 Ličko Petrovo Selo|53233|||||196
+Hostel Lana Haus|ah|||Ličko Petrovo Selo 70/1|53233||1d0|wa|o
+Lyra|h|||52|||1e6|v6|o
+Chalet (nom non renseigné)|ch||||||1d0|w6|mo

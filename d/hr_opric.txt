@@ -1,0 +1,4 @@
+@hr_opric|45.2|14.1|hr|Oprič
+Apartman Karmen|mh||||||t8|1dh|o
+Apartment Durda|ap|||Put Oprić 10|51415||sr|1d4|mo
+Villa Zita Lovran|ap|||Put braće Honovića 46|||tz|1bw|mo

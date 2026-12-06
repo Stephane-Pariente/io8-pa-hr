@@ -1,0 +1,42 @@
+@hr_jelsa|43.0|16.5|hr|Jelsa
+#53|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL HVAR d.o.o. Mala banda bb, 21465 Jelsa (31/10/2026)
+#91|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FONTANA HOTEL APARTMANI d.o.o., Jelsa 94, Jelsa (31/10/2026)
+#790|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Grebišće d.o.o. Jelsa bb, 21465 Jelsa (31/10/2026)
+#791|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TERMORAD d.o.o. Prisavlje 12, 10000 Zagreb (31/10/2026)
+#847|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JELKOM d.o.o. Vrboska Vrboska bb, 21463 Vrboska (31/10/2026)
+Hvar (ex Mina)|h|3|205|Jelsa 893 21465 Jelsa|21465|||||53
+Apartments Nikolina Grgičević|mh||7|39|21465||1bl|1gw|o
+Aminess Senses Resort|h||||||1dr|1g8|o
+Apartman Andrea|mh||||||18m|1f8|o
+Apartmani Belić Nikola|mh||||||19p|1gw|o
+Apartmani Dobronić|mh|||9|||1bt|1gp|o
+Apartmani Palaversić|mh||||||19o|1gk|o
+Apartmani Rostohotnica|mh|||Rostohotnica bb|21465||1iz|19e|o
+Apartmani Stambuk|mh||||||18n|1ii|o
+Apartments Habek|h||||||1j1|19a|o
+Goić|mh|||795|||18g|1in|o
+Hotel Hvar|h||||||196|1jy|o
+Kokić apartments|mh||||||18t|1gu|o
+Mala Banda|h||||||19b|1hg|o
+Milatić|mh|||798|||18j|1il|o
+Mladina|mh||||||18n|1iz|o
+Sobe|mh||||||18i|1iq|o
+St Rialto|mh||||||18e|1is|o
+Studio Apartaman|mh||||||19v|1g5|o
+Vacation House Kokić|mh||||||177|2f7|o
+Villa Mer|mh||||||1bv|1gf|o
+Villa Volga|mh||||||18l|1ix|o
+Vl D Rubinić|mh|||Lučica 803|||18j|1iv|o
+Vl N Zenčić|mh||||||18k|1iy|o
+Fontana|x|2|154|Jelsa 94, Jelsa|||||m|91
+Baci.|ap||4|Riva 411|21465||18v|1hg|mo
+Apartment Frano & Estera|ap|||Jelsa 525|||18g|1hi|mo
+Apartment Magdalena|ap||||||19m|1h5|mo
+Appartement touristique (nom non renseigné)|ap||||||17y|1wo|mo
+Fortuna house|ch||||||1ho|16j|mo
+Grebišće|cp|4||Jelsa b.b. 21465 Jelsa|21465||||m|790
+Holiday|cp|2||Mina bb 21465 Jelsa|21465||||m|791
+Maison d'hôtes (nom non renseigné)|mh||||||15z|1ap|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bg|1h6|mo
+Mina|cp|2||899 21465 Jelsa|21465||||m|847
+Villa Vela Stina|ap|||Zstražišće 80|||17c|2fg|mo

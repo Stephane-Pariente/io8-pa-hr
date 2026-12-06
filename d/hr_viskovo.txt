@@ -1,0 +1,5 @@
+@hr_viskovo|45.2|14.2|hr|Viškovo
+Apartments Marinići Rijeka|ap||1|Lučinići 16A|51216||195|1i8|mo
+Apartman Lavanda|ap|||Straža 50|51216||18t|1k5|mo
+Studio apartman Kris|ap|||Marinići 40C|||19u|1hz|mo
+Sweet|ap||||||1b0|1ib|mo

@@ -1,0 +1,26 @@
+@hr_segetdonji|43.4|16.1|hr|Seget Donji
+#2|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MEDENA d.d. Ulica hrvatskih žrtava 185, 21220 Seget Donji (31/10/2026)
+#101|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL OLA d.o.o. Hrvatskih žrtava 296, 21220 Seget Donji (31/10/2026)
+#216|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL OLA d.o.o. Ulica hrvatskih žrtava 296, 21220 Seget Donji (31/10/2026)
+#225|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZAGORA PROMET-ROTONDO d.o.o. Put Krbana 1, 21220 Trogir (31/10/2026)
+#592|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIA - TROGIR, Obrt za ugostiteljstvo, trgovinu, turizam, građevinarstvo i proizvodnju Hrvatskih žrtava 133, 21218 Seget Donji (31/10/2026)
+#803|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KLUB SEGET d.o.o. Ulica Hrvatskih žrtava 121, 21220 Seget Donji (31/10/2026)
+#834|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NAUTIČKI CENTAR TROGIR d.o.o. Maksimirska 282, 10000 Zagreb (31/10/2026)
+Medena s depandansom|h|4|495|Ulica hrvatskih žrtava 185 21220 Seget Donji|21220|||||2
+Ola|h|4|52|Ulica hrvatskih žrtava 296 21220 Seget Donji|21220|||||216
+Rotondo s depandansom (ex Rotondo)|h|4|50|Hrvatskih žrtava 47/A // Hrvatskih žrtava 78 21220 Seget Donji|21220|||||225
+Bavaria|h|3|14|Hrvatskih žrtava 133 21220 Seget Donji|21220||wx|y1||592
+Apartaments "Villa Bilota"|h||||||ww|10a|o
+Apartment Jurcevic|h||||||wv|x5|o
+Apartments Baotić|mh||||||w8|11h|o
+Hotel Medena|h|||Hrvatskih Žrtava bb|||vg|u4|o
+Ola Croatia|h|4|||||wp|x1|o
+Rotondo|h||||||wz|10x|o
+Samaria Hotels|h||||||wq|10g|o
+Val (ex Jadran)|x|3|143|Hrvatskih žrtava 147 21220 Seget Donji|21220||||m|101
+Blue Shell Trogir|ap||2|Don Vjekoslava Bilote 27B|21218||x8|12m|mo
+Apartmani Blažević - Ivana|ap|||Put Pećina 12A|21218||we|w7|mo
+Hôtel (nom non renseigné)|h||||||x2|111|mo
+Kamp Seget (ex Seget)|cp|2||Ulica Hrvatskih žrtava 121 21220 Seget Donji|21220||||m|803
+Mar deLuxe Apartment|ap|||Ulica hrvatskih žrtava|21220||wy|yb|mo
+Marina Baotić (ex Yacht Klub Seget)|x|4||Ulica Konacvine 15, Seget Donji|||||m|834

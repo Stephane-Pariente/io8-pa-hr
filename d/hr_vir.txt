@@ -1,0 +1,53 @@
+@hr_vir|44.1|14.9|hr|Vir
+Apartmani Peternel|mh|||Ulica Miljkovica V 13|23234||1is|1m4|o
+Apartment Davorka|ah||||||1ii|1mb|o
+Appartements Delphin|ah||||||1hj|1oc|o
+Apt. Ivana|mh||||||1jl|1o5|o
+Haus Annabel|ah||||||1ia|1m0|o
+Olga Villa|mh||||||1mx|18s|o
+Peša|mh||||||1ji|1jg|o
+Vila Afrodita|mh||||||1j3|1ix|o
+Villa Lanterna|mh||||||1kh|z1|o
+Apartman Robi|ap||2|Soldatica III 8|23234||1ij|1o0|mo
+Kod Lenka|ap||2|Žitna XLVII 14|23234||1kq|1lr|mo
+Aladin apartmani|ap||||||1k8|1lu|mo
+Apartements Dreznjak|ap|||Ulica dragovoljaca Domovinskog rata 9|23234||1l8|1h7|mo
+Apartmani Glasnović|ap|4||Velika Slatina XVI 6|||1nn|1c3|mo
+Apartmani Gordana|ap||||||1kh|1dy|mo
+Apartmani Horix|ap|2|||||1kx|1ie|mo
+Apartmani Husetić|ap||||||1gm|1qf|mo
+Apartmani Ivica|ap||||||1g1|1c5|mo
+Apartmani Jadro Vir|ap||||||1j0|1fb|mo
+Apartmani Lukic|ap|||Put Straže 40|23234||1jf|1ml|mo
+Apartmani Pahret|ap||||||1gj|16l|mo
+Apartmani Pavic|ap|||Velika Slatina VII 39|||1o6|1bd|mo
+Apartmani Perla|ap|4|||||1lw|1gm|mo
+Apartmani Sambol|ap|||99|||1kr|1dn|mo
+Apartmani Santoni|ap||||||1g9|1pb|mo
+Apartmani Vesna Štumberger|ap|3|||||1li|1gi|mo
+Apartmani Virtino|ap||||||1gc|1bf|mo
+Apartmani Winter|ap|||Žitna XVI 2|23234||1ks|1km|mo
+Apartments Fida|ap|||Žitna I 40|23234||1kf|1ih|mo
+Apartments Gulin|ap|||Ulica Miljkovica V. 32|||1ij|1lu|mo
+Apartments Martin|ap|||Straža XXVIII 1|23234||1io|1n1|mo
+Apartments Vir-Marija.de|ap|||Ulica Miljkovica V 41|23234||1if|1lu|mo
+Appartement touristique (nom non renseigné)|ap||||||1ix|1eo|mo
+Borat|ap||||||1kv|1lo|mo
+Denis apartmani|ap||||||1g0|1bz|mo
+Ferienhaus Basic|ap||||||1hm|17l|mo
+GRAF Apartments|ap|||UL. Bobovik I 8|||1m2|1ir|mo
+Haus Jürgen|ch||||||1iu|1kq|mo
+Haus Ljerka|ch||||||1kv|1jy|mo
+Lucija|ap||||||1j2|1e8|mo
+Marija|ap|3||Rosulje VIII 10|||1ln|1cy|mo
+Sinka apartmani|ap||||||1ka|1ee|mo
+Sunset Loft Vir|ap|5|||||1fr|1d0|mo
+Villa Klanac|ap|5|||||1lb|1cz|mo
+Villa Malibu One|ap|||Put Rosulja 23|||1li|1cc|mo
+Villa Malinu Royal|ap|4|||||1l9|1d2|mo
+Villa Santa Maria|ap|||Marina IV|23234||1m3|1fx|mo
+Villa Torovi|ap||||||1hr|17p|mo
+Vinko|ap||||||1gt|1ps|mo
+Zilip Apartments|ap|||Žitna XIII. 8|||1kr|1jt|mo
+Zorka|ap|||Put Bunara 27|||1jj|1dp|mo
+apartmani Želva|ap|||Rosulje VI 15|||1lo|1d0|mo

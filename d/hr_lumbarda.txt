@@ -1,0 +1,5 @@
+@hr_lumbarda|0|0|hr|Lumbarda
+#153|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LOVOR d.d. 20263 Lumbarda (31/10/2026)
+#837|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUČICA-LUMBARDA d.o.o. Lumbarda 547, Lumbarda (31/10/2026)
+Borik s depandansom Lovor|h|3|82|20263 Lumbarda|20263|||||153
+Marina Lumbarda|x|2||Pvi žal bb, Lumbarda|||||m|837

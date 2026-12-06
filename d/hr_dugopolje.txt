@@ -1,0 +1,8 @@
+@hr_dugopolje|43.4|16.5|hr|Dugopolje
+#808|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NLP GREAT TIME d.o.o. Ulica kneza Branimira 71D, Zagreb (31/10/2026)
+Apartman Nature|mh||1|Ulica Svetog Florijana 36|21204||1fs|ry|o
+Agroturizam "Marija Latinac"|mh||||||1p9|1r7|o
+Motel - Sobe|mo||||||1pv|1te|o
+Sveti Mihovil|h||||||1o3|1ro|o
+Villa Sofia|mh|||Ulica Svetog Florijana 46|21204||1fu|s8|o
+Katarina|cp|4||Ulica Matice Hrvatske 4, Dugopolje|||||m|808

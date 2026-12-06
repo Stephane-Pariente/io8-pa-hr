@@ -1,0 +1,10 @@
+@hr_vrboska|43.0|16.5|hr|Vrboska
+#78|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC HOTEL MANAGEMENT d.o.o. Ulica kneza Branimira 71E, Zagreb (31/10/2026)
+Vila Darinka|mh|3|||||1eh|1c7|o
+Aminess Younique Senses Resort (ex Aminess Senses Resort)|x|4|163|Vrboska 184 21463 Vrboska|21463||||m|78
+Apartments Pinus|ap||4|Vrboska 241|21463||1f5|1be|mo
+Apartmani Nada|ap||||||1ef|1dq|mo
+Apartments PauloNina|ap||||||1ec|1dh|mo
+San|ap||||||1ed|1dx|mo
+Vila Božica|ap|||Vrboska 169|21463||1ew|1bn|mo
+Villas Oleandri|ch||||||1f2|1c6|mo

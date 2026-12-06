@@ -1,0 +1,6 @@
+@hr_polace|42.6|17.2|hr|Polače
+Apartments Nodilo|mh||3|Polače 38a|||1fi|1d7|o
+Guest House Kiko|mh||||||1g7|144|o
+Guesthouse Pomena|mh||||||1g4|13n|o
+Odisej|h||||||1g9|13l|o
+Apartments debalic|ap|||Polače 35|||1fk|1da|mo

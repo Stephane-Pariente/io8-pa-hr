@@ -1,0 +1,5 @@
+@hr_cetina|43.8|16.2|hr|Cetina
+Villa Cetina|mh||3|Milaši 31|22310||1dd|1qw|o
+Prenoćište Glavaš|mh||||||1mf|1p7|o
+Villa Dinara|mh||||||1bm|1ph|o
+Apartmani Cvitkovi Dvori|ap||||||1db|163|mo

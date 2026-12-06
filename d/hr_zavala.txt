@@ -1,0 +1,18 @@
+@hr_zavala|42.9|16.5|hr|Zavala
+Nautic|mh|3|12|Zavala 167|21465||1pn|1em|o
+Braco Caratan|mh||||||1pt|1h5|o
+Casa Gorma|mh||||||1pm|1et|o
+Deveron|mh|3|||||1pn|1en|o
+Villa Lento|mh|||219|||1qi|1mw|o
+Apartmani Zmaj|ap||||||1pu|1i5|mo
+Apartmani Šimić|ap||||||1pv|1i8|mo
+Chalet (nom non renseigné)|ch||||||1vm|1zo|mo
+Hôtel (nom non renseigné)|h||||||1gs|1j1|mo
+Nautilus-Bay -Villa Gorma (Apt. 210, 211)|ap|||Zavala 188|21465||1pj|1ep|mo
+Nautilus-Bay Apartment 320|ap|||Zavala 188A|21465||1pi|1es|mo
+Nautilus-Bay Stonehouse|ch|||Zavala 78|21465||1qr|1gt|mo
+Nautilus-Bay Suites (Suites 410, 411, 420, 430)|ap|||Zavala 189A|21465||1pn|1eq|mo
+Pansion & Apartment Zavala|ap|||Zavala 140|21465||1q6|1ib|mo
+Pansion Braco|ap|3||Zavala 136|21465||1q7|1if|mo
+Tara house|ch||||||1pq|1f7|mo
+Villa Renata|ch||||||1ph|1ez|mo

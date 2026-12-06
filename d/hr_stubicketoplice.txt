@@ -1,0 +1,6 @@
+@hr_stubicketoplice|45.8|15.8|hr|Stubičke Toplice
+#137|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TERME STUBAKI d.o.o. Ulica Vikotra Šipeka 31, 49244 Stubičke Toplice (31/10/2026)
+#259|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZAGREBAČKI HOLDING d.o.o. Podružnica Vladimir Nazor, Maksimirska 51, 10000 Zagreb (31/10/2026)
+Matija Gubec|h|3|97|Ulica Viktora Šipeka 31 49244 Stubičke Toplice|49244||1cx|12j||137
+Apartmanska kuća Snježna Kraljica|h|4|17|Sljeme 4|49244||sf|17s|o
+Snježna kraljica|ap|4||Sljeme 4 49244 Stubičke Toplice|49244||||m|259

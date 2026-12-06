@@ -1,0 +1,7 @@
+@hr_bozava|44.0|14.8|hr|Božava
+#115|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BOŽAVA d.d. 23286 Božava (31/10/2026)
+Maxim|h|4|30|23286 Božava|23286||12m|tk||115
+Mirta|h|3|||||126|tl|o
+Palma|h|3|||||12a|tk|o
+Reception Hoteli Božava|h||||||127|tv|o
+Božava|x|3|120|Dugi otok 23286 Božava|23286||||m|115

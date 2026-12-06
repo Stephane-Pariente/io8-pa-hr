@@ -1,0 +1,10 @@
+@hr_polaca|43.8|15.3|hr|Polača
+#888|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille DIFUZNI ; exploitant : ILIRIJA d.d., Tina Ujevića 7, Biograd na Moru (31/10/2026)
+Ražnjevića dvori|h|||Polača 199, Polača||||||888
+Apartman|ch|||Kakma 130|23423||1hc|1hb|mo
+Apartman|ch|||Donja Jagodnja 82|23423||1ge|1i2|mo
+Apartman Nostalgija|ap||||||1ss|2d3|mo
+Apartmani Bošnjak|ch|||Donja Jagodnja 93|23423||1g8|1ie|mo
+Apartmani Peraić|ch|||Kakma 161B|23423||1hj|1hq|mo
+Apartments Filip|ch|||135|23423||1hb|1hi|mo
+Villa Hemy|ch|||Donja Jagodnja 144B|23423||1fd|1ka|mo

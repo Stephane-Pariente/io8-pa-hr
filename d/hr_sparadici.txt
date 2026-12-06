@@ -1,0 +1,4 @@
+@hr_sparadici|43.5|15.8|hr|Šparadići
+Apartman Hrvoje|ap|||69|||109|173|mo
+Sparadici Apartment|ap|||Šparadići 33|22000||10e|160|mo
+sparadici|ch|||61|||10g|16l|mo

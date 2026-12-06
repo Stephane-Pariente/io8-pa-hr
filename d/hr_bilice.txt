@@ -1,0 +1,5 @@
+@hr_bilice|43.6|15.7|hr|Bilice
+Apartmani Mikulandra|ap||3|Stubalj 149A|22000||1g0|1cb|mo
+Apartman Nevs|ap||||||1fc|1g9|mo
+Appartement touristique (nom non renseigné)|ap||||||1ft|1ce|mo
+Appartement touristique (nom non renseigné)|ap||||||1g3|1by|mo

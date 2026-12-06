@@ -1,0 +1,13 @@
+@hr_koprivnica|46.0|16.6|hr|Koprivnica
+#187|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL PODRAVINA d.o.o. Hrvatske državnosti 9, 48000 Koprivnica (31/10/2026)
+#563|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZLATAN I MARINELA, obrt za ugostiteljstvo, poljoprivredu i usluge, vl.Jasminka Sirovec Varaždinska cesta 177a, 48000 Koprivnica (31/10/2026)
+#685|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSTVO ZRINSKI d.o.o. Novi Brežanec 6, 48000 Koprivnica (31/10/2026)
+Podravina|h|3|62|Hrvatske državnosti 9 48000 Koprivnica|48000||191|1r3||187
+Zlatan|h|3|16|Varaždinska 177a 48000 Koprivnica|48000|||||563
+Bijela kuća|h|3|11|Kolodvorska ul. 12 48000 Koprivnica|48000|||||187
+Zrinski|h|3|9|Novi Brežanec 6 48000 Koprivnica|48000||16o|1sn||685
+Zlatan Hotel Restaurant|h|||Varaždinska cesta 177a|48000||1dt|1gs|o
+Apartment Cecilia|ap|||Basaričekova ulica 32|||18x|1q0|mo
+Appartement touristique (nom non renseigné)|ap||||||19r|1rc|mo
+Legradanka|ap||||||2at|1z1|mo
+smještaj Zagec|ap||||||1u9|182|mo

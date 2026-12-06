@@ -1,0 +1,15 @@
+@hr_vinkovci|45.0|18.6|hr|Vinkovci
+#174|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL ADMIRAL d.o.o. Bana Jelačića 6, 10000 Zagreb (31/10/2026)
+#221|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GEM d.o.o. Kralja Zvonimira 120, 32100 Vinkovci (31/10/2026)
+Admiral (ex Central)|h|3|68|Bana Jelačića 6 32100 Vinkovci|32100|||||174
+Gem|h|3|50|Kralja Zvonimira 120 32100 Vinkovci|32100||2bx|1mv||221
+Hotel Kunjevci|h|3|30|Kunjevci bb|32100||1sc|1jv|o
+Admiral|h|3|||||27z|1l9|o
+Hostel Plus|ah|||Ulica Ivana Gundulića 39|32100||28j|1je|o
+Hostel Plus Centar|ah|||Duga ulica 7|32100||27x|1kf|o
+Hotel Slavonija|h|||Duga ulica 5|32100||27t|1ke|o
+Lady-M|h|||Kralja Zvonimira 74|32100||2a7|1m4|o
+Pikov stan|mh||||||20w|1a0|o
+Vila Lenije|h|4|||||278|1k1|o
+Apartman Lola|ap||1|Blok Vladimira Nazora 14|32100||29i|1ld|mo
+Hôtel (nom non renseigné)|h||||||se|rs|mo

@@ -1,0 +1,13 @@
+@hr_svetimartinnamuri|46.3|16.2|hr|Sveti Martin na Muri
+#89|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TOPLICE SVETI MARTIN d.d. Izvorska 4, 40313 Sveti Martin na Muri (31/10/2026)
+Hotel Terme Sveti Martin (ex Spa Golfer)|h|4|157|Izvorska 4 40313 Sveti Martin na Muri|40313|||||89
+Apartmani i sobe Rea|mh|3|5|Brezovec 46|40313||1pw|172|o
+Kuća Dobranić|mh|4|3|Gornji Koncovčak 8|40313||1hn|181|o
+Apartman Polanec|mh||2|Trg svetog Martina 8|40313||1qn|19b|o
+Apartman Polanec 2|mh|3|2|Zrinskih 54|40313||1po|1df|o
+Holiday Home Otium|mh|4|2|Kapelščak 26B|40313||1ka|1a5|o
+Kuća za odmor Dika|mh|3|2|Kapelščak 43D|40313||1i9|18f|o
+Međimurski ceker|mh|4|2|Grkaveščak 15|40313||1j3|15g|o
+Apartman Bogdan|mh|||Glavna ulica 27|40313||1qe|18y|o
+Apartmani Anna|mh|4||Murska ulica 19|40313||1qb|17u|o
+Four Seasons|mh|3||Grkaveščak 47D|40313||1jz|13x|o

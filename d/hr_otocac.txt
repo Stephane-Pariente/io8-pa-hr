@@ -1,0 +1,10 @@
+@hr_otocac|44.7|15.1|hr|Otočac
+#265|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MIRNI KUTAK d.o.o. Gornja Dubrava 63, 53220 Otočac (31/10/2026)
+#266|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL PARK d.o.o. Kralja Zvonimira 33, 53220 Otočac (31/10/2026)
+#440|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZVONIMIR d.o.o. Kralja Zvonimira 28, 53220 Otočac (31/10/2026)
+#492|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL GACKA d.o.o. Ličko Lešće 315, 53220 Otočac (31/10/2026)
+Mirni kutak|h|3|40|Gornja Dubrava 63 53220 Otočac|53220|||||265
+Park|h|4|40|Kralja Zvonimira 33 53220 Otočac|53220||1b9|12b||266
+Zvonimir s depandansom|h|3|23|Kralja Zvonimira 28 53220 Otočac|53220|||||440
+Gacka|h|3|19|Ličko Lešće 315 53220 Otočac|53220|||||492
+Apartmani Fuma|mh|3||Stjepana Radića 87|53220||1dq|16v|o

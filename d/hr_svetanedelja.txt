@@ -1,0 +1,10 @@
+@hr_svetanedelja|45.6|15.6|hr|Sveta Nedelja
+#411|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KARVEL HOTELI d.o.o. Dr. Franje Tuđmana 5, Novaki, 10431 Sveta Nedelja (31/10/2026)
+Santiny|h|4|24|Dr. Franje Tuđmana 5 10431 Sveta Nedelja|10431||1kq|1ie||411
+Apartman Mihaljević ****|ap||2|Ulica dr. Franje Tuđmana 17|10431||1iv|19k|mo
+Apartman Zen|ap|4||Ulica platana 14|||1l0|1hj|mo
+Best West Rooms|ap|4||Ulica bagrema 11|||1kl|1hw|mo
+Bs1|ch||||||1k5|1rb|mo
+Bs2|ch||||||1k6|1ra|mo
+Bs3|ch||||||1k7|1ra|mo
+Bs4|ch||||||1k6|1r9|mo

@@ -1,0 +1,23 @@
+@hr_motovun|44.2|13.7|hr|Motovun
+#305|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL KAŠTEL MOTOVUN d.o.o. Trg Andrea Antico 7, 52424 Motovun (31/10/2026)
+#314|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ROXANICH d.o.o., Kosinožići 26, Nova Vas (31/10/2026)
+#315|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROXANICH d.o.o. Kosinožići 2, 52446 Nova Vas (31/10/2026)
+Kaštel|h|3|33|Trg Andrea Antico 7 52424 Motovun|52424||15s|asf||305
+Wine & Heritage Hotel Roxanich|h|4|32|Kanal 30, Motovun||||||314
+Wine & Heritage hotel Roxanich|h|4|32|Kanal 30 52424 Motovun|52424|||||315
+B&B Antico|mh||||||8rs|zr|o
+Casa Emanuel|mh||||||8rm|zf|o
+Hotel Kaštel Motovun|h|||Trg Andrea Antico 7|52424||8ro|zo|o
+House of Gold|mh||||||8s2|10i|o
+Motovun House II|mh||||||8rk|zf|o
+Roxanich|h|||Kanal 30|||8q9|yi|o
+Valentino|mh||||||8qs|tp|o
+Villa Borgo|mh||||||8rp|zj|o
+Villa Marija|mh|||Borgo 32|||8rf|zf|o
+Maison d'hôtes (nom non renseigné)|mh||||||8rg|zh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8ry|zt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8qt|tr|mo
+Serafin|ap|||Borgo 42|||8rd|zi|mo
+Vila Montona|ch||||||8r2|u0|mo
+Villa Motovun|ap|||Borgo 22|||8rj|ze|mo
+baka ljubica|ap|||Borgo 5|||8ro|zj|mo

@@ -1,0 +1,22 @@
+@hr_svetijuraj|44.7|14.8|hr|Sveti Juraj
+#537|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTO ZUBAK - ZAGREB d.o.o. Ljudevita Posavskog 7/a, Sesvete (31/10/2026)
+#887|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NAŠE JEDRO d.o.o. Nikole Jurišića 64, 53270 Senj (31/10/2026)
+#913|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : U.O. UJČA,vl. Nada Opala Ujča 146/a, 53284 Sveti Juraj (31/10/2026)
+Vila Velebita|h|4|17|Žrnovnica 53284 Sveti Juraj|53284||1j6|tc||537
+Hotel Almaris|h||11||||1k6|uj|o
+Villa Gacka|h||4||||1jw|up|o
+Villa Degenija|h||3||||1k8|ut|o
+Accommodation Salvia|mh|||Otinja 51|53284||1u8|xy|o
+Apartman Pintar|mh|||V. Novaka 23|||1r3|xe|o
+Apartments Mia|mh|||Zakosa 42p|53284||1wl|yq|o
+Apartments Turina|mh||||||1uz|y2|o
+Konoba Mul|mh||||||1s1|xf|o
+Villa Arca Adriatica|mh|||Otinja 53|53284||1ub|xy|o
+Villa Marica|mh|||Voznik 6|53284||1s3|y3|o
+Villa Plaža|mh|||Nade Babić 1|53284||1s8|xm|o
+Appartement touristique (nom non renseigné)|ap|||Planikovac 13|53274||20e|yy|mo
+Appartement touristique (nom non renseigné)|ap||||||1s3|xk|mo
+Appartement touristique (nom non renseigné)|ap||||||1ra|wk|mo
+M&s|ap|||Južno naselje 6a|||1qg|xi|mo
+Rača|cp|3||Volarice 222 A 53284 Sveti Juraj|53284||||m|887
+Ujča|cp|2||Ujča 146/a 53284 Sveti Juraj|53284||||m|913

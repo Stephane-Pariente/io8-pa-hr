@@ -1,0 +1,6 @@
+@hr_maslinica|43.2|16.1|hr|Maslinica
+#680|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MARTINIS MARCHI HOSPITALITY d.o.o., Put Sv. Nikole 51, Maslinica (31/10/2026)
+Martinis Marchi|h|5|9|Put Sv. Nikole 51, Maslinica|||1iw|tm||680
+Ivana Treusić|mh||||||1jn|sm|o
+Villa Lunaris|h|3||Sv. Nikole 14|21430||1il|vi|o
+Apartments Zanze|ap|3|||||1j8|ud|mo

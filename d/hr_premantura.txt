@@ -1,0 +1,59 @@
+@hr_premantura|44.6|13.7|hr|Premantura
+#6|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARENA HOSPITALITY GROUP d.d. Smareglina ulica 3, 52100 Pula (31/10/2026)
+#885|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MUNTE PROJEKT d.o.o. Kolhiđanska 6, 52100 Pula (31/10/2026)
+Apartament Blue Star|mh|||Selo 223|52100||1iz|1n3|o
+Apartament Punta Premantura|mh|||Selo 222|52100||1ix|1n1|o
+Aparthotel Punta Blu|mh|||Selo 224|52100||1j0|1n6|o
+Apartmani Marija|mh|||Brig 25B|52100||1jq|1ne|o
+Apartment Oliva YourCroatiaHoliday|mh|||Selo 163|52203||1iz|1m6|o
+Apartments Flora - Premantura|mh|||Selo 214|52100||1j2|1n1|o
+Haus Jolly|mh|||Selo 6|52205||1jb|1n9|o
+Haus Milka|mh||||||1ko|1nn|o
+Hotel Premantura Resort|h|||Runke 43|52100||1lk|1ny|o
+Irena|mh|||Selo 210|52205||1jg|1n3|o
+Lino|mh|||Brig 34|52205||1jh|1n8|o
+Luxury Rooms Kamenjak|mh|||Selo-varoš 175|52100||1iv|1m7|o
+Miriam|mh|||Brig 35|52205||1jj|1n7|o
+Mirja Apartment|mh|||Brig 8|52100||1jp|1ni|o
+Punta Blu s depandansom Flora|h|4||Selo b.b. 52100 Premantura|52100|||||885
+Que Sera Sera|mh|||Selo 84|52203||1ja|1mg|o
+Residence Kamenjak 2|mh|||Krse|52100||1jr|1mu|o
+Residence Kamenjak Premantura|mh|||Selo 174|52100||1ix|1ma|o
+Villa Aurora|mh|||Selo 162|52100||1iw|1m3|o
+Villa Lena|mh|||Paredine 4A|52100||1ky|1m5|o
+Villa Milvi|mh|||Selo 208|52100||1jc|1mx|o
+Villa Nocciola|mh|||Selo 164b|52100||1j3|1m6|o
+Villa Oliva|mh|||Brig 33|52205||1je|1n9|o
+Villa ReMi|mh|||Selo 157|52100||1j6|1m7|o
+Villa Val Premantura|mh|||Draga ul. 63|52100||1jf|1my|o
+Accommodation Rupine|ap|||Selo 184|52203||1iy|1mg|mo
+Apartmani PREMANTURA DOM|ap|||Runjacica 52D|52100||1l1|1mn|mo
+Apartment GIRASOLE|ap|||Selo 187|52100||1j4|1mf|mo
+Apartments Salu|ap|||Munte 104|52100||1ke|1o8|mo
+Apartments Steffi|ap|||Selo 47|52100||1jq|1mk|mo
+Apartments Sun|ap|||Selo 221|52100||1it|1ml|mo
+Apartments Tanja|ap||||||1ld|1mj|mo
+Appartement touristique (nom non renseigné)|ap|||Selo 85E|52203||1jb|1m9|mo
+Appartement touristique (nom non renseigné)|ap|||Krše 84|||1ju|1n4|mo
+Appartements Folla|ap|||Selo 76a|52100||1jf|1ms|mo
+Bike Spot Apartment|ap|||Selo 85A|52203||1j6|1mb|mo
+Casa Mia Apartments|ap|||Selo 119B|52304||1jv|1m1|mo
+Guest House Karmen|ap|||Paredine 1|52100||1kn|1lx|mo
+Holiday Homes Mare|ap|||Selo-Varoš 62a|52100||1jo|1mv|mo
+House Kamenjak|ap|||Rupine 72a|52100||1jj|1mr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17v|1h0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Selo 158|52100||1j4|1m6|mo
+Maria Krstić rooms|ap|||Selo 74b|52100||1jh|1mo|mo
+Residence 3 Kamenjak|ap|||Runke|52100||1lb|1ny|mo
+Runke|cp|2||Runke 60 52100 Premantura|52100||||m|6
+Stupice|cp|4||Selo 250 52100 Premantura|52100||||m|6
+Tašalera|cp|2||Runjačica 100 52100 Premantura|52100||||m|6
+Villa Adriana|ap|||Selo 77g|52100||1j6|1mj|mo
+Villa Beauty|ap|||Selo 186|52100||1j2|1mi|mo
+Villa Doris|ap|||Selo 76|52100||1jf|1mo|mo
+Villa Istra|ap|||Runjacica 52|52100||1ky|1ms|mo
+Villa K|ap|||Munte 74|52100||1kk|1o9|mo
+Villa Milla|ap|||Paredine|52100||1kd|1lv|mo
+Villa Suprema|ap|||Paredine 14A|52100||1ki|1lx|mo
+Villa Undina|ap|||Selo 170|52203||1j3|1mc|mo
+Villa Vanessa|ap|||Selo 195|52100||1j2|1ms|mo

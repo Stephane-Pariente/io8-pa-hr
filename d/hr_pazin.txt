@@ -1,0 +1,20 @@
+@hr_pazin|45.0|13.7|hr|Pazin
+#383|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TIŠA d.o.o Šime Kurelića bb, Pazin (31/10/2026)
+Lovac|h|2|25|Šime Kurelića 4 52000 Pazin|52000|||||383
+House Linda|mh||3|Lovrinići 14a|52000||1k0|1sd|o
+Apartments Pruga|mh|||Lovrinići 14|52000||1jo|1s8|o
+Apartman Davido|ap||||||1hz|1ro|mo
+Appartement touristique (nom non renseigné)|ap||||||1ex|1ai|mo
+Appartement touristique (nom non renseigné)|ap||||||1ex|18x|mo
+Appartement touristique (nom non renseigné)|ap||||||1fz|19q|mo
+Appartement touristique (nom non renseigné)|ap||||||1fb|18x|mo
+Appartement touristique (nom non renseigné)|ap||||||1f7|185|mo
+Appartement touristique (nom non renseigné)|ap||||||1fm|16w|mo
+Appartement touristique (nom non renseigné)|ap||||||1ff|162|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k0|1sc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kj|1u9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j4|1vo|mo
+Villa Catarina|ch||||||1eq|zn|mo
+Villa Istria|ap||||||1hq|1ry|mo
+Villa Kringa|ch||||||1en|109|mo
+Villa Stancija Fiore|ch||||||19c|1r3|mo

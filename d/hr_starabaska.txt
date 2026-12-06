@@ -1,0 +1,7 @@
+@hr_starabaska|44.8|14.5|hr|Stara Baška
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+Stara Baska Apartments|mh|||Stara Baška 28|51521||18p|1fh|o
+Appartement touristique (nom non renseigné)|ap||3||||168|1ht|mo
+Apartmant Anton|ap|||86|||18d|1fz|mo
+Appartement touristique (nom non renseigné)|ap|||82|||18i|1fo|mo
+Škrila Sunny Camping by Valamar (ex Škrila)|cp|3||Stara Baška 300 51521 Stara Baška|51521||||m|7

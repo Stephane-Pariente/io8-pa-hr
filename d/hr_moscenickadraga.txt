@@ -1,0 +1,17 @@
+@hr_moscenickadraga|45.1|14.1|hr|Mošćenička Draga
+#37|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LIBURNIA RIVIERA HOTELI d.d. Ulica maršala Tita 198, 51410 Opatija (31/10/2026)
+#661|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILLA PRIVILEGGIO, obrt za ugostiteljstvo, vl.Marica Privileggio Potok 5A, 51417 Mošćenička Draga (31/10/2026)
+#783|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EURO CAMPUS d.o.o. Aleja Slatina bb, 51417 Mošćenička Draga (31/10/2026)
+Marina|h|4|188|Aleja Slatina 2 51417 Mošćenička Draga|51417|||||37
+Mediteran|h|3|69|Trg slobode 1 51417 Mošćenička Draga|51417|||||37
+Villa Privileggio|h|3|11|Potok 5A 51417 Mošćenička Draga|51417||12s|16k||661
+Perunika Bed & Breakfast|mh||6|Most 1H|||138|15o|o
+Aparthotel Gimi|h||||||11t|16v|o
+Smart Selection Hotel Mediteran|h|||Trg slobode 1|51417||129|16y|o
+Villa Bellavista|mh||||||12y|15t|o
+Villa Istra|mh|||Šetalište 25. travnja 27|||10g|16w|o
+Villa Mystic Place|ap||1||51417||11o|13g|mo
+Appartement touristique (nom non renseigné)|ap||||||11f|16w|mo
+Draga|cp|3||Aleja Slatina bb 51417 Mošćenička Draga|51417||||m|783
+Giardino Laura|ap||||||11h|16w|mo
+Rosa del Mar|ap||||||11d|16w|mo

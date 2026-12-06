@@ -1,0 +1,5 @@
+@hr_drage|0|0|hr|Drage
+#756|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JANUS d.o.o. Dr. Blaža Jurišića 5, 23211 Drage (31/10/2026)
+#835|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VV RAZVOJ PROJEKATA d.o.o. Kneza Trpimira 1, Karlovac (31/10/2026)
+Buqez|cp|2||Jadranska turistička cesta 22i 23211 Drage|23211||||m|756
+Marina Drage|x|5||Put Malenice 10A, Drage|||||m|835

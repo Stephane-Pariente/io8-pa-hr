@@ -1,0 +1,5 @@
+@hr_kapeladvor|0|0|hr|Kapela Dvor
+#517|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TERRA SLAVONICA d.o.o. Trg Ljudevita Patačića 1, 33000 Virovitica (31/10/2026)
+#518|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : TERRA SLAVONICA d.o.o., Trg Ljudevita Patačića 1, Virovitica (31/10/2026)
+Kurija Janković|h|4|18|Kapela Dvor 22 33406 Kapela Dvor|33406|||||517
+Kurija Janković|h|4|18|Kapela Dvor 22, Kapela Dvor||||||518

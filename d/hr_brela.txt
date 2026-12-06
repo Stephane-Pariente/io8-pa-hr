@@ -1,0 +1,73 @@
+@hr_brela|43.2|16.8|hr|Brela
+#16|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNCE HOTELI d.d. Radnička cesta 43, 10000 Zagreb (31/10/2026)
+#725|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BRELISIMA, obrt za ugostiteljstvo, vl.Katija Brdar, Podraće 13A, Brela (31/10/2026)
+Marina|h|4|288|Filipinska 2 21322 Brela|21322||1b6|zc||16
+Berulia s depandansama (ex Berulia)|h|5|234|Frankopanska 66 21322 Brela|21322|||||16
+Bluesun hotel Soline s depandansom Mirna (ex Soline)|h|4|208|Trg Gospe od Karmela 1 21322 Brela|21322|||||16
+Maestral|h|4|70|Filipinska 1 21322 Brela|21322||1b2|zq||16
+Apartments Nede Medić|mh||2|Ivana Gundulića 18|21322||1ad|11b|o
+Sunčeva postelja|h|4|1|Podraće 13 21322 Brela|21322|||||725
+Apartmani Milinović|mh||||||26w|1gm|o
+Apartments Mateo|mh|||Frankopanska ul. 16|||1at|112|o
+Apartments StoMarica|mh|||Stomarica 3a|21322||1e5|vn|o
+Appartements Ivan Ledic|mo|||Frankopanska 57|||1a1|11t|o
+Hotel Berulia|h|4||Frankopanska ulica 66|21322||193|12n|o
+Hotel Pelegrin|h||||||1ez|uf|o
+Hotel Soline|h|3||Trg Gospe od Karmela 1|21322||1an|zz|o
+Hotel Sunčeva Postelja Brela|h|||Ulica Podrače 13a|21322||1cl|xh|o
+Jakiruša 3|mh||||||1fi|sl|o
+Studio apartmani Rozalija|mh|||Ul. Biskupa Biankovica 19|21322||1aq|10w|o
+Vila Ursic|mh|3||Ivana Gundulića 42|||19v|11o|o
+Villa AMore|mh|||Stomarica 17|||1e9|v5|o
+Vinko Apartman|mh||||||19f|12b|o
+Villa Brellisima|ap|3|7||||1ma|w9|mo
+Adria Brela Apartments|ap|||Svetog Jurja 6c|21322||1cw|zj|mo
+Apartmani Marija Jakir|ap|||Put Luke 48|21322||1fx|s2|mo
+Apartment Stipe Kristić|ap|||Stjepana Radića 107|21322||1ej|w4|mo
+Appartement touristique (nom non renseigné)|ap|||Šćit|||1da|wv|mo
+Appartement touristique (nom non renseigné)|ap||||||1b5|10q|mo
+Appartement touristique (nom non renseigné)|ap||||||1ah|114|mo
+Appartement touristique (nom non renseigné)|ap||||||1cx|z4|mo
+Appartement touristique (nom non renseigné)|ap||||||19s|11u|mo
+Bonanca|ap||||||1a1|11o|mo
+Brela-Relax|ap||||||19u|125|mo
+Chalet (nom non renseigné)|ch||||||19r|124|mo
+Danijel|ap||||||1as|10t|mo
+Dina Ivic|ap||||||1ag|11h|mo
+Garni Ivanac|ap||||||19c|12k|mo
+Grepo|ap||||||1a3|11j|mo
+Lastavica|ap||||||1b4|10t|mo
+Lenka|ap||||||1at|111|mo
+Mare|ap||||||19s|12a|mo
+Marija|ap||||||1cj|106|mo
+Marios|ap||||||19d|12m|mo
+Marko Ribicic|ap||||||1b6|10i|mo
+Medic|ap||||||19o|12a|mo
+Mila Apartments|ap||||||1b3|10u|mo
+Miva|ap||||||1b4|10l|mo
+Monachus|ch||||||1a6|11z|mo
+Monachus-2|ch||||||1a4|120|mo
+Novak|ap||||||19x|11v|mo
+Perla|ap||||||19u|11s|mo
+Radeljic|ap||||||1a9|11g|mo
+Ribicic|ap||||||194|12d|mo
+Sabrina|ap||||||1az|10w|mo
+Skrabic|ap||||||19u|11x|mo
+Soho Apartments Brela|ap||||||1b7|10w|mo
+Stipan|ap||||||19t|11z|mo
+Stipe|ap||||||1b7|10m|mo
+Sunny|ap||||||1b2|119|mo
+Ulix|ap||||||19t|126|mo
+Valmare|ap||||||19t|12c|mo
+Vila Swiss|ap||||||1a1|11k|mo
+Vila Toma|ap|||Obala kneza Domagoja 58|||1ai|106|mo
+Villa Antonio 88|ap||||||1b6|10n|mo
+Villa Carmen|ap||||||1au|10d|mo
+Villa Dalmatino|ap||||||1aq|108|mo
+Villa Entoni|ap||||||19z|11q|mo
+Villa Kate|ap||||||1a2|11k|mo
+Villa Lenka and Mate Ivanac|ap|||Bartola Kašića 6|||1aw|10z|mo
+Villa Pride|ch||||||199|12e|mo
+Villa San|ch||||||19b|12e|mo
+Villa Silva|ap||||||1a8|11g|mo
+Vinka|ch||||||19r|125|mo

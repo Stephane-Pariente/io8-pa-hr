@@ -1,0 +1,71 @@
+@hr_pakostane|43.0|15.3|hr|Pakoštane
+#815|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIA MORE d.o.o. Ulica Brune Bušića 43, 23211 Pakoštane (31/10/2026)
+#858|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBITELJ FRANZEL d.o.o. K. A. Stepinca 68, 23211 Pakoštane (31/10/2026)
+#869|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PINE BEACH d.d. 9. rujan 1H, Žminj (31/10/2026)
+#897|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SKALINADA; obrt za ugostiteljstvo i turizam, vl. Diana Maksan Ulica kardinala dr. Alojzija Stepinca 74a, Pakoštane (31/10/2026)
+#924|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLANUS d.o.o. Dolenica 20, 10255 Donji Stupnik (31/10/2026)
+Bora|h||||||72m|1kk|o
+Marin|h|||Ulica kraljice Jelene|||70e|1lu|o
+Old Tree Villa|mh||||||yu|aos|o
+Pansion Mario|mh|||21|||6uj|1tn|o
+Pansion Marko|mh|||9|||6ul|1tf|o
+Pension Viko|mh|||Kardinala Alojzija Stepinca 11|23211||6zy|1mh|o
+Stipe|h|3|||||6uv|1ut|o
+Vila Olson No.17|h||||||70d|1of|o
+Vila Tamara|mh||||||y7|aoo|o
+Zavala|mh||||||xv|aov|o
+Apartman Jadranka|ap||||||6zr|1n9|mo
+Apartman OLIVER|ap||||||6zo|1nm|mo
+Apartmani Pauk|ap||||||700|1kp|mo
+Apartmani Vulin|ap|||Obala kralja Petra Krešimira 76|23211||701|1kk|mo
+Apartments Diana|ap||||||707|1me|mo
+Apartments Iva|ap|||Ante Starčevića 1|||70j|1mx|mo
+Apartments Mara|ap|3|||||6uy|1us|mo
+Apartments Prisnac|ap|||Ivana Gundulića 5|23211||703|1kp|mo
+Appartement touristique (nom non renseigné)|ap||||||70k|1ls|mo
+Appartement touristique (nom non renseigné)|ap||||||6s8|1uy|mo
+Appartement touristique (nom non renseigné)|ap||||||6u2|1vb|mo
+Appartement touristique (nom non renseigné)|ap||||||6ry|1w4|mo
+Appartement touristique (nom non renseigné)|ap||||||6si|1vr|mo
+Appartement touristique (nom non renseigné)|ap||||||6v5|1us|mo
+Appartement touristique (nom non renseigné)|ap||||||71s|1kn|mo
+Appartement touristique (nom non renseigné)|ap||||||6un|1uj|mo
+Appartement touristique (nom non renseigné)|ap||||||70w|1lh|mo
+Appartement touristique (nom non renseigné)|ap||||||70y|1ks|mo
+Appartement touristique (nom non renseigné)|ap||||||728|1km|mo
+Appartement touristique (nom non renseigné)|ap||||||70a|1np|mo
+Appartement touristique (nom non renseigné)|ap||||||6vb|1tu|mo
+Borna|ap||||||6u5|1v6|mo
+Casa Dina|ch||||||6t6|1tj|mo
+Chalet (nom non renseigné)|ch||||||6vj|1t8|mo
+Hôtel (nom non renseigné)|h||||||72g|1kg|mo
+Jada Mobile Home|ch||||||6sy|1tc|mo
+Kozarica|cp|4||Brune Bušića 43 23211 Pakoštane|23211||||m|815
+L&L Mobile Home|ch||||||6t0|1th|mo
+Lea|ap||||||6sb|1up|mo
+Maison d'hôtes (nom non renseigné)|mh||||||6zu|1m5|mo
+Mara's Coast Amelia|ch||||||6td|1th|mo
+Mara's Coast Bianca|ch||||||6ta|1tj|mo
+Mara's Coast Ciara|ch||||||6tc|1th|mo
+Mara's Coast Dalia|ch||||||6ta|1ti|mo
+Mara's Coast Ella|ch||||||6tb|1tj|mo
+Mara's Coast Frida|ch||||||6tc|1ti|mo
+Mara's Coast Giulia|ch||||||6tb|1th|mo
+Marilu|ap||||||6u5|1td|mo
+Meditandia Mobile Home|ch||||||6t0|1te|mo
+Nikica|ap||||||6tx|1v2|mo
+Nomia Mobile Home|ch||||||6t6|1tr|mo
+Nordsee|cp|2||23211 Pakoštane|23211||||m|858
+Oaza Maslina|ch||||||6sx|1ta|mo
+Oleandra Apartments Drage|ap||||||6ul|1tu|mo
+Pine beach (ex Pakoštane)|cp|3||Brune Bušića 45 23211 Pakoštane|23211||||m|869
+Skalinada|cp|4||Ulica kardinala dr. Alojzija Stepinca 74a, Pakoštane|||y2|ap3|m|897
+SkyLine Mobile Home|ch||||||6t4|1tt|mo
+Triple P Apartment|ap||||||6rq|1wo|mo
+Venettus Mobile Home|ch||||||6sz|1td|mo
+Vila Gordana|ch||||||6v1|1v1|mo
+Villa Julia|ap|||Brune Bušića 118|||71s|1ip|mo
+Villa Mavi|ap||||||6ts|1w3|mo
+Villa Milenka|ap||||||6v5|1un|mo
+Vransko Jezero - Crikvene|cp|4||Crkvine 2 (Park prirode Vransko jezero) 23211 Pakoštane|23211||||m|924
+Vulin Apartments|ap|||Kardinala Alojzija Stepinca 5|23211||6zy|1m7|mo

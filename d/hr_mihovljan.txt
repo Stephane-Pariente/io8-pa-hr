@@ -1,0 +1,3 @@
+@hr_mihovljan|46.3|16.3|hr|Mihovljan
+Apartman "Urban Apartment 5"|ap|4|1|Ulica Vladimira Nazora 32|40000||t2|11o|mo
+Studio apartman "Urban Studio 5"|ap|4|1|Ulica Vladimira Nazora 32|40000||t2|11o|mo

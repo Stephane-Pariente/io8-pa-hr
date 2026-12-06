@@ -1,0 +1,6 @@
+@hr_pozega|45.1|17.5|hr|Požega
+Kuća za odmor GoodLife|mh||3|Njemačka ulica 30|34000||1tg|1f1|o
+Hotel Grgin dol|h|||Grgin dol 20|34000||1sa|1eo|o
+Vila Stanišić|h|||Ulica dr. Franje Tuđmana 10|34000||1t1|1ec|o
+Villa Maria|mh|||Ulica dr. Franje Tuđmana 14|34000||1sz|1ee|o
+Hôtel (nom non renseigné)|h||||||1fn|2d0|mo

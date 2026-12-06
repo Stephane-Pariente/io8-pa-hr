@@ -1,0 +1,298 @@
+@hr_zagreb|43.4|15.7|hr|Zagreb
+#23|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HUP-ZAGREB d.d. Trg Krešimira Ćosića 9, 10000 Zagreb (31/10/2026)
+#46|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL DUBROVNIK d.d. Ljudevita Gaja 1, 10000 Zagreb (31/10/2026)
+#49|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL NOVI ZAGREB d.o.o., Ive Robića 2, 10000 Zagreb (31/10/2026)
+#52|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ESPLANADE OLEANDER d.o.o. Mihanovićeva 1, 10000 Zagreb (31/10/2026)
+#79|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : B.M.V. INŽENJERING d.o.o. Zavrtnica 17, Zagreb (31/10/2026)
+#81|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROX HOTELS d.o.o. Slavonska avenija 100, Zagreb (31/10/2026)
+#86|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL LAGUNA d.d. Kranjčevićeva 29, 10000 Zagreb (31/10/2026)
+#88|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANTUNOVIĆ TA d.o.o. Zagrebačka avenija 100/A, 10000 Zagreb (31/10/2026)
+#92|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZAGREB CITY HOTELS d.o.o. Ulica grada Vukovara 269a, 10000 Zagreb (31/10/2026)
+#112|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : PALACE HOTEL ZAGREB d.d., Strossmayerov trg 10, Zagreb (31/10/2026)
+#113|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PALACE HOTEL ZAGREB d.d Trg J.J.Strossmayera 10, 10000 Zagreb (31/10/2026)
+#123|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ULIKA d.o.o., Smareglina ulica 3, Pula (31/10/2026)
+#127|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MPPD d.o.o., Ulica Andrije Hebranga 32, Zagreb (31/10/2026)
+#130|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL ASTORIA d.o.o. Petrinjska 71, 10000 Zagreb (31/10/2026)
+#166|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MILENIJ HOTELI d.o.o., Viktora Cara Emina 6, Opatija (31/10/2026)
+#170|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VISIO PULS d.o.o. Trgovačka 2, 10000 Zagreb (31/10/2026)
+#185|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : LE PREMIER d.o.o. Ulica kralja Držislava 5, 10000 Zagreb (31/10/2026)
+#188|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL CENTRAL d.d. Branimirova 3, 10000 Zagreb (31/10/2026)
+#209|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TIBERIUS HOTELS d.o.o. Tkalčićeva ulica 88, 10000 Zagreb (31/10/2026)
+#232|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBITELJSKI HOTELI d.o.o. Ulica Ivana Bunića Vučića 7, 10000 Zagreb (31/10/2026)
+#234|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PONTUS CAMPUS d.o.o. Tomićeva 5A, 10000 Zagreb (31/10/2026)
+#241|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : INTERIGRE d.o.o. Karlovačka cesta 36B, 10000 Zagreb (31/10/2026)
+#243|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ILICA PARK d.o.o. Ilica 45, 10000 Zagreb (31/10/2026)
+#256|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STELA-STEP d.o.o. Maslenička1, 10000 Zagreb (31/10/2026)
+#259|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZAGREBAČKI HOLDING d.o.o. Podružnica Vladimir Nazor, Maksimirska 51, 10000 Zagreb (31/10/2026)
+#287|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DIJAGRAM NEKRETNINE d.o.o. Savska 30, 10000 Zagreb (31/10/2026)
+#290|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAXIMUS d.o.o. Trnjanska cesta 11e, 10000 Zagreb (31/10/2026)
+#299|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KUĆA PUNTIJAR d.o.o. Gračanska cesta 65, 10000 Zagreb (31/10/2026)
+#307|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BELLA OPORTUNA d.o.o. Župančićeva 16, 10000 Zagreb (31/10/2026)
+#319|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL JARUN d.o.o. Hrgovići 2, 10000 Zagreb (31/10/2026)
+#365|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ABAU d.o.o., Viktora Cara Emina 9, Lovran (31/10/2026)
+#368|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOSTELI I TURIZAM d.o.o. Vlaška 44, 10000 Zagreb (31/10/2026)
+#382|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ELEGANTER d.o.o. Rapska 12, Zagreb (31/10/2026)
+#384|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMINSKY d.o.o., Predanić 7A, 10000 Zagreb (31/10/2026)
+#385|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : SEKVOJA PROJEKT d.o.o., Pavla Hatza 7, Zagreb (31/10/2026)
+#389|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : 16.MERIDIJAN d.o.o. Ulica grada Vukovara 241, 10000 Zagreb (31/10/2026)
+#401|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL EUROPA, Obrt za hotelijersko turističke djelatnosti i ugostiteljstvo, vl. Seid Mehić Zagrebačka cesta 191, Zagreb (31/10/2026)
+#419|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL VILA TINA UGOSTITELJSKI OBRT, vl. Jadranka Šalov Bukovačka cesta 213, 10000 Zagreb (31/10/2026)
+#442|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKO TRGOVAČKI OBRT AS, vl. Zlatko Skelin Zelengaj 2a, 10000 Zagreb (31/10/2026)
+#480|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LOLU STUDIO 3 d.o.o. Vetranićeva 2, 10000 Zagreb (31/10/2026)
+#485|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : QUOD EST FUTURUM d.o.o. Supilova ulica 8, 10000 Zagreb (31/10/2026)
+#507|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DELMINIUM J.I.M. d.o.o. Franje Dursta 32, 10000 Zagreb (31/10/2026)
+#508|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRIŠTO TURIZAM d.o.o. Prosenička 14, 10000 Zagreb (31/10/2026)
+#511|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VIDIO PULS d.o.o. Trgovačka ulica 2, Zagreb (31/10/2026)
+#515|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ILIČKI ROG d.o.o. Ilica 14, 10000 Zagreb (31/10/2026)
+#530|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HAPPY BARS d.o.o. Trgovačka 2, Zagreb (31/10/2026)
+#552|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TOVERS d.o.o. Malešnica 8, 10000 Zagreb (31/10/2026)
+#569|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FALA, OBRT ZA AUTO USLUGE I HOTELJERSTVO, vl.Marko Šoštarić II Trnjanske ledine 18, 10000 Zagreb (31/10/2026)
+#658|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : QUARTER d.o.o. Remetinečka cesta 101, 10000 Zagreb (31/10/2026)
+#714|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HABITAT HOTELS j.d.o.o., Pantovčak 52, 10000 Zagreb (31/10/2026)
+#891|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FIDELIUS BRENDOVI DISTIBUCIJA d.o.o. Roberta Frangeša Mihanovića 9, Zagreb (31/10/2026)
+#906|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CUBUS FORMA d.o.o. Oranice 26, Zagreb (31/10/2026)
+Zonar Zagreb (ex Panorama Zagreb Hotel)|h|4|299|Trg K. Ćosića 9 10000 Zagreb|10000|||||23
+Dubrovnik|h|4|222|Zagreb, Ljudevita Gaja 1 10000 Zagreb|10000||im4|24v||46
+Hotel Novi Zagreb|h|3|215|Ive Robića 2 10000 Zagreb|10000||iaw|1wq||49
+Esplanade Zagreb|h|5|208|Mihanovićeva 1 10000 Zagreb|10000|||||52
+International|h|4|207|Miramarska 24a 10000 Zagreb|10000||iid|246||23
+Grand Hotel Zagreb|h|4|163|Jankomir 27, Zagreb|||iig|1dn||79
+Novotel Zagreb|h|4|163|Slavonska avenija 100, Zagreb|||ijt|2yq||81
+Laguna|h|3|160|Kranjčevićeva 29 10000 Zagreb|10000||ijm|1zp||86
+Antunović|h|4|157|Zagrebačka avenija 100/A 10000 Zagreb|10000||ihy|1ja||88
+Hilton Garden Inn|h|4|153|Radnička cesta 21 10000 Zagreb|10000|||||92
+Hilton Garden Inn Zagreb - Radnicka|h|4|153|Radnička cesta 21|||ijy|2b2|o
+DoubleTree by Hilton Zagreb|h|5|152|Ulica grada Vukovara 269a|10000||ij6|2bs|o
+Canopy by Hilton Zagreb|h|4|151|Branimirova 29 10000 Zagreb|10000|||||92
+Canopy by Hilton Zagreb City Centre|h|4|151|Ulica kneza Branimira 29|10000||ikb|276|o
+Palace hotel Zagreb|h|4|123|Strossmayerov trg 10, Zagreb||||||112
+Palace Hotel Zagreb|h|4|122|Trg J.J.Strossmayera 10 10000 Zagreb|10000|||||113
+Art'Otel|h||110|Petrinjska ulica 7, Zagreb|||ilv|25q||123
+Movenpick Zagreb|h|4|104|Oreškovićeva ulica 6H/2 10000 Zagreb|10000|||||127
+Best Western Premier Hotel Astoria|h|4|102|Petrinjska 71 10000 Zagreb|10000|||||130
+Amadria Park Capital|h||72|Jurišićeva 22, Zagreb||||||166
+Diplomat (ex Miral)|h|4|71|Horvatova 35b 10000 Zagreb|10000|||||170
+Le Premier|h||62|Ulica kralja Držislava 5, Zagreb|||ilh|27h||185
+Central|h|3|61|Branimirova 3 10000 Zagreb|10000|||||188
+Academia|h|4|53|Tkalčićeva ulica 88 10000 Zagreb|10000||io1|24u||209
+Jadran|h|3|49|Vlaška ulica 50|10000||img|270|o
+Sliško|h|3|49|Ulica Ivana Bunića Vučića 7 10000 Zagreb|10000||ijm|2ar||232
+Time Out Heritage Hotel Zagreb|h|4|49|Ilica 16 i 16/1 10000 Zagreb|10000|||||234
+Stellar Boutique Modules (ex Jadran)|h|4|48|Vlaška 50 10000 Zagreb|10000|||||23
+Admiral Hotel|h|4|45|Rudeška cesta 140 10000 Zagreb|10000|||||241
+Hotel Park 45|h|4|45|Ilica 45 10000 Zagreb|10000||imb|22o||243
+Best Western Hotel Stella (ex Stella)|h|3|42|Maslenička 1 10000 Zagreb|10000|||||256
+Tomislavov dom|h|3|42|Sljemenska cesta 24 10000 Zagreb|10000||j9y|1w3||259
+Garden|h|4|36|Vodnikova 13 10000 Zagreb|10000|||||287
+Orient Zagreb (ex Orient Express)|h|3|36|Trnjanska cesta 11 E 10000 Zagreb|10000|||||290
+Puntijar|h|4|35|Gračanska cesta 67 10000 Zagreb|10000||iwt|24c||299
+The Loop|h|3|33|Ulica Otona Župančića 18 10000 Zagreb|10000||ihd|2bx||307
+Jarun|h|3|31|Hrgovići 2 10000 Zagreb|10000||ig9|1rq||319
+Met Boutique Hotel|h|5|26|Praška 4, 10000 Zagreb|10000||im3|251||365
+Art Hotel Like (Like)|h|3|25|Vlaška 44 10000 Zagreb|10000|||||368
+Livris s depandansom|h|4|25|Rapska 12 10000 Zagreb|10000|||||382
+Magdalena|h|3|25|Bačurina 16 10000 Zagreb|10000|||||384
+Manda Heritage Hotel|h||25|Draškovićeva 15a, Zagreb||||||385
+Meridijan 16|h|3|25|Ulica grada Vukovara 241 10000 Zagreb|10000||ij2|2a9||389
+Europa|h|3|24|Zagrebačka cesta 191 10000 Zagreb|10000|||||401
+Vila Tina|h|3|24|Bukovačka cesta 213 10000 Zagreb|10000||v1|4o1||419
+As|h|4|22|Zelengaj 2a 10000 Zagreb|10000|||||442
+Hotel 9|h|4|20|Držićeva 9 10000 Zagreb|10000|||||480
+National Hotel|h|3|20|Supilova ulica 8 10000 Zagreb|10000||ijo|2a3||485
+Croatia|h|3|18|Vinogradska ulica 20 10000 Zagreb|10000|||||507
+Delminivm|h|3|18|Prosenička 14 10000 Zagreb|10000||il7|1jo||508
+Galerija|h|3|18|Pogačićeva 9 10000 Zagreb|10000||i8e|1n7||511
+Jagerhorn|h|3|18|Ilica 14 10000 Zagreb|10000||imh|242||515
+Hotel Residence|h|3|17|Avenija Dubrava 70 10000 Zagreb|10000|||||530
+Maroon|h|3|16|Samoborska cesta 8 10000 Zagreb|10000||ily|1ig||552
+Fala|h|2|15|II Trnjanske ledine 18 10000 Zagreb|10000|||||569
+Sundial Boutique Hotel|h|3|11|Remetinečka cesta 101 10000 Zagreb|10000||ibb|1yb||658
+President|h|4|6|Pantovčak 52 10000 Zagreb|10000||vf|5ox||714
+Hostel Leptir|ah||4|Zagorska ulica 43|10000||iks|1uh|o
+Alfa Micro|ah||||||il9|24f|o
+Apartmani Liu|mh|||Ilirska ulica 33|10000||igh|1td|o
+Apartment Art|mh||||||imn|24m|o
+Apartment Green Bike|mh||||||iol|20w|o
+Apartment Lessi|mh||||||imi|24j|o
+Apartments Bakić|mh|||Ulica Radoslava Lopašića 4|10000||ilq|27y|o
+Apartments Tony|mh|||Vrlička ulica 28|10000||ige|1vo|o
+Art Hotel Like|h|||Vlaška ulica 44|||imh|26u|o
+B&B Schlosser|mh|||Trg svibanjskih žrtava 1995. 2|10000||imn|26r|o
+Balkan Express Hostel|ah||||||il5|1ye|o
+Boutique HOH|h|||Jurjevska ulica 4|||io6|24h|o
+Centar|ah||||||img|25o|o
+City Centre Hostel|ah|2|||||in6|24r|o
+City walk hostel|ah|||Krajiška ulica 4/1|||im8|1zu|o
+Correct location Chillout hostel|ah||||||imc|23z|o
+Dom Crvenog križa Grada Zagreba|ah|||Sljemenska cesta|10000||j7l|1t3|o
+Doremiza|mh||||||iig|1u3|o
+Dots|ah||||||ili|268|o
+Du-na|mh||||||ij0|1uk|o
+Filip|ah|||Ulica kneza Mislava 1|||iky|26z|o
+Flower Square Apartment Ilica|ah|||Ilica 12|10000||imc|244|o
+Forty Two|h||||||ijg|2g8|o
+Funk Lounge Hostel|ah|||Ulica Ivana Rendića 28|||inn|2d2|o
+Grand Bells|mh||||||in7|25h|o
+Hi Hostel Zagreb|ah|||Petrinjska ulica 77|10000||ikj|25x|o
+Himalayan Hostel|ah|||Ulica Pavla Hatza 10|10000||ikr|25z|o
+Hobo Bear Hostel|ah|||Medulićeva ulica 4|10000||im4|223|o
+Home|mh|||Maksimirska cesta 2|10000||imv|2ap|o
+Hostel 63|ah|||Vlaška ulica 63|||iml|274|o
+Hostel Arena|ah|||Remetinečki gaj 28|||iai|1ww|o
+Hostel Bureau|ah|||Vlaška ulica 40|10000||ima|26k|o
+Hostel Casablanca|ah|||Vlaška ulica 92|||ime|298|o
+Hostel Chameleon|ah||||||il9|24b|o
+Hostel Fancy|ah|||Poljička ulica 13A|10000||iia|21k|o
+Hostel Favela|ah|||Borongajska cesta 46|||ilu|2fe|o
+Hostel Flok|ah||||||ihy|1yq|o
+Hostel Grad mladih|ah|||Aleja Hrvatske Mladeži 19|10040||ixt|2pp|o
+Hostel Lapidarium|ah|||Remetinečka cesta 71|10020||ibx|1ye|o
+Hostel Savski most|ah|||Savska cesta 198B|||ieq|1y8|o
+Hostel54|ah|||Ozaljska ulica 54|||iib|1wu|o
+Hotel Avenue 21|h|||Avenija Marina Držića 21|||ij7|2a2|o
+Hotel Blue|h|||Ulica grada Vukovara 20|||iif|204|o
+Hotel Capital|h|||Jurišićeva ulica 22|10000||im1|26d|o
+Hotel Diplomat|h|||Horvatova ulica 35b|||i8u|25a|o
+Hotel Esplanade|h|5||Mihanovićeva ulica 1|10000||ik4|24n|o
+Hotel Ilica|h|||Ilica 102|10000||im4|212|o
+Hotel Orient Express|h|||Trnjanska cesta 11E|||iiy|26v|o
+Hotel Palace|h|||Trg Josipa Jurja Strossmayera 10|||il1|253|o
+Hotel Vienna|h|||Zagrebačka cesta 211|10000||iih|1n7|o
+Hotel Westin|h|5||Ulica Isidora Kršnjavoga 1|10000||iki|21x|o
+Hotel Zagreb|h|||Ulica Damira Tomljanovića - Gavrana 5|||idw|26u|o
+Hotel iNova|h|||Avenija Marina Držića 5|||ijk|29v|o
+Hulina|mh|3||Brijunska ulica 3A|||ii1|2c8|o
+Kaptol|ah|||Kaptol 4A|10000||ims|258|o
+Krovovi grada|mh|1|||||in4|250|o
+Kuca.House Apartments|mh|||Savski gaj III. 8a|10020||ibn|1ys|o
+LeBan Hotelicious Guesthouse|mh|||Fijanova ulica 6|||in9|2bc|o
+Lika|ah|||Pašmanska ulica 17|||iia|2b9|o
+Livris Hotel|h|||Rapska ulica 12|||iig|2b2|o
+Lobagola B&B|mh|||Bosanska ulica 3|10000||imh|1zv|o
+Login|mh||||||ij8|2ah|o
+Luxury Boutique Hotel 9|h|||Avenija Marina Držića 9|10000||ijh|29y|o
+MZ Apartment|mh|||Bočačka ulica 31|10000||ii5|1xw|o
+Madison rooms Zagreb|mh|||Savska cesta 118|||igz|1zp|o
+Main Square Hostel|ah||||||imi|24q|o
+Maju Jaya Hostel|ah|||Slavonska avenija 3A|||ii1|2f3|o
+Maksimir Lux|mh|||Bukovačka cesta 48|||iqc|2ea|o
+Mali mrak|ah|||Dubička ulica 8|10000||ima|1rp|o
+Moving|ah|||Ulica Silvija Strahimira Kranjčevića 61|||ijr|1yn|o
+My Way House|ah|||Ulica kneza Trpimira 4/1|10000||iki|273|o
+New gallery best west apartments|mh|4||Zagrebačka avenija 104B|||ihz|1ii|o
+No Limit Apartments|mh|||Smiljanska ulica 5|10000||igm|1tm|o
+Nokturno|ah|||Skalinska ulica 2A|10000||ims|24x|o
+Palmers Lodge|ah|||Ulica kneza Branimira 25|10000||ik8|26v|o
+Party Hostel|ah||||||ij0|2ec|o
+Poolside hostel|ah|||Stube Josipa Schlossera 2|||in3|27a|o
+President Pantovčak|h|||Pantovčak 52|||inc|20k|o
+Private Room by Maja Savic|mh|||Ulica Pavla Šubića 5|10000||il9|295|o
+Red Bike Point|mh||||||im7|24h|o
+Republika s depandansom|h|4||Vladimira Nazora 61 i 61/1 10000 Zagreb|10000|||||891
+Rooms 23|h|||Petrova ulica 23|10000||ine|2a4|o
+Rooms 4 You|h|3||Paromlinska cesta 49|||ii8|258|o
+Rooms @ Zajceva 34|mh|||Ulica Ivana Zajca 34|10000||io7|2aw|o
+SC Caffe|mh||||||ijr|21u|o
+Shangri-La Hostel|ah|||Preradovićeva ulica 31a|||il0|24c|o
+Shappy|ah|||Varšavska ulica 8|10000||im0|23r|o
+Sheraton Zagreb|h|||Ulica kneza Borne 2|10000||iko|271|o
+Sobe Zagreb|mh|||Ulica Ivana Cankara 18|10000||im2|1u3|o
+Sobe kod lidije|mh||||||inb|2a1|o
+Sobes|h||||||ijg|2at|o
+Stay Swanky|ah|||Ilica 50|10000||img|22l|o
+Stay@10 Rooms|mh|||Ulica Petra Sorkočevića 10|10000||ij8|2as|o
+Studio apartman|mh||||||ilz|1y4|o
+Temza|ah|||Šenoina ulica 24|10000||ikg|26i|o
+The Brit Hostel|ah|||Kačićeva ulica 3B|10000||ilz|21g|o
+The Cherry Hostel|ah|||33|||ii6|1zv|o
+The Movie hotel|h|||Savska cesta 141|||igb|1zf|o
+The Wallaby House Hostel|ah|||Pelješka ulica 5|10000||iie|2as|o
+Tia apartaments and rooms|mh||||||ilj|21u|o
+Timeout Heritage Hotel Zagreb|ah|||Ilica 16|||imc|240|o
+Trešnja|mh||||||ihr|1xw|o
+Vila Zrina|mh|||Ulica Ivana Bunića Vučića 29|10000||ij2|2ag|o
+Whole wide world hostel|ah|||Kačićeva ulica 3B|||im1|21f|o
+Zagreb Deluxe Apartmets|mo|||Savska cesta 6|10000||ika|21z|o
+Zonar Zagreb|h|||Trg Krešimira Ćosića 9|10000||ik9|1y1|o
+Zovko Hoteli|h||||||ikb|35h|o
+apartman Old Pear|mh||||||iqu|1po|o
+sobe Henrik|mh||||||ikx|23s|o
+sobe Isabel|mh||||||ijb|1o3|o
+studio apartman|mh||||||ime|26t|o
+tulip & rose|mh||||||ilj|21v|o
+Angela Classic|ap||2|Jadranska ulica 9|10000||in3|1yx|mo
+Apartment B44|ap||2|Ulica Ivana Broza 44|10000||iju|210|mo
+Trnsko|ap||1|Trnsko 33A|10020||iaz|21a|mo
+2BDR terrace view|ap||||||iol|25c|mo
+Allegria|ap||||||iki|281|mo
+Amanda Apartment|ap||||||iit|2bi|mo
+Apartman Bok!|ap|||Mesnička ulica 35|10000||in6|23f|mo
+Apartman Elena|ap|||Ulica Paškala Buconjića 2|10000||imj|20z|mo
+Apartman Nikita|ap|||Gornji Bukovac 11а|||ivv|2ax|mo
+Apartman studio Maleni|ap|||Ulica Josipa Eugena Tomića 4|10000||imh|23w|mo
+Apartmani Bela|ap|3|||||ipf|26l|mo
+Apartmani Centar Zagreb|ap|||Ulica Pavla Radića 3a|10000||imi|24m|mo
+Apartmani Djurdica|ap||||||v4|4nu|mo
+Apartment Ferk|ap||||||ilb|241|mo
+Apartment Jarun Comfort|ap|||Ulica Hrvoja Macanovića 17|10000||ifo|1sj|mo
+Apartment Mia -V|ap|||Trnsko 24|10020||ibi|21f|mo
+Apartment Smokva|ap|||Jorgovanićeve stube 4|10000||imw|21m|mo
+Apartments BOX 47|ap||||||ila|1to|mo
+Apartments Bologna|ap||||||imb|1ci|mo
+Apartments Grgic|ap|||Hermanova ulica 1E|10020||ibs|200|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Pavla Hatza 28|10000||iks|26q|mo
+Appartement touristique (nom non renseigné)|ap||||||ipw|2z3|mo
+Appartement touristique (nom non renseigné)|ap|3|||||imu|26l|mo
+Appartement touristique (nom non renseigné)|ap||||||ilk|24x|mo
+Appartement touristique (nom non renseigné)|ap||||||ik6|1yg|mo
+Appartement touristique (nom non renseigné)|ap||||||ikg|1rh|mo
+Appartement touristique (nom non renseigné)|ap|3|||||ii5|24o|mo
+Appartement touristique (nom non renseigné)|ap|3|||||ilz|28v|mo
+Appartement touristique (nom non renseigné)|ap|3|||||ike|1va|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||ihy|1ik|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||ilb|24c|mo
+Bjonda|ap||||||ill|2hs|mo
+Blacksmith apartment|ap|||Podolje 32|10000||imr|1yi|mo
+Bonus|ap|||Konjička ulica 9|||ifm|1y6|mo
+Candy Ballerina|ap||||||in6|24r|mo
+Celic Apartments|ap||||||ilc|2hw|mo
+Flok Apartments|ap|||Tkalčićeva Street 82|||inr|24s|mo
+Four Seasons Apartment|ap|||Trnsko 11C|10020||ic2|20r|mo
+Grace Apartment Zagreb Croatia|ap|||Ulica Vjenceslava Richtera 4|10010||idr|26d|mo
+Guesthouse Sermageova|ap|||Sermageova 9|||imw|2by|mo
+Indigo centar|ap|||Trg kralja Petra Svačića 5|||iki|24h|mo
+Irundo Zagreb Apartmani|ap||||||igv|235|mo
+Kuća|ap|||Čulinečka cesta 134|10040||imf|2tb|mo
+Livapartment|ap||||||ikd|227|mo
+Lucija Apartment|ap|||Fužinska ulica 1|10000||ig4|1sx|mo
+Lucky place apartment - Free parking|ap|||Žumberačka ulica 38|10000||iiv|1xa|mo
+Main Square Dream Apartment|ap||||||imf|24x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ijm|2ag|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ij5|1ul|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ilc|1of|mo
+Maison d'hôtes (nom non renseigné)|mh||||||imc|1qm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||il0|1qa|mo
+Maison d'hôtes (nom non renseigné)|mh||||||iiq|1tz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ig8|1n4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ilx|1y4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ikz|1z3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Srebrnjak 8|||inp|2ad|mo
+Maison d'hôtes (nom non renseigné)|mh|||Duvanjska ulica 26|||ilv|1rp|mo
+Maison d'hôtes (nom non renseigné)|mh|||2|||ijd|1tu|mo
+Nacional plus|ap|||Ulica Frana Supila 30|||ijf|2at|mo
+Paula Apartment|ap|||Sokolgradska ulica 42|10000||ihw|1xn|mo
+Piu Trendy rooms|ap||||||imi|238|mo
+PodnajoRastik Zagreb|ap||||||ili|2hq|mo
+Ribnjak|ap|3|||||ims|26q|mo
+Smile & Love|ap||||||imh|22w|mo
+Studio Apartman|ap|3|||||imi|24o|mo
+Studio apartman|ap||||||ims|1yg|mo
+Studio apartmani Zagreb Lenuzzi|ap|3||Martićeva ulica 12, Zagreb|||||m|906
+Sunčani apartmani|ch|||Burićeva ulica 2|10020||i7i|1xk|mo
+Tesla Boutique Apartments|ap|||Ulica Nikole Tesle 11|10000||ilr|24g|mo
+Vila Mali Raj|ap||||||ilz|1fu|mo
+Zagreb Centre|ap||||||ije|28i|mo
+Zagreb Spin&Fly|ap|||Boškovićeva ulica|||ilf|26r|mo
+eazzynight2|ap|||Martićeva ulica 49|10000||im6|28t|mo
+m-blok|ap|||Trnsko 8A|10020||ic5|20v|mo
+toni's apartments|ap||||||ii1|24i|mo

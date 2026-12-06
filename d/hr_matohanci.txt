@@ -1,0 +1,8 @@
+@hr_matohanci|45.0|13.6|hr|Matohanci
+Appartement touristique (nom non renseigné)|ap|||Matohanci 1/f|52352||uu|17p|mo
+Appartement touristique (nom non renseigné)|ap||||||vd|17r|mo
+Appartement touristique (nom non renseigné)|ap|||Matohanci|52352||v4|187|mo
+Chalet (nom non renseigné)|ch|||Brajkovići 25B|||uf|17y|mo
+Luxury Villa Amora|ch||||||19t|1jv|mo
+Mala kuća|ap|||Matohanci|52352||v5|18g|mo
+Mirjana|ap|||Matohanci 6|52352||v9|187|mo

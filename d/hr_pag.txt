@@ -1,0 +1,36 @@
+@hr_pag|44.3|14.9|hr|Pag
+#60|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDAN d.o.o., 9.rujan 1/h Žminj (31/10/2026)
+#280|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRUC d.o.o. Marka Marulića 14, 23250 Pag (31/10/2026)
+#358|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt "BELVEDER", vl.Igor Palčić, Veli brig 20, 23250 Pag (31/10/2026)
+#359|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ČEKO USLUGE d.o.o. Ulica A.G.Matoša 10, Pag (31/10/2026)
+#405|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STONE ISLAND d.o.o., Šetalište grada Zanea 2, Pag (31/10/2026)
+#514|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BULJANOVIĆ, ugostiteljsko - turistički obrt, vl. Sanja Buljanović Vukovarska 4, 23250 Pag (31/10/2026)
+Pagus|h|4|117|Ante Starčevića 1 23250 Pag|23250|||||60
+Meridijan|h|4|44|Ante Starčevića 1 23250 Pag|23250||15f|16h||60
+Plaža|h|4|38|Marka Marulića 14 23250 Pag|23250|||||280
+Belveder|h|4|26|Veli Brig 20 23250 Pag|23250|||||358
+Biser s depandansom Vila Biser|h|3|26|Antuna Gustava Matoša 8 23250 Pag|23250|||||359
+Hotel Zane|h|4|24|Šetalište grada Zanea 2, Pag||||||405
+Intermezzo|h|4|18|Vukovarska 4 23250 Pag|23250|||||514
+OPG Pelejš|mh||3|Put košljuna 12|23250||tt|184|o
+Apartmani INA Pag|mh|||Gajeva 13|23250||13m|13g|o
+Apartmani Ivan - Pag|mh|||Zagrebačka 55|23250||13i|180|o
+Apartments Mia|h|||Ulica Marka Marulića 14|||14i|12w|o
+Hotel Biser|h||||||15q|11o|o
+Apartments Ivanka|ap||17||||sv|12x|mo
+Apartments Toro Pag|ap||10|Senjska 5|23250||11x|16q|mo
+Apartments Manuela Proboj|ap||4||||t7|137|mo
+Adelita|ap||||||18v|xc|mo
+Apartmani Ana|ap|||Šetalište Ante Starčevića 4|23250||154|16k|mo
+Apartmani Filip - Pag|ap|||Ulica Augusta Šenoe 38|23250||16u|zv|mo
+Apartmani NIVES Pag|ap||||||13o|13m|mo
+Apartmani Tereza|ap|||Prosika 41|23250||139|158|mo
+Apartments Maržić|ap|||Šetalište Ante Starčevića 82|23250||175|161|mo
+Apartments Nada|ap||||||12i|15k|mo
+Apartments Paro|ap|||Riječka ulica 17|23250||12b|15s|mo
+Chalet Ivan|ch|||Proboj 21|||sc|12u|mo
+Discover Pag Holiday Apartments|ap|||Ul. Hanibala Lucića 13|23250||14k|12a|mo
+Kovacika|ap||||||16d|16j|mo
+Petros Apartments Pag|ap|||Ulica Veli Brig 24|23250||15w|16s|mo
+Villa Nana Pag|ap|||Strossmayerova ulica|||13e|13b|mo
+Villa Velebit|ap||||||15n|11t|mo

@@ -1,0 +1,7 @@
+@hr_krizevci|45.9|16.4|hr|Križevci
+#284|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RADNIK d.d. Ulica kralja Tomislava 45, 48260 Križevci (31/10/2026)
+Kalnik|h|4|37|Trg Sv. Florijana 15 48260 Križevci|48260||xw|14j||284
+Hostel Križevci|ah||5|Ulica Franje Tuđmana 12|48260||xn|13d|o
+Kapetanova kuća|mh|||Ulica Franje Markovića 54|48260||120|133|o
+Ktc|ah||||||vz|11u|o
+Rakić seoski turizam|mh||||||1ge|1fs|o

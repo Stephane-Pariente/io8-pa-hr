@@ -1,0 +1,165 @@
+@hr_dubrovnik|42.5|17.9|hr|Dubrovnik
+#5|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IMPERIAL RIVIERA d.d. Jurja Barakovića 2, 51280 Rab (31/10/2026)
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#22|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRANSKI LUKSUZNI HOTELI d.d. Masarykov put 20, 20000 Dubrovnik (31/10/2026)
+#26|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL LIBERTAS d.o.o. Liechtensteinov Put 3, 20000 Dubrovnik (31/10/2026)
+#29|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROYAL HOTELS & RESORT d.o.o. Kardinala Stepinca 31, 20000 Dubrovnik (31/10/2026)
+#69|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL LERO d.d. Iva Vojnovića 14, 20000 Dubrovnik (31/10/2026)
+#77|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GRAND HOTEL PARK d.o.o. Mata Vodopića 2, 20000 Dubrovnik (31/10/2026)
+#80|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL LAPAD d.d. Lapadska obala 37, 20000 Dubrovnik (31/10/2026)
+#96|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GRAND HOTEL IMPERIAL d.d. Marijana Blažića 2, 20000 Dubrovnik (31/10/2026)
+#102|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI MAESTRAL d.d. Ćira Carića 3, 20000 Dubrovnik (31/10/2026)
+#117|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IVKA d.o.o. Beroje 15, 20213 Čilipi (31/10/2026)
+#128|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SOL TOURISM d.o.o. Težačka 13, 21276 Vrgorac (31/10/2026)
+#141|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DUBROVNIK SEA SUN HOTELS d.o.o. Šipćine 2, Dubrovnik (31/10/2026)
+#154|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MORE d.o.o. Kardinala Stepinca 33, 20000 Dubrovnik (31/10/2026)
+#201|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILLA DUBROVNIK d.d. Vlaha Bukovca 6, 20000 Dubrovnik (31/10/2026)
+#288|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANIMI ARHITEKTURA d.o.o. Gradišćanska 34, 10000 Zagreb (31/10/2026)
+#297|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LAGUNA TRADE d.o.o. Uvala Soline bb, 22203 Rogoznica (31/10/2026)
+#360|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MOZAIK d.o.o. Od Križa 8, 20000 Dubrovnik (31/10/2026)
+#370|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLATANUS d.o.o. Na vodi 1, Trsteno (31/10/2026)
+#391|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SAGENA d.o.o. Šetalište kralja Zvonimira 40/c, 20000 Dubrovnik (31/10/2026)
+#441|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : REZ ART d.o.o. Nika i Meda Pucića 3, 20000 Dubrovnik (31/10/2026)
+#471|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AQUA PAX d.o.o. Petra Zoranića 4, 20000 Dubrovnik (31/10/2026)
+#493|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : LOKRUM d.o.o. Kardinala Stepinca 21A, Dubrovnik (31/10/2026)
+#500|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ALEXANDRA HOTEL COLLECTION d.o.o. Od Puča 1, 20000 Dubrovnik (31/10/2026)
+#614|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAZBEK d.o.o. Lapadska obala 25, 20000 Dubrovnik (31/10/2026)
+#631|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : DANTE HOSPITALITY d.o.o. Kolodvorska ulica 80, Donji Kraljevec (31/10/2026)
+#690|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SOLES d.o.o. Od Sigurate 4, 20000 Dubrovnik (31/10/2026)
+#716|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDA TRADE d.o.o. Nika i Meda Pucića 1, 20000 Dubrovnik (31/10/2026)
+Valamar Lacroma Hotel (ex Valamar Lacroma Dubrovnik)|h|4|401|Iva Dulčića 34 20000 Dubrovnik|20000|||||5
+Sunny Dubrovnik by Valamar (ex Valamar Club Dubrovnik)|h|3|338|Iva Dulčića 38 20000 Dubrovnik|20000|||||5
+Dubrovnik Palace|h|5|308|Masarykov put 20 20000 Dubrovnik|20000||15x|18n||22
+Valamar Argosy Hotel (ex Argosy)|h|4|308|Iva Dulčića 41 20000 Dubrovnik|20000|||||7
+Rixos Premium Dubrovnik s depandansom (ex Rixos Libertas Dubrovnik)|h|5|307|Liechtensteinov Put 3 20000 Dubrovnik|20000|||||26
+President Hotel, Valamar Collection (ex Valamar Dubrovnik President)|h|5|292|Iva Dulčića 142 20000 Dubrovnik|20000|||||7
+Royal Ariston s depandansom Neptun (ex Ariston)|h|5|284|Kardinala Stepinca 31c 20000 Dubrovnik|20000|||||29
+Valamar Tirena Hotel|h|4|208|Iva Dulčića 36, 20000 Dubrovnik|20000||18t|19e||5
+Lero s depandansom|h|4|180|Iva Vojnovića 14 20000 Dubrovnik|20000|||||69
+Kompas|h|4|173|Kardinala Stepinca 21 20000 Dubrovnik|20000||17g|1b5||22
+Grand Villa Argentina|h|5|170|Frana Supila 14 20000 Dubrovnik|20000||130|1pg||22
+Grand Hotel Park|h|4|165|Mata Vodopića 2, 20000 Dubrovnik|20000||177|1c0||77
+Lapad|h|4|163|Lapadska obala 37 20000 Dubrovnik|20000||17n|1eh||80
+Excelsior|h|5|158|Frana Supila 12 20000 Dubrovnik|20000|||||22
+Hilton Imperial Dubrovnik|h|5|149|Ulica Marijana Blažića 2|20000||13o|1kw|o
+Hilton Imperial Dubrovnik s depandansom|h|5|149|Marijana Blažića 2 20000 Dubrovnik|20000|||||96
+Vis|h|3|142|Masarykov put 2 20000 Dubrovnik|20000|||||102
+Royal Palm - Royal Princess|h|5|125|Kardinala Stepinca 31b, Dubrovnik||||||29
+Adria|h|4|118|Radnička ulica 46 20000 Dubrovnik|20000||184|1ha||117
+Komodor s depandansom|h|3|113|Masarykov put 5 20000 Dubrovnik|20000|||||102
+Adriatic|h|2|108|Masarykov put 9 20000 Dubrovnik|20000||16m|1b0||102
+Petka|h|3|104|Obala Stjepana Radića 38 20000 Dubrovnik|20000|||||128
+Sumratin|h|5|94|Mata Vodopivića 1A, Dubrovnik|||17b|1cd||141
+Bellevue|h|5|91|Pera Čingrije 7 20000 Dubrovnik|20000||14r|1hd||22
+More|h|5|82|Kardinala Stepinca 33 20000 Dubrovnik|20000|||||154
+Royal Blue|h|5|79|Kardinala Stepinca 31e 20000 Dubrovnik|20000|||||29
+Ivka|h|4|75|Od Sv. Mihajla 21 20000 Dubrovnik|20000|||||117
+Splendid|h|3|59|Masarykov put 6 20000 Dubrovnik|20000||16q|1a0||102
+Villa Dubrovnik s depandansom|h|5|56|Vlaha Bukovca 6 20000 Dubrovnik|20000|||||201
+Uvala|h|4|51|Masarykov put 6 20000 Dubrovnik|20000||16f|1at||102
+Dormitorij|ah||40|Ulica Don Frana Bulića 4|20000||13l|1kb|o
+Hotel Porto|h|4|36|Ante Starčevića 49 20000 Dubrovnik|20000|||||288
+Dubrovnik s depandansom|h|3|26|Šetalište kralja Zvonimira 40 20000 Dubrovnik|20000|||||360
+Berkeley hotel|h|4|25|Andrije Hebranga 116a 20000 Dubrovnik|20000||185|1gc||370
+Perla|h|3|25|Šetalište kralja Zvonimira 40/C 20000 Dubrovnik|20000|||||391
+Art Hotel|h|3|22|Nika i Meda Pucića 3 20000 Dubrovnik|20000|||||441
+Aquarius|h|4|20|Mata Vodopića 4a 20000 Dubrovnik|20000|||||471
+Heritage Hotel Zagreb|h||19|Šetalište kralja Zvonimira 5, Dubrovnik||||||493
+The Pucić Palace|h|5|19|Ulica od Puća 1 20000 Dubrovnik|20000||130|1m9||500
+Kazbek|h|5|13|Lapadska obala 25 20000 Dubrovnik|20000||17t|1e0||614
+Hotel Lucia (ex Cielo)|h||12|Branitelja Dubrovnika 12, Dubrovnik||||||631
+Boutique Hotel Stari Grad|h|4|8|Od Sigurate 4 20000 Dubrovnik|20000|||||690
+Hostel Villa Micika|ah||8|Ulica Mata Vodopića 10|20000||174|1cj|o
+Villa Wolff|h|3|6|Nika i Meda Pucića 1 20000 Dubrovnik|20000|||||716
+Akademis academia|h|||Ulica Marka Marojice 2B|20000||15o|1f6|o
+Anchi Guesthouse|ah||||||18u|1fj|o
+Andio Annex|h|||Palmotićeva 15|20000||13h|1ly|o
+Angelina|ah||||||12t|1md|o
+Apartmani Husanovic|h||||||1cn|1k0|o
+Apartments Sandra Solitudo|mh|||Ulica Vatroslava Lisinskog 17|20000||18g|1ch|o
+Ca' di Mamma II|mh|||Gornji Kono 21|20000||14o|1kq|o
+City Walls Hostel|ah|||Svetog Simuna 15|20000||12r|1lt|o
+Dubrovnik Backpackers Club|ah||||||187|1ca|o
+Dubrovnik Luxury Residence – L’Orangerie|h||||||16u|1bp|o
+Guest House Ćuk|mh|||Komolačka 4|20000||190|1dc|o
+Harlekin|mh|||Ulica Anice Bošković 26|||14f|1j5|o
+Hostel & Rooms Ana|ah|||Kovačka 4|20000||13a|1mg|o
+Hostel 365 For U|ah|||Vukovarska ulica 14|||15v|1hm|o
+Hostel City Central Old Town|ah|||U Pilama 7/a|20000||13e|1ky|o
+Hostel Lina|ah|||Od gaja 44|20000||16y|1hx|o
+Hostel Marker Dubrovnik Old Town|ah|||svetog Đurđa 6|20000||13d|1kr|o
+Hostel Sol|ah|||Obala pape Ivana Pavla II. 13|20000||18i|1fo|o
+Hostel Villa Angelina Old Town|ah|||Plovani Skalini 17/a|20000||13m|1ly|o
+Hotel Ariston|h|5||Kardinala Alojzija Stepinca 31|20000||189|185|o
+Hotel Belvedere|h|||Frana Supila 28|||112|1sg|o
+Hotel Lero|h|4||Ulica Iva Vojnovića 14|||157|1ge|o
+Kings Landing Hostel Old Town|ah|||Boškovićeva 15|20000||13f|1md|o
+Kuna|mh|||Topolska 7|||16a|1i8|o
+Le Petit Nono|mh|||12 Zamanjina ul.|||13e|1m9|o
+Lunea Apartment|mh||||||1b5|1hy|o
+Main Bus Terminal Rooms|h|||Šipanska ulica 12|||19q|1eu|o
+Mandic|mh||||||157|1fh|o
+My Way Hostel Dubrovnik|ah|||Andrije Hebranga 33|20000||16e|1hq|o
+Old Town Hostel|ah|||Od Sigurate 7|20000||13e|1lv|o
+Omladinski hostel Dubrovnik|ah|||Ulica Vinka Sagrestana 3|||154|1hi|o
+Palace Natali|h|||Privežna ulica 21|20000||156|1kd|o
+Panorama|mh|||Majkovska ulica 1|||18e|1h6|o
+Petra Marina|ah|||Obala Stjepana Radića 25|20000||17n|1gd|o
+Rixos Libertas|h||||||14c|1h4|o
+Rooms Kortizija|mo|||Od Tabakarije 27|20000||13d|1kp|o
+Royal Hotel Neptun|h|4||Ulica Kardinala Alojzija Stepinca 31|20000||18e|17w|o
+Valamar Argosy|h|4||Iva Dulčića 140|||194|18o|o
+Valamar Club Dubrovnik|h||||||191|19z|o
+Valamar Collection Dubrovnik President|h|5||Iva Dulčića 142|||18u|17y|o
+Valamar Lacroma Dubrovnik|h|4|||||18h|190|o
+Villa Bakara|h|||Ulica Petra Svačića 41|||17r|1bh|o
+Villa Dard|h|||Ulica Pera Bakića 11|20000||14q|1ke|o
+Villa Divine|ah|||Bokeljska ulica 16|||193|1d8|o
+Villa Dubrovnik|h|||Vlaha Bukovca 6|20000||12f|1r3|o
+Villa Elly|mh|||Ulica Ivana Matijaševića 2A|20000||14h|1j8|o
+Villa Filaus|h||||||177|1cl|o
+Villa King|mh|||Frana Supila 61|||12t|1qz|o
+Villa Klaic ORIGIN|h|||Šumetska ulica|20000||150|1kn|o
+hotel zagreb|h||||||17f|1cr|o
+ip studio apartments|mh|||Petilovrijenci 23|||13g|1m6|o
+Pervanovo Apartments|ap||14|Ulica Vatroslava Lisinskog 43-59|20000||18q|1ba|mo
+Sunce Palace Apartments|ap||7|Nikole Božidarevića 8|20000||136|1ly|mo
+Celenga Apartments|ap||5|Ulica svetog Josipa 13|20000||131|1lt|mo
+Batala1- Dubrovnik City Marina Apartment|ap||4|Od Batale 1|20000||16o|1f4|mo
+Muziqa Apartments Dubrovnik|ap||4|Prijeko 7|20000||13b|1mg|mo
+Apartments Ivan|ap||2|Od Nuncijate 35|20000||195|1gg|mo
+Afrodita Aprtments|ap||||||168|1d7|mo
+Apartman|ap|4|||||13a|1lv|mo
+Apartman Nono|ap||||||14d|1go|mo
+Apartment Pero|ap|||Kneza Branimira 41|20000||15x|1g2|mo
+Apartments & Room Frane|ap|||Petra Peradovića 6/8|20000||16g|1eb|mo
+Apartments Topolo Dubrovnik|ap|||Ulica Alberta Hallera 3|||159|1g5|mo
+Appartement touristique (nom non renseigné)|ap||||||133|1m8|mo
+Appartement touristique (nom non renseigné)|ap||||||15l|1ff|mo
+Appartement touristique (nom non renseigné)|ap||||||12y|1lm|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||159|1id|mo
+Berina apartments|ap|||Ulica Pera Rudenjaka 8a|||15g|1h8|mo
+Dubrovnik Home|ap||||||17b|1d8|mo
+Franciscan Rooms|ap||||||13k|1ls|mo
+Guest house Dubrovnik|ap|||Od Nuncijate 51|20000||198|1gc|mo
+Hôtel (nom non renseigné)|h||||||17z|18f|mo
+Hôtel (nom non renseigné)|h|||Poljana Ruđera Boškovića 3|20000||12o|1m9|mo
+Hôtel (nom non renseigné)|h||||||131|1p9|mo
+Hôtel (nom non renseigné)|h||||||17h|1eg|mo
+Imperia|ap||||||12z|1lh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16g|1hb|mo
+Marina Frapa (ex Marina Gruž)|x|3||Lapadska obala 21a 20000 Dubrovnik|20000||||m|297
+Miracle Apartments|ap|||Postranjska ulica 5|||16a|1if|mo
+Nautical Sunset Apartment|ap||||||179|1hp|mo
+Old Town Garden Apartements|ap|||Od Domina 8|||130|1lp|mo
+Silent Mediterranean Pearl|ap|||Tivatska ulica 6|||15w|1jb|mo
+Skyline Apartment|ap|||Ulica Iva Dulčića|||18b|1ct|mo
+Soleil Palace|ap||||||138|1lo|mo
+Solitudo Sunny Camping by Valamar (ex Solitudo)|cp|3||Vatroslava Lisinskog 60 20000 Dubrovnik|20000||||m|7
+Talir|ap|||Ilije Sarake 2|20000||12s|1mg|mo
+The View|ap|||Bernarda Shawa 16|20000||14a|1m0|mo
+Villa Elita|ap||||||17y|18r|mo
+Villa Enigma|ap|||Ulica Miljenka Bratoša 14|20000||182|1de|mo
+Villa Franica|ch|||Ivana Zajca 41|20000||19i|1bg|mo
+apart|ap||||||12p|1mh|mo
+lara|ap|||Getaldićeva 13|||136|1lp|mo

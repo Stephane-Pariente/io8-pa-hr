@@ -1,0 +1,10 @@
+@hr_otokostarijski|45.1|15.1|hr|Otok Oštarijski
+Klek|h|||51d|||14c|15j|o
+Lovačka kuća St. Hubert|mh|||Ulica Vladimira Nazora 3|||1a6|yi|o
+Resort Stribor|h|||Ponikve|||237|11r|o
+Apartman LoSt|ap||||||1al|ya|mo
+Apartman Ogulin|ap||||||1ae|ut|mo
+Apartment SAB|ap||||||1aa|zw|mo
+Studio Apartman Centar|ap||||||1a0|xh|mo
+Studio Apartman Meli|ap|||Zagrad 44|||19u|xk|mo
+Studio apartman West|ap||||||1al|ua|mo

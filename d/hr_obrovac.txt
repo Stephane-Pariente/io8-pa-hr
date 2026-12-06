@@ -1,0 +1,5 @@
+@hr_obrovac|0|0|hr|Obrovac
+#378|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KANJON ZRMANJE d.o.o. Obala hrvatskog časnika Senada Župana 1, Obrovac (31/10/2026)
+#849|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RIVA RAFTING CENTAR d.o.o. Drage bb, 23450 Obrovac (31/10/2026)
+Kanjon Zrmanje|h|3|25|Obala hrvatskog časnika Senada Župana 1, Obrovac||||||378
+Mićanovi Dvori|cp|4||Drage bb 23450 Obrovac|23450||||m|849

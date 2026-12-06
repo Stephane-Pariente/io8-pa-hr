@@ -1,0 +1,244 @@
+@hr_bale|44.9|13.6|hr|Bale
+#226|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MENEGHETTI d.o.o. Stancija Menegeti 1, 52211 Bale (31/10/2026)
+#363|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LA GRISA d.o.o. La Grisa 23, 52211 Bale (31/10/2026)
+#448|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : LA GRISA d.o.o., La Grisa 23, Bale (31/10/2026)
+#764|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MON PERIN d.o.o. Trg La Musa 2, 52211 Bale (31/10/2026)
+La Grisa|h|4|26|La Grisa 23 52211 Bale|52211||131|1fi||363
+La Grisa|h|4|22|La Grisa 23, Bale|||131|1fi||448
+Andresita's Palace|mh||||||12c|1g9|o
+Apartman Ines|mh||||||133|1e4|o
+Apartmani Ana|mh|||Grote 18|52211||13m|1fu|o
+Apartmani Božac|mh|||Grote 34|52211||140|1fv|o
+Apartmani Castel|mh|||Castel 9|52211||135|1fp|o
+Apartmani Istrasoley|mh||||||133|1et|o
+Apartmani Jakov|mh||||||12k|1f8|o
+Apartmani Matteo|mh||||||1eb|1bg|o
+Apartmani Nadia|mh|||Rovinjska 7|52211||12t|1f1|o
+Apartmani Nina|mh|||Mate Balote 12|52211||12r|1f2|o
+Apartmani Pino|mh||||||12n|1ft|o
+Apartmani Sant' Elia|mh||||||133|1eh|o
+Apartmani Sara|mh||||||13h|1dt|o
+Apartmani Tina|mh|||Istarska 33|52211||13n|1fr|o
+Casa Edera|mh||||||12p|1ew|o
+Casa Istriana|mh|||San Nicolo 11|52211||12p|1f3|o
+Casa Le Finide|mh||||||12u|1eu|o
+Casa Ninetta|mh||||||12p|1ez|o
+Casa Piutti|mh||||||13g|1dw|o
+Casa Vallis|mh||||||134|1fs|o
+Guest House Maxi|mh|||Golaš 11 A|52211||1dz|1cb|o
+Holiday House Sunset|mh||||||13k|1de|o
+House NoE|mh||||||134|1e8|o
+House Ulika|mh||||||13l|1dg|o
+House Valle|mh||||||138|1fw|o
+House of Nice Memories|mh||||||14m|1fb|o
+Kuća Berne|mh||||||133|1ea|o
+Kuća Pulić|mh||||||138|1e0|o
+Kuća Rubil|mh||||||135|1dn|o
+La Villetta|mh|||Porečka ulica 11|52211||140|1gj|o
+Lav|mh|||Grote 25|52211||14d|1fo|o
+Relais and Wine San Tommaso|h|||Golaš 13|52211||1e5|1ci|o
+Sant' Elena|mh|||Trg Sant Elena 8|52211||13c|1fq|o
+Sobe|mh|||Trg Sant Elena 7|52211||13c|1fo|o
+Stancija Perdisacca|mh||||52211||120|13s|o
+Vileta Juraga|mh||||||1e7|1cg|o
+Villa Castel|mh||||||137|1ft|o
+Villa Daniela|mh||||||12q|1ev|o
+Villa Emilija - Antonija|mh|||Domenico Cenecca 30a|52211||11w|1ge|o
+Villa Flores|mh|||Pazinska ulica 11|52211||14d|1fb|o
+Villa Fuma|mh||||||1e7|1ba|o
+Villa Ignoto|mh||||||12y|1e4|o
+Villa Malie|mh||||||14p|1fc|o
+Villa Noble|mh||||||14a|1fa|o
+Villa Sunset|mh||||||12j|1f4|o
+Stancija Meneghetti|x|5|50|Stancija Menegeti 1 52211 Bale|52211||tx|149|m|226
+101|ch||||||vq|v5|mo
+102|ch||||||vi|vi|mo
+110|ch||||||wl|vn|mo
+111|ch||||||vx|v8|mo
+112|ch||||||vv|v6|mo
+113|ch||||||vs|v6|mo
+114|ch||||||vn|v9|mo
+115|ch||||||vm|va|mo
+116|ch||||||vk|vc|mo
+117|ch||||||vj|vf|mo
+118|ch||||||vz|v6|mo
+119|ch||||||w2|v7|mo
+120|ch||||||w0|v7|mo
+201|ch||||||xa|w6|mo
+201|ch||||||ws|vm|mo
+202|ch||||||xb|w4|mo
+202|ch||||||wq|vm|mo
+203|ch||||||x8|w4|mo
+203|ch||||||wo|vn|mo
+204|ch||||||x8|w1|mo
+204|ch||||||wj|vo|mo
+205|ch||||||x6|w1|mo
+205|ch||||||wg|vo|mo
+206|ch||||||x7|vz|mo
+207|ch||||||x5|vy|mo
+208|ch||||||x5|vw|mo
+209|ch||||||x4|vv|mo
+210|ch||||||x4|vt|mo
+211|ch||||||x2|vs|mo
+212|ch||||||x1|vq|mo
+213|ch||||||x0|vo|mo
+214|ch||||||wy|vn|mo
+216|ch||||||ww|vm|mo
+301|ch||||||vw|vb|mo
+302|ch||||||vu|va|mo
+303|ch||||||vs|v8|mo
+304|ch||||||vp|v9|mo
+305|ch||||||vq|vb|mo
+306|ch||||||vs|vc|mo
+307|ch||||||vu|vc|mo
+308|ch||||||vq|vg|mo
+309|ch||||||vs|vg|mo
+310|ch||||||vu|vh|mo
+311|ch||||||vv|vk|mo
+312|ch||||||vw|vn|mo
+313|ch||||||vw|vr|mo
+314|ch||||||vn|vd|mo
+315|ch||||||vl|vf|mo
+316|ch||||||vl|vi|mo
+317|ch||||||vk|vl|mo
+318|ch||||||vm|vm|mo
+319|ch||||||vn|vi|mo
+320|ch||||||vo|vg|mo
+321|ch||||||vn|vo|mo
+322|ch||||||vo|vl|mo
+323|ch||||||vp|vj|mo
+324|ch||||||vr|vi|mo
+325|ch||||||vt|vk|mo
+326|ch||||||vo|vo|mo
+327|ch||||||vq|vm|mo
+328|ch||||||vu|vn|mo
+329|ch||||||vu|vp|mo
+330|ch||||||vv|vr|mo
+331|ch||||||vs|vn|mo
+332|ch||||||vt|vp|mo
+333|ch||||||vt|vs|mo
+334|ch||||||vu|vv|mo
+335|ch||||||vv|vx|mo
+336|ch||||||vv|w0|mo
+337|ch||||||vv|w2|mo
+338|ch||||||vw|vv|mo
+339|ch||||||vw|vy|mo
+340|ch||||||vx|w1|mo
+341|ch||||||vx|w4|mo
+342|ch||||||vy|vt|mo
+343|ch||||||vy|vw|mo
+344|ch||||||vz|vz|mo
+345|ch||||||vz|w2|mo
+346|ch||||||vz|w4|mo
+347|ch||||||vz|vu|mo
+348|ch||||||w0|vx|mo
+349|ch||||||w0|w0|mo
+350|ch||||||w0|w2|mo
+351|ch||||||w0|w4|mo
+352|ch||||||w1|vt|mo
+353|ch||||||w1|vw|mo
+354|ch||||||w1|vy|mo
+355|ch||||||w3|vu|mo
+356|ch||||||w3|vw|mo
+357|ch||||||w3|vz|mo
+358|ch||||||w3|w1|mo
+359|ch||||||w2|w4|mo
+360|ch||||||w2|w8|mo
+361|ch||||||w1|wa|mo
+362|ch||||||w0|wd|mo
+363|ch||||||w0|w8|mo
+364|ch||||||vz|wa|mo
+365|ch||||||vz|wd|mo
+366|ch||||||vy|w7|mo
+367|ch||||||vy|wa|mo
+368|ch||||||vw|w6|mo
+369|ch||||||vw|w9|mo
+370|ch||||||vv|w6|mo
+371|ch||||||vu|w9|mo
+372|ch||||||vu|wc|mo
+373|ch||||||vt|wf|mo
+374|ch||||||vs|wh|mo
+375|ch||||||vv|we|mo
+376|ch||||||vu|wh|mo
+377|ch||||||vx|wd|mo
+378|ch||||||vw|wg|mo
+379|ch||||||vv|wj|mo
+380|ch||||||vz|wg|mo
+381|ch||||||vy|wi|mo
+401|ch||||||vz|vf|mo
+402|ch||||||vx|vg|mo
+403|ch||||||vy|ve|mo
+404|ch||||||vw|ve|mo
+405|ch||||||vx|vd|mo
+406|ch||||||w0|vd|mo
+407|ch||||||w1|vf|mo
+408|ch||||||w1|vi|mo
+409|ch||||||w1|vj|mo
+410|ch||||||w2|vm|mo
+411|ch||||||w3|vo|mo
+412|ch||||||w9|vm|mo
+413|ch||||||w8|vo|mo
+414|ch||||||w6|vn|mo
+415|ch||||||w5|vn|mo
+416|ch||||||w3|vl|mo
+417|ch||||||w3|vk|mo
+418|ch||||||w3|vi|mo
+419|ch||||||w2|vg|mo
+420|ch||||||w2|vd|mo
+508|ch||||||vz|vo|mo
+509|ch||||||w1|vp|mo
+510|ch||||||vz|vn|mo
+511|ch||||||w1|vm|mo
+512|ch||||||vz|vl|mo
+513|ch||||||w0|vk|mo
+514|ch||||||vy|vj|mo
+515|ch||||||w0|vi|mo
+516|ch||||||vy|vh|mo
+517|ch||||||vz|vh|mo
+601|ch||||||wi|vg|mo
+602|ch||||||wg|vh|mo
+603|ch||||||wf|vh|mo
+604|ch||||||wd|vh|mo
+605|ch||||||wc|vi|mo
+606|ch||||||we|vn|mo
+607|ch||||||wc|vm|mo
+608|ch||||||wd|vp|mo
+609|ch||||||wb|vo|mo
+610|ch||||||wc|vr|mo
+611|ch||||||wa|vq|mo
+612|ch||||||wa|vt|mo
+613|ch||||||wb|vv|mo
+614|ch||||||w9|vs|mo
+615|ch||||||w8|vv|mo
+616|ch||||||w7|vt|mo
+617|ch||||||w6|vu|mo
+618|ch||||||w8|vr|mo
+619|ch||||||w6|vq|mo
+620|ch||||||w5|vs|mo
+621|ch||||||w5|vp|mo
+801|ch||||||ta|xz|mo
+802|ch||||||tb|y1|mo
+803|ch||||||tc|y3|mo
+804|ch||||||ta|y5|mo
+805|ch||||||ta|y3|mo
+806|ch||||||t9|y2|mo
+807|ch||||||t8|y0|mo
+808|ch||||||t7|xy|mo
+809|ch||||||t6|xz|mo
+810|ch||||||t7|y1|mo
+811|ch||||||t8|y3|mo
+812|ch||||||t9|y5|mo
+813|ch||||||ta|y6|mo
+814|ch||||||t8|y7|mo
+815|ch||||||t7|y5|mo
+816|ch||||||t7|y3|mo
+817|ch||||||t6|y2|mo
+818|ch||||||t5|y0|mo
+819|ch||||||t4|y1|mo
+820|ch||||||t5|y2|mo
+821|ch||||||t6|y4|mo
+822|ch||||||t7|y6|mo
+823|ch||||||t7|y8|mo
+Camping Mon Perin (ex Mon Perin)|cp|4||San Pol 1 52211 Bale|52211||||m|764
+Villa Marija|ch|||Krmed 24 D|52211||1ei|1p3|mo
+Villa Moncalvo|ch||||||1e3|1cv|mo

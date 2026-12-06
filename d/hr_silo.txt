@@ -1,0 +1,6 @@
+@hr_silo|45.0|14.5|hr|Šilo
+#911|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TIHA d.o.o. Brdo 12, 51515 Šilo (31/10/2026)
+Apartmani Čutul|mh||||||14h|18g|o
+Apartman Hudoletnjak|ap|||Braće Franolić 13|51515||14j|18f|mo
+Botic Apartments|ap|||Ulica Sveti Mikul 12 a|51515||14p|18q|mo
+Tiha|cp|4||Konjska bb 51515 Šilo|51515||||m|911

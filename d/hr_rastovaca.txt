@@ -1,0 +1,6 @@
+@hr_rastovaca|44.8|15.5|hr|Rastovača
+Biba & Leona|mh||3|23|53231||vg|wz|o
+House Ljubica|mh|||17|53231||uy|vs|o
+House Milan|mh|||16|53231||uu|vo|o
+Pansion Krizmanić|mh|||Rastovača 4|53231||vu|tw|o
+Privatni Smještaj Peter Špehar|mh|||14/1|53231||un|vf|o

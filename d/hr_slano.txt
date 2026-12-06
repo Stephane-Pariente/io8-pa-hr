@@ -1,0 +1,15 @@
+@hr_slano|42.6|17.7|hr|Slano
+#38|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DUBROVAČKO PRIMORJE d.d. Od Svetog Mihajla 12, 20000 Dubrovnik (31/10/2026)
+#75|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL OSMINE d.o.o., Grgurići 100, 20232 Slano (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+Admiral|h|5|241|Trg Ruđera Boškovića bb 20232 Slano|20232|||||38
+Osmine|h|4|168|Grgurići 100 20232 Slano|20232||1dz|1at||75
+Guest House Nike Kola|mh|||31|20232||1is|16n|o
+Kolarin|mh|||Obala Stjepana Radića 5|20232||1ft|1gl|o
+Vila Riva|ap||12|Obala Stjepana Radića 22|20232||1fl|1gk|mo
+ACI marina Veljko Baribieri|x|3||20232 Slano|20232||||m|727
+Apartmani Vladimir|ch|||Put od Grgurića 20B|20232||1ez|1d9|mo
+Apartmani Šišević|ap|||Koceljevići 19|20232||1fw|1el|mo
+Apartments Villa Cerjak|ap|||Put od jasenja bb|20232||1f9|1hl|mo
+SlanoBayApartments|ap|||Grgurići 84|20232||1ev|1cg|mo
+Villa "On the Sea Rock"|ap||||||1ei|1cl|mo

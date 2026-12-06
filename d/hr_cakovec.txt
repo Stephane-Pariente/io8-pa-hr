@@ -1,0 +1,28 @@
+@hr_cakovec|46.2|16.2|hr|Čakovec
+#155|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BEST SOLUTIONS d.o.o. Vjekoslava Spinčića 23, Opatija (31/10/2026)
+#324|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CITY PROJEKT d.o.o. Vladimira Nazora 16, 40000 Čakovec (31/10/2026)
+Hotel Park|h|3|81|Zrinsko-frankopanska ulica 14|40000||1gj|1r6|o
+Park s depandansom|h|3|81|Zrinsko-Frankopanska 14 40000 Čakovec|40000|||||155
+Castellum|h|4|30|Ulica Vladimira Nazora 16 40000 Čakovec|40000||1fx|1sm||324
+Center Apartment Čakovec|mh||1|Ulica kralja Tomislava 7|40000||1gu|1tv|o
+ATON Hostel|mo|||Ulica Josipa Marčeca|||1e6|1gs|o
+Hostel|h||||||1eb|1h5|o
+Rooms Aurora|mh|3||Ulica Franje Punčeca 1|40000||1hd|1si|o
+Apartman "Santosha"|ap||2|Ulica Jurja IV. Zrinskog 10|40000||1ia|1u3|mo
+Apartman "Azul"|ap|3|1|Ulica Jurja IV. Zrinskog 10|40000||1ia|1u4|mo
+Apartman "BLUE SKY"|ap|3|1|Planinarski put 6|40000||1hz|1ri|mo
+Apartman "City Break"|ap|4|1|Vukovarska ulica 1|40000||1fu|1ro|mo
+Apartman "Close2park"|ap||1|Vukovarska ulica 7|40000||1fz|1r4|mo
+Apartman "Cvjetnjak"|ap|4|1|Ulica Ivana Mažuranića 9|40000||1h9|1uo|mo
+Apartman "Day"|ap|3|1|Ulica Stjepana Radića 28|40000||1g8|1wj|mo
+Apartman "Lumi"|ap|4|1|Ulica Otokara Keršovanija 4|40000||1g9|1tv|mo
+Apartman "Lux"|ap||1|Uska ulica 1/3|40000||1gj|1tx|mo
+Apartman "MAXIMUS"|ap|3|1|Ulica Josipa Jurja Strossmayera 9|40000||1gh|1uj|mo
+Apartman "Matulica"|ap|3|1|Ulica Jurja Križanića 5A|40000||1eq|1ss|mo
+Apartman "Moonlite"|ap|3|1|Ulica Miroslava Magdalenića 1B|40000||1gq|1r0|mo
+Apartman "Terra"|ap||1|Ulica Ivana Meštrovića 1|40000||1ep|1sf|mo
+Apartman City Luxe|ap|3|1|Ulica Marije Zidarić 35|40000||1ip|1uo|mo
+Studio Apartman "REST NEST"|ap|3|1|Ulica Antuna Gustava Matoša 21|40000||1i3|1wu|mo
+Apartman 111|ap|||Ulica Stjepana Radića 29|40000||1gf|1wn|mo
+Appartement touristique (nom non renseigné)|ap||||||1gf|1wo|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1fl|1ls|mo

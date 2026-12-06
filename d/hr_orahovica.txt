@@ -1,0 +1,5 @@
+@hr_orahovica|45.4|17.7|hr|Orahovica
+#443|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ORTRAN d.o.o., Orahovica Trg Sv. Križa 4, 33515 Orahovica (31/10/2026)
+Dukat|h|3|22|Trg sv. Križa 4 33515 Orahovica|33515||zp|1e9||443
+Hotel “Ružica grad”|h|||Ulica kralja Zvonimira 1|33515||zw|1e7|o
+Pansion|mh||||||1ai|21l|o

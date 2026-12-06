@@ -1,0 +1,6 @@
+@hr_promajna|43.2|16.8|hr|Promajna
+#890|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : REMANEO d.o.o. Ulica kralja Zvonimira 28, Imotski (31/10/2026)
+Hotel Conte|ah|||Žbanjica 4|||11u|1b3|o
+Remaneo|h|4||Guvno 3, Promajna||||||890
+Apartman "Anchy"|ap|||Put Makarske 15|21323||10z|1c6|mo
+Nina apartmans|ap||||||12f|1bv|mo

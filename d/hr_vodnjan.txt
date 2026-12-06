@@ -1,0 +1,27 @@
+@hr_vodnjan|44.8|13.6|hr|Vodnjan
+#194|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : A.V. LETAN d.o.o. Bečka 7, 52100 Pula (31/10/2026)
+Villa Letan|h|4|59|Peroj 450 52215 Vodnjan|52215|||||194
+Stancija Guran|mh||||||1a2|28z|o
+Villa 105|mh||||||1h8|28l|o
+Apartment Gradina|ap||3|Gradina 15A|52215||18c|1zi|mo
+Sunflower House Istria - Tuscany Apartment|ap||2|Sveti Kirin 34/A|52215||1gr|23d|mo
+Appartement touristique (nom non renseigné)|ap||||||1a5|1ws|mo
+Casa Val Madorso|ap||||||1ez|1hx|mo
+Chalet (nom non renseigné)|ch||||||1bw|1uz|mo
+Holiday home Baretini|ch|||D75 50 C|52215||1m4|1lc|mo
+Laura|ch||||||1bz|1uz|mo
+Lucia|ch||||||1al|1xp|mo
+Villa Amella|ch||||||1c9|1ux|mo
+Villa Amica|ch||||||19g|1xe|mo
+Villa Bella|ch||||||19f|1xe|mo
+Villa Cesarica|ch||||||1ah|1xo|mo
+Villa Ingrid|ch||||||16w|1vh|mo
+Villa Nina|ch||||||16v|1vn|mo
+Villa Old Olive I|ch||||||1c7|1uu|mo
+Villa Old Olive III|ch||||||1cd|1uw|mo
+Villa Old Olive IV|ch||||||1cc|1ux|mo
+Villa Old Olive V|ch||||||1cf|1uz|mo
+Villa Old Olive VI|ch||||||1ce|1v3|mo
+Villa Old Olive VII|ch||||||1cb|1v2|mo
+Villa Old Olive VIII|ch||||||1c8|1v1|mo
+Villa Sianna|ch||||||1c4|1un|mo

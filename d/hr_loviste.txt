@@ -1,0 +1,12 @@
+@hr_loviste|42.9|16.9|hr|Lovište
+#763|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VICELIĆ d.o.o. Viganj 6, Viganj (31/10/2026)
+#827|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKI OBRT KAMP LUPIS, vl.Marija Lupis Lovište 68, 20269 Lovište (31/10/2026)
+#933|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ĐENKA obrt za ugostiteljstvo, vl. Vladimir Damir Srhoj Lovište 185, 20269 Lovište (31/10/2026)
+Apartments Nujic|mh|||Lovište 250|20269||zh|10n|o
+Sobe Suzana Srhoj|mh|||Gradina 7 7|20263||y9|zm|o
+Apartmani Nerium|ap||2|Lovište 75a|20269||y0|10j|mo
+Apartments Tamaris|ap|||160|||yb|10z|mo
+Camping Lovište Paradise|cp|4||Lovište 220, Lovište|||z7|113|m|763
+Lupis|cp|4||Lovište 68 20269 Lovište|20269||||m|827
+Pension Tamara|ap||||||ya|117|mo
+Đenka|cp|3||Lovište 185 20269 Lovište|20269||||m|933

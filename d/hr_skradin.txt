@@ -1,0 +1,14 @@
+@hr_skradin|43.7|15.8|hr|Skradin
+#321|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SKRADINSKI BUK d.o.o. Ulica Burinovac 2, 22222 Skradin (31/10/2026)
+Skradinski Buk s depandansom|h|3|31|Ulica Burinovac 2 22222 Skradin|22222|||||321
+Villa Bonaca|h|4|12|Zagrađe 21|22222||x1|xb|o
+Apartman Natali|mh||||||158|135|o
+Guesthoust Ankora|mh|||Mesarska 5a|22222||x0|yb|o
+Hostel Loda|ah|||Ulica dr. Franje Tuđmana 32|||xl|y0|o
+Mudri|mh|3|||||x4|ye|o
+Nino|mh||||||xi|y0|o
+Rooms Mara|mh|||Mesarska 5|||wy|ya|o
+Zura|mh||||||wv|yc|o
+Apartmani Visovac|ap|||Ulica Skradinskih svilara 21|||x7|ye|mo
+Formenti|ap||||||ww|xg|mo
+Villa Barbara|ap|4|||||wy|xf|mo

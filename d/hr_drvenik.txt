@@ -1,0 +1,27 @@
+@hr_drvenik|43.0|17.0|hr|Drvenik
+#140|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ASTRUM d.o.o. Breljanska 4, 21300 Makarska (31/10/2026)
+#177|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SRCE DALMACIJE d.o.o. Gornja Vala 46, 21333 Drvenik (31/10/2026)
+#273|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MUNDANUS d.o.o. Gornja Vala 3, 21333 Drvenik (31/10/2026)
+#331|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNCE, zajednički obrt za ugostiteljstvo i turizam, vl.Milan i Adriano Pećar Gornja Vala 8, 21333 Drvenik (31/10/2026)
+#406|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAŽA, obrt za ugostiteljstvo, vl.Zlatan Divić Gornja vala 7, 21333 Drvenik (31/10/2026)
+#444|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HANI, ugostiteljsko-turistički obrt, vl.Hani Dodig Gornja Vala 6, 21333 Drvenik (31/10/2026)
+#482|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : T.O.IVANDO, vl. Zlatan Divić Gornja Vala 43 a, 21333 Drvenik (31/10/2026)
+#761|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MILO MOJE d.o.o. Donja Vala 1/E, 21333 Drvenik (31/10/2026)
+#931|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTO KAMP ČISTE, zajednički obrt za ugostiteljstvo, vl. Mladen Urlić, Drašnice 183, Drašnice (31/10/2026)
+Quercus|h|4|96|Donja Vala bb 21333 Drvenik|21333|||||140
+Bella Vista|h|4|65|Gornja Vala 46 21333 Drvenik|21333||16a|208||177
+Antonija s depandansom Oliva (ex Antonija)|h|4|39|Gornja Vala 3 21333 Drvenik|21333|||||273
+Nano|h|3|30|Gornja Vala 8 21333 Drvenik|21333|||||331
+Krasna & Srećko|h|4|24|Gornja vala 43b 21333 Drvenik|21333|||||406
+Hani|h|4|22|Gornja Vala 6 21333 Drvenik|21333|||||444
+Ivando|h|4|20|Gornja Vala 43 a 21333 Drvenik|21333|||||482
+Hotel Antonija|h|||Gornja Vala 3|||169|201|o
+Hotel Palace|h||||||16b|1zy|o
+Pansion Rubikon|mh||||||17c|1wp|o
+Apartman Lovre|ap||||||17r|1w5|mo
+Apartmani Grubiša|ap||||||16y|1x9|mo
+Apartments Bartul|ap|||Ulica Trajektna 21|||ys|1f7|mo
+Camp Milo Moje|cp|4||Donja Vala 1/E 21333 Drvenik|21333||||m|761
+Hôtel (nom non renseigné)|h||||||17f|1vu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yq|1il|mo
+Čiste|cp|2||Čiste 4, Drvenik|||||m|931

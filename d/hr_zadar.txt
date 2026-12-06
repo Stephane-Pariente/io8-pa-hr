@@ -1,0 +1,214 @@
+@hr_zadar|43.9|15.0|hr|Zadar
+#40|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BORIK d.o.o. Majstora Radovana 7, 23000 Zadar (31/10/2026)
+#54|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI ZADAR d.d. Vlahe Paljetka 2, 23000 Zadar (31/10/2026)
+#93|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AGRO LINE d.o.o. Picupari 96 E Tinjan (31/10/2026)
+#103|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZADAR RESORT d.o.o. Ulica Marka Marulića 11, Zadar (31/10/2026)
+#118|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOSTEL 4 YOU d.o.o., Nikole Tesle 12B, Zadar (31/10/2026)
+#133|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KONAK d.o.o. Nikole Jurišića 2, 23000 Zadar (31/10/2026)
+#289|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : M.V.d.o.o., Kruševska ulica 1, Zadar (31/10/2026)
+#329|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZAJEDNIČKI UGOSTITELJSKI OBRT MEDITERAN, suvl. Robert Ćoza i Danijel Ćoza Matije Gubca 19, 23000 Zadar (31/10/2026)
+#334|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : INO TURIZAM j.d.o.o. Ulica Đure Marušića 45, Zadar (31/10/2026)
+#350|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BOUTIQUE HOTELI ZADAR d.o.o., Bedemi zadarskih pobuna 13, Zadar (31/10/2026)
+#351|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : BOUTIQUE HOTELI ZADAR d.o.o., Bedemi zadarskih pobuna 13, Zadar (31/10/2026)
+#373|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VISUS ZADAR d.o.o. Krešimirova obala 96, 23000 Zadar (31/10/2026)
+#459|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARTIN ZADAR d.o.o. Vladana Desnice 18, 23000 Zadar (31/10/2026)
+#548|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ALBERGO d.o.o. Obala kneza Domagoja 1, Zadar (31/10/2026)
+#638|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DELL INVEST d.o.o. Jakše Čedomila-Ćuke 6, 23000 Zadar (31/10/2026)
+#676|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PELAGOS d.o.o. Braće Bersa 2, Zadar (31/10/2026)
+#775|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SODA d.o.o. Mahatme Ghandija 1, 10000 Zagreb (31/10/2026)
+Donat s depandansom|h|3|240|Majstora Radovana 7 23000 Zadar|23000|||||40
+Kolovare|h|4|203|Bože Peričića 14 23000 Zadar|23000||1l2|1tf||54
+Zagreb s depandansom|h|3|152|Obala Vladimira Nazora 25, Zadar||||||93
+Club Funimation Borik|h|4|146|Majstora Radovana 7 23000 Zadar|23000||1su|1ml||40
+Hyatt Regency Zadar|h|5|133|Obala kneza Trpimira 7, Zadar|||1pc|1qr||103
+A`mare|h|3|115|Ulica bana Josipa Jelačića 4 A, Zadar||||||118
+Porto|h|3|99|Nikole Jurišića 2 23000 Zadar|23000|||||133
+Falkensteiner Hotel Adriana|h|3|48|Majstora Radovana 7 23000 Zadar|23000|||||40
+Hotel Adriana|h|4|48|Ulica majstora Radovana 7|||1ta|1mi|o
+Miramare|h|4|36|Trg Stjepana Buzolića 1, Zadar||||||289
+Mediteran|h|3|30|Matije Gupca 19 23000 Zadar|23000||1tt|1ph||329
+ZaDar s depandansom|h|3|30|Đure Marušića 45 23000 Zadar|23000|||||334
+Bastion|h|4|27|Bedemi zadarskih pobuna 13 23000 Zadar|23000||1ok|1q4||350
+Bastion|h|4|27|Bedemi zadarskih pobuna 13, Zadar|||1ok|1q4||351
+Villa Nico|h|4|27|Krešimirova obala 138|||1xn|1kz|o
+Delfin|h|3|25|Krešimirova obala 96 23000 Zadar|23000||1wm|1m5||373
+Marinko|h|3|21|Vladana Desnice 18 23000 Zadar|23000|||||459
+Hidden Tree|h||16|Poljana Požarišće 4, Zadar||||||548
+Teatro Verdi|h|4|12|Prokonzula Grgura 3 23000 Zadar|23000|||||638
+Art Hotel Kalelarga|h|4|10|Ulica Majke Margarite 1 23000 Zadar|23000||1nj|1r3||350
+Art hotel Kalelarga|h|4|10|Ulica majke Margarite 1, Zadar|||1nj|1r3||351
+Almayer Art Hotel|h|4|9|Braće Bersa 2, Zadar||||||676
+Kolega Guesthouse|mh||3|Alessandra Paravije 3|23000||1oc|1pz|o
+Accommodation Horizon|mh||||||1lj|1tj|o
+Adriatic Hostel|ah|||Dr. Franje Tuđmana 36|||1oe|1tf|o
+Albin Dva|h|||Ulica Augusta Šenoe 22|||1rz|1or|o
+Almayer|h|4|||||1of|1pr|o
+Apartman|mh||||||1sh|1ph|o
+Apartman Diklo|mh||||||1wo|1m4|o
+Apartments & Rooms Marinka|mh|||Marina Getaldića 9a|||1lx|1ye|o
+Apartments Lara&Dan|mh|||Vukovica 17|23000||1wu|1mj|o
+Artis accommodation|h|||Grgura Mrganića 3|||1nx|1q1|o
+Aussie Dream Apartments|h|||Ulica Josipa Runjanina 16|23000||1r6|1pm|o
+Backpackers Home|h||||||1qy|1qm|o
+Boutique Hostel Forum|ah|||Široka ulica 20|23000||1o1|1qh|o
+DESIGN HOSTEL "Mr. Charles"|ah|||Ulica Andrije Hebranga 1|23000||1of|1uq|o
+Demar residence|h||||||1ta|1q6|o
+Downtown Boutique Hostel|ah|||Ul. Kraljskog Dalmatina 4 i 4a|||1nk|1qx|o
+Guest House Ana|mh|3||Ulica Nikole Šopa 10|23000||1m8|20j|o
+Guest House ruban design|h||||||1of|1rv|o
+Hana Apartments|mh|||Ulica Ivana Zajca 45|23105||1rg|1ri|o
+Hostel Adria Zadar|ah||||||1y6|1l1|o
+Hostel Elena|ah|||Ćirila Ivekovića 4|||1n5|1qp|o
+Hotel Donat|h|3||Ulica majstora Radovana 7|||1tn|1mw|o
+Hotel Linda & Mario|h|||Poljana Dragutina Domjanića 28|23000||1vu|1nq|o
+Hotel ZaDar|h|||Đure Marušića 45|||1kq|1vk|o
+Kolovare City Beach Room|mh|||Zrinsko-Frankopanska 34|||1lt|1ul|o
+Kuca Bajlo|ah|||Ulica Andrije Kačića Miošića 3a|23000||1k2|1v4|o
+Lazy monkey hostel|ah|||Bregdetti 14a|23000||1jx|1wh|o
+Marina Apartments|h||||||1op|1s1|o
+Old Town Backpackers|ah||||||1nf|1r5|o
+Old Town Hostel|ah||||||1nd|1ra|o
+Omladinski hostel Zadar|ah|||Obala Kneza Trpimira 76|||1ru|1mt|o
+Rock Hostel|ah||||||1o3|1sl|o
+Royal Duplex Apartment|mh|||Ulica Nikole Šubića Zrinskog 7|||1lw|1t3|o
+Sara Residence|mh|||Ulica Denisa Špike 19|||1rc|1q8|o
+Scallop Regent Rooms|h|||Ulica Bartula Kašića 1|||1n3|1s7|o
+Sky Hostel|ah|||Ulica Ljudevita Posavskog 14|23000||1lx|1th|o
+St. Mary's|mh|||Ulica braće Vranjana 13|||1nm|1qq|o
+Sunset Hostel|ah|||Put Bajla 28|||1ir|1wt|o
+The Hostel|ah||||||1mq|1te|o
+The Mellow Monkey Hostel|ah|||Jure Kastriotića Skenderbega 21|23000||1jz|1vh|o
+Three corners hostel|ah|||Varoška ulica 5|23000||1n8|1qw|o
+Villa Apartmani Irena|mh|||Ulica Matije Gupca 2/A|23000||1td|1og|o
+Villa Emily|mh|||Krešimirova obala 146|23000||1xu|1kr|o
+Villa Hrešć|h|3||Obala Kneza Trpimira 28|||1qq|1po|o
+Villa Julian|h||||||1tr|1q8|o
+Villa Lipa|mh|||Ulica Denisa Špike 13|||1r9|1q9|o
+Villa Mlinica|mh|||Krešimirova obala|||1xw|1ko|o
+Villa Triana|h|4||Krešimirova obala 41|23000||1vg|1mp|o
+Zara Apartments|mh|||Marina Getaldića 7|||1lu|1ye|o
+villa Mia|ah||||||1qb|1rh|o
+Villa Maslina|ap||8|Ivana Duknovića 8|23000||1ua|1pz|mo
+Apartments Klelija|ap|3|4|Ulica Denisa Špike 2a|23000||1r4|1qw|mo
+Apartment Eta|ap||2|Krešimirova obala 62|23000||1vn|1mv|mo
+Apartments Levanat|ap||2|Ulixa Matije Gupca 4a|23000||1ti|1oo|mo
+Citadel Peninsula Accommodation|ap|3|2|Jurja Bjankinija 6|23000||1ob|1q5|mo
+Zadar Center Apartments|ap||2|Ulica Jakše Čedomila Ćuke 4|23000||1o9|1qd|mo
+Agora|ap|||Ulica Don Ive Prodana|23000||1ni|1rb|mo
+Aldo Apartments Center|ap|||Ulica Don Ive Prodana 6|23000||1ng|1rd|mo
+Ambijent SM|ap||||||1yy|1k1|mo
+Ana|ap||||||1u3|1pc|mo
+Andrea|ap|||Ulica Ivana Tazlingera Zanottija 6|23000||1o5|1pw|mo
+Anna|ap|2|||||1uu|1mw|mo
+Apartmani L&K|ap|3|||||1vk|1nq|mo
+Apartmani Silvija|ap|||Roberta Frangeša Mihanovića 39|23000||1uk|1oq|mo
+Apartmani Štefančić|ap|3|||||1z7|1is|mo
+Apartmanti Toni|ap||||||1tz|1pg|mo
+Apartment Ellena|ap|3||Ulica Plemića Borelli 12|23000||1nj|1qr|mo
+Apartment Perunika|ap|||Hanibala Lucića 5|||1r4|1uk|mo
+Apartments Donat|ap|||2|||1o3|1pw|mo
+Apartments Eja|ap|||Roberta Frangeša Mihanovića 67|||1uv|1ol|mo
+Apartments Krpina|ap|||Poličnička ulica 22|23000||1pu|1xv|mo
+Apartments Luana|ap||||||1uh|1po|mo
+Apartments Marta|ap|||Obala kneza Domagoja 13|23000||1rz|1lj|mo
+Apartments Maruna Self check-in|ap|||Rivanjski prilaz 10|23000||1n5|1w3|mo
+Apartments Nika|ap|||Don Rube Amosa Filipija 4|||1mo|1zx|mo
+Apartments Venci|ap|||Ulica Ivana Zajca 5|23000||1qg|1sh|mo
+Apartments Zadar City Studios|ap|4||Ulica Knezova Šubića Bribirskih 11|23000||1nx|1qr|mo
+Appartement touristique (nom non renseigné)|ap||||||1vs|2gh|mo
+Appartement touristique (nom non renseigné)|ap||||||1o7|1qw|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1v6|1nc|mo
+Appartement touristique (nom non renseigné)|ap||||||1um|1ny|mo
+Appartement touristique (nom non renseigné)|ap||||||1wl|1ma|mo
+Appartement touristique (nom non renseigné)|ap||||||1wx|1ml|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1wm|1mw|mo
+Appartement touristique (nom non renseigné)|ap||||||1w8|1mp|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1w3|1nb|mo
+Appartement touristique (nom non renseigné)|ap||||||1vl|1my|mo
+Appartement touristique (nom non renseigné)|ap|2|||||1vi|1o3|mo
+Appartement touristique (nom non renseigné)|ap||||||1vt|1nr|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1yn|1kl|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1ya|1l0|mo
+Appartement touristique (nom non renseigné)|ap||||||1xs|1lg|mo
+Appartement touristique (nom non renseigné)|ap||||||1xz|1km|mo
+Appartement touristique (nom non renseigné)|ap||||||1yr|1jd|mo
+Appartement touristique (nom non renseigné)|ap||||||1yl|1jw|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1zd|1j0|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1yy|1k6|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1uw|1mr|mo
+Appartement touristique (nom non renseigné)|ap||||||1x0|1lq|mo
+Appartement touristique (nom non renseigné)|ap||||||1n2|1s7|mo
+Appartement touristique (nom non renseigné)|ap||||||1wt|2h0|mo
+Appartement touristique (nom non renseigné)|ap||||||23k|2uj|mo
+Appartement touristique (nom non renseigné)|ap|||Roberta Frangeša Mihanovića 61|23000||1up|1op|mo
+Appartement touristique (nom non renseigné)|ap||||||1sy|1oj|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1n3|1s7|mo
+Aurora Tiny Apartment|ap|||Ulica Don Ive Prodana 4a|23000||1ng|1ra|mo
+Basioli|ap|3||Krešimirova obala 118|||1x6|1lk|mo
+Bella Vista|ap|||Ive Tijardovića 2|||1un|1nt|mo
+Castello|ap||||||1o8|1pw|mo
+Castello Old town by the sea|ap||||||1om|1pv|mo
+Castle Sunce|ap||||||1vo|1mv|mo
+Central Apartments|ap|||Ulica nadbiskupa Nikole Matafara 7|23000||1o7|1qf|mo
+Condura Croatica|ap|3||Put Škrile 1, Ninske Vodice 23000 Zadar|23000||||m|775
+Daniela|ap||||||1u7|1pd|mo
+EM Room|ap|||8|||1ob|1pu|mo
+Grand Apartment Rina|ap|||Andrije Hebranga 10 A|23000||1p1|1uf|mo
+Hôtel (nom non renseigné)|h|||Put Biliga 17|23000||1pp|1xz|mo
+Hôtel (nom non renseigné)|h||||||1se|1p3|mo
+Hôtel (nom non renseigné)|h|||Ulica Prokonzula Grgura 3|23000||1od|1q3|mo
+Identity|ap||||||1o8|1pu|mo
+Iva|ap||||||1ug|1vk|mo
+Ivan|ap|4|||||1xl|1lo|mo
+Ivana-Iva|ap|4||Ulica Jakova Gotovca 9A|||1qr|1rs|mo
+Ivy Apartments Zadar|ap|||Ulica Vlade Gotovca 17|23000||1rl|1ou|mo
+Karla|ap||||||1ua|1vf|mo
+Lea|ap||||||1ww|1mm|mo
+Lenny Rooms|ap||||||1oo|1pq|mo
+Lezio|ap||||||1uw|1vn|mo
+Lidia|ap||||||1ux|1ng|mo
+Lucija|ap||||||1ut|1mu|mo
+Lulu apartment|ap|2|||||1z9|1jk|mo
+M&M's apartment|ap|||Admirala Jakova Šubića od Cezana 12|23000||1pr|1xf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica Vladka Mačeka 18|23000||1kx|1vx|mo
+Mandi|ap||||||1u5|1pa|mo
+Marinero|ap|3||Krešimirova obala 86|||1wf|1me|mo
+Mediterranean Vineyard House|ap||||||1uh|1vb|mo
+Milin|ap|4|||||1wc|1mt|mo
+Old Town Paradise Apartments & Rooms|ap|||Ulica Plemića Borelli 2|23000||1nd|1qz|mo
+Petra|ap||||||1ur|1oo|mo
+Premium Camping Zadar (ex Borik)|cp|5||Majstora Radovana 7 23000 Zadar|23000||||m|40
+Puntamika laterna|ap|||Obala Kneza Domagoja 19|||1ry|1kr|mo
+Romanca|ap||||||1yk|1jm|mo
+Rooms Scallop|ap|4||Ulica Dalmatinskog Sabora 4|23000||1nr|1qz|mo
+Rosemary Park|ap|4||Emanuela Vidovića 2|23000||1sn|1ly|mo
+Sea View|ap|||Ise Velikanovica|||1ti|1q9|mo
+The Bridge Luxury Apartments|ap|||Jeretova 1|23000||1o7|1s2|mo
+Top Center Zadar Studio Apartments|ap||||||1nv|1qp|mo
+Tribunal Center Apartment|ap|4||Ulica Plemića Borelli 10|23000||1nh|1qt|mo
+VELVET rooms & more|ap|||Ulica Grigora Viteza 1C|||1ou|1ub|mo
+Verde|ap|3|||||1wm|1n3|mo
+Villa Croatia|ap|3||Rimanića 2|||1y7|1l5|mo
+Villa DOEL|ap|||Ulica Vlade Gotovca 1|||1rg|1ok|mo
+Villa Idassa|ap|4|||||1y4|1kn|mo
+Villa Ivana|ap|4||Obala kneza Domagoja 14|||1ry|1li|mo
+Villa Jadro|ap||||||1tp|1oy|mo
+Villa Kokot|ap|||Živkovića 7|23000||1w3|1my|mo
+Villa Lavanda|ap|||Krešimirova obala 72C|||1vu|1mz|mo
+Villa Marija|ap||||||1u6|1p8|mo
+Villa Meka|ap||||||1ze|1j6|mo
+Villa Nicola Šanco|ap||||||1tw|1po|mo
+Villa Punta|ap||||||1rw|1lb|mo
+Villa Stella|ap||||||1ui|1p3|mo
+Villa Tiffany|ap||||||1uf|1ox|mo
+Villa Topesa|ap|4|||||1v1|1mx|mo
+Villa Zadar Superior|ap|4||Živkovića 7A|23000||1w5|1mx|mo
+Villa Zara|ap|4||Romansa 1A|||1v3|1n1|mo
+Villa Zaratina|ap|||Markežića 6B|||1wy|1m9|mo
+Villa Zlatko|ap|||Ulica Antuna Mihanovića 5|||1rd|1po|mo
+Villa Zubcic|ap|||Ivana Duknovića 19|23000||1uf|1pp|mo
+Villa Žana|ap|4||Krešimirova obala 105|||1ws|1m5|mo
+Vošta|ap|||Ulica Stjepana Radića 16|23000||1oi|1t3|mo
+Zara Sunset|ap|||Put Dikla 67|||1sz|1oh|mo
+Zubčić|ap||||||1vo|1np|mo
+Šestan|ap||||||1u8|1nt|mo

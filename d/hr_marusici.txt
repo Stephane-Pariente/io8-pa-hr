@@ -1,0 +1,33 @@
+@hr_marusici|43.3|16.7|hr|Marušići
+#825|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŽUŽUL d.o.o. Lovrina Vala 10, 21318 Marušići (31/10/2026)
+Hostel Dalmatia|ah||4|Put Borka 3|21318||sd|11v|o
+Apartmani Lučíć|ap||4|Magistrala 24|||se|yn|mo
+Rift Luxury Apartments|ap||3|Ulica Punta 57|21318||s2|10y|mo
+Apartman Bellevue|ap||||||sb|123|mo
+Apartmani 1234|ap||||||se|11d|mo
+Apartmani Andrea|ap||||||s8|12h|mo
+Apartmani Kolura|ap||||||s8|10r|mo
+Apartmani Lizatović|ap||||||s7|zv|mo
+Apartmani Mijo|ap||||||sd|116|mo
+Apartmani More|ap||||||sd|11y|mo
+Apartmani Smilja|ap||||||sd|117|mo
+Apartmani Tarfa Milica|ap||||||sm|ww|mo
+Apartmani Villa Ruzmarina|ap||||||s7|zc|mo
+Apartment Love & Family|ap||||||sa|12e|mo
+Apartments MiR|ap|||Put Mora 21|21318||s1|10l|mo
+Apartments Peka|ap||||||s8|113|mo
+Apartments Pimm|ap||||||s2|10g|mo
+Apartments Vela Sollis|ap||||||s8|12a|mo
+Appartement touristique (nom non renseigné)|ap|||Put Borka 17|||sb|12b|mo
+Kuća za Odmor|ap||||||ss|10r|mo
+Lovrina Vala|ap|3||Lovrina Vala 10, 12 i 14 21318 Marušići|21318||||m|825
+Sobe Apartman|ap||||||sq|115|mo
+Vila Mario|ap||||||sc|127|mo
+Villa Antun|ap||||||sa|12b|mo
+Villa Bura|ap||||||sm|10y|mo
+Villa Daria|ap||||||sb|103|mo
+Villa Jana|ap||||||s9|12d|mo
+Villa Kata|ap||||||sa|12d|mo
+Villa Maestral|ap||||||sm|10w|mo
+Villa Maya|ap||||||sb|12g|mo
+Villa Medicia|ap||||||s6|11t|mo

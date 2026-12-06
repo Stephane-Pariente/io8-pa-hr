@@ -1,0 +1,13 @@
+@hr_raslina|43.6|15.7|hr|Raslina
+Apartmani Alviž|ap|||Put Drage 65|22215||1kn|179|mo
+Apartment Carpe Diem|ap||||||1kx|16m|mo
+Apartment Jevic|ap||||||1kr|174|mo
+Apartment Lora|ap|||Ulica sv. Mihovila 13|22215||1l4|17d|mo
+Apartments Ante|ap|||Put Drage 20|22215||1la|160|mo
+Apartments Vlado|ap|||Raslinska cesta 31|22215||1ln|15i|mo
+Holiday Home "OLIVA"|ap|||Put Šepurine 20|22215||1m3|16u|mo
+SIBENIK BOATS Apartments|ap|||Ulica raslinskih branitelja 26|22215||1jf|17y|mo
+Studio Lavanda|ap|||Put Raijća 32|22215||1kj|16k|mo
+Vila Ivana|ap|||Ulica sv. Mihovila 29|22215||1l6|17i|mo
+Villa Raslina|ap|||Put Šepurine 44|22215||1mi|16f|mo
+Villa Smokvica|ap|||Put Drage 37|22215||1kt|171|mo

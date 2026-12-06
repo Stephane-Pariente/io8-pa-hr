@@ -1,0 +1,63 @@
+@hr_umag|45.2|13.4|hr|Umag
+#1|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAVA LAGUNA d.d. Rade Končara 12, Poreč (31/10/2026)
+#3|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAVA LAGUNA d.d. Rade Končara 12, 52440 Poreč (31/10/2026)
+#655|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : M.D. NATURA d.o.o. Klija 18a, Vilanija, 52470 Umag (31/10/2026)
+#675|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT ZA UGOSTITELJSTVO ZLATNA VALA, vl. Robert Peroš Svetog Ivana 45, 52470 Umag (31/10/2026)
+#688|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARTE CASA d.o.o. Prva ulica 10, 52470 Umag (31/10/2026)
+Garden Istra & Residence Plava Laguna s depandansama Olea,Palma i Pinea(Sol Garden Istra s depandansama)|h|4|491|Katoro 19 52470 Umag|52470|||||3
+Aurora Plava Laguna (ex Sol Aurora)|h|4|306|Katoro 18 52470 Umag|52470|||||1
+Umag Plava Laguna s depandansom Residence Umag Plava Laguna|h|4|303|Šetalište Miramare 1 i 3 52470 Umag|52470|||||3
+Pelegrin Plava Laguna (ex Melia Coral)|h|4|250|Katoro 20 52470 Umag|52470|||||3
+Sipar Plava Laguna (ex Sol Sipar)|h|4|236|Jadranska 78, 52470 Umag|52470|||||3
+Garden Palace Resort|h|3|109|Ulice Miroslava Krleże 1|52470||1ul|yf|o
+Natura|h|3|11|Klija 18a, Vilanija 52470 Umag|52470|||||655
+Zlatna vala|h|3|10|Svetog Ivana 45 52470 Umag|52470||1jq|11y||675
+Arte Casa|h|3|8|Prva ulica 10, Murine 52470 Umag|52470|||||688
+Rocca Riviera|h|5|7|Jadranska ulica 23|52470||1v3|xy|o
+Apartments Milka|ah|||Ulica Vladimira Nazora 32|52470||1rp|zl|o
+B&B Dia|mh|||48n|52470||1xv|160|o
+Bubnic apartman|ah||||||1uc|10d|o
+Guest house Komfor Adriatic|h||||||1v1|v0|o
+Hotel Sol Umag|h|4|||||1vx|vf|o
+Konoba Bonaca Punta|h|||Šetalište Vladimira Gortana 24|52470||1us|xr|o
+Krnic|mh||||||1uv|xf|o
+Meliã Istrian Villas|h|4|||||1xj|w4|o
+Nadia|mh||||||1ux|xn|o
+Radgona|ah||||||1fs|113|o
+Rosi|h||||||1uu|xv|o
+Sol Amfora|h|3|||||1xu|wo|o
+Sol Aurora|h||||||1z6|wi|o
+Sol Garden Istra|h|||Katoro 19|52470||1zt|wt|o
+Sol Sipar|h|3|||||1vi|ur|o
+Sol Stella|h|3|||||1y5|x3|o
+Umag|mh||||||1v0|xc|o
+Villa GioAn|mh|||Matelići 34|52470||1mt|1lw|o
+Villa Umag|h|||Ul. Miroslava Krleze 6|52470||1uq|y5|o
+Garden Suites & Rooms Sol Umag|x|4|54|Šetalište Miramare 1 52470 Umag|52470||||m|3
+Alpa|ap|||Cvjetna ulica 14|52470||1vg|ww|mo
+Ancora|ap|||Gian Rinalda Carlia ul. - Via Gian Rinaldo Carli 15|52470||1vs|wx|mo
+Apartmani Vila Fontana|ap|||Fratrici 57J|52470||20l|14j|mo
+Apartmens and rooms Degra|ap|||Križine 47m|52470||1jk|12m|mo
+Apartments Amfora Plava Laguna (ex Sol Stella Maris)|x|4||Stella Maris 8a 52470 Umag|52470||||m|3
+Apartments Katoro Plava Laguna (ex Sol Katoro)|ap|4||Katoro 31 52470 Umag|52470||||m|3
+Apartments Morje|ap||||||1x9|1e5|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1rx|zm|mo
+Camping Finida (ex Finida)|cp|3||Križine 55a 52470 Umag|52470||||m|3
+Camping Kanegra (ex Kanegra)|cp|4||Kanegra 2 52470 Umag|52470||||m|3
+Camping Park Umag|cp|4||Ladin Gaj 132A 52470 Umag|52470||||m|3
+Camping Stella Maris Umag (ex Stella Maris)|cp|4||Stella Maris 9a 52470 Umag|52470||||m|3
+Giardini-Sorcic|ap|||Novigradska ulica 9|52470||1q9|zj|mo
+Hacienda|ap|||Šetalište Santarel 43|||1fq|10y|mo
+Istrian Villas Plava Laguna (ex Melia Istrian Villas)|x|4||Stella Maris 8a 52470 Umag|52470||||m|3
+Kanegra|x|2||Kanegra 2 52470 Umag|52470||||m|3
+La Rossa|ap|||Istarska ulica 19|52470||1v7|wn|mo
+Lena|ap|||Novigradska ulica 5B|52470||1qc|zm|mo
+Lili|ap|||Novigradska ulica 15|52470||1px|zq|mo
+Sol Polynesia|x|3||52470 Umag|52470||||m|3
+Stella Maris|ap|||Gian Rinalda Carlia ul. - Via Gian Rinaldo Carli 0|52470||1vv|wu|mo
+Stella Plava Laguna|ap|3||Stella Maris 8A 52470 Umag|52470||||m|3
+Umag|ap|||Gian Rinalda Carlia ul. - Via Gian Rinaldo Carli 6|52470||1vx|wx|mo
+Vera|ap||||||22h|1b6|mo
+Villa Dream|ch||||||1p2|1l3|mo
+Villa Oliva|ap||||52470||1jl|12s|mo
+Villa Punta|ap||||||1vi|wq|mo

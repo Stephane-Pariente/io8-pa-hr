@@ -1,0 +1,10 @@
+@hr_fuzine|45.1|14.6|hr|Fužine
+#473|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FOS d.o.o. Sveti Križ 1, 51322 Fužine (31/10/2026)
+Bitoraj|h|4|20|Sveti Križ 1 51322 Fužine|51322||1ks|vg||473
+Lovački dom Arnika|h||10|Klađe 22|||1jp|w6|o
+Hostel Fužinarska House|ah|||dr. Franje Račkog 30|51322||1lb|w8|o
+Konoba Volta|h||||||1kv|vp|o
+Luna Hostel|ah||||||1nx|zg|o
+Soba Erika|mh|||Mostići 11|||1mp|xg|o
+Apartmen|ap|||Banovina 15 A|51323||1fk|ye|mo
+Apartments Lalita|ap|||Školska ulica 3|51322||1kx|v8|mo

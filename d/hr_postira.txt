@@ -1,0 +1,21 @@
+@hr_postira|43.2|16.5|hr|Postira
+#43|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIA COAST TURIZAM d.o.o., Radnička cesta 5, Zagreb (31/10/2026)
+#239|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PASTURA d.o.o. Vrilo 28, 21410 Postira (31/10/2026)
+#345|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PERFECT FOOD d.o.o. Šenoina 18, Split (31/10/2026)
+Grand Hotel View|h|4|230|Vrilo 42, Postira|||1da|yj||43
+Pastura|h|4|46|Vrilo 28 21410 Postira|21410||1db|yx||239
+Lipa|h|4|28|Porat 1 21410 Postira|21410||1cx|zh||345
+Apartments Jaksic|mh|||Kogule 18|||1d2|zw|o
+Hotel Brattia|h|||Paranjegota Kala 14|21410||1cz|zr|o
+Splitska Dream|mh||||||1d4|su|o
+Villa Sanja|mh||||||1cm|tt|o
+Apartman "Mare" 1|ap|||Polježice 16|21410||1bz|zv|mo
+Apartman "Mare" 2|ap|||Polježice 16|21410||1bz|zw|mo
+Apartman "Mare" 3|ap|||Polježice 16|21410||1bz|zv|mo
+Apartmani Marija|ap||||21410||1d5|yu|mo
+Apartmani Mendula|ap||||21410||1d4|yw|mo
+Apartment Sunset|ap||||||1d2|yg|mo
+Appartement touristique (nom non renseigné)|ap|||Molo Lozna III 17|||1cq|11w|mo
+Appartement touristique (nom non renseigné)|ap||||||1cc|zx|mo
+Appartement touristique (nom non renseigné)|ap||||||1cw|10u|mo
+Toni|ap||||||1bo|ze|mo

@@ -1,0 +1,6 @@
+@hr_lokve|45.2|14.5|hr|Lokve
+Hostel Crni Lug|ah|||Pintarska ulica 2|||1ot|1l3|o
+Pansion Risnjak|h|||Bela Vodica 48|||1op|1fl|o
+Apartman Božica|ap||2|Gorski raj 11|51316||19n|1nv|mo
+Appartement touristique (nom non renseigné)|ap||||||18t|1py|mo
+Maroflin|ap||||||1p6|1l3|mo

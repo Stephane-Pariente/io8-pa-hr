@@ -1,0 +1,93 @@
+@hr_vabriga|45.1|13.4|hr|Vabriga
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#753|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ĐUSTO d.o.o. Čuši 4, 52440 Poreč (31/10/2026)
+10|ch||||||1g9|1kq|mo
+11|ch||||||1gc|1kl|mo
+12|ch||||||1gb|1kl|mo
+13|ch||||||1gb|1kn|mo
+14|ch||||||1ga|1ko|mo
+15|ch||||||1ga|1kq|mo
+16|ch||||||1ga|1kr|mo
+17|ch||||||1ga|1kt|mo
+18|ch||||||1ga|1kv|mo
+20|ch||||||1gc|1kx|mo
+21|ch||||||1gd|1ky|mo
+22|ch||||||1ge|1ky|mo
+23|ch||||||1gf|1kx|mo
+24|ch||||||1ge|1kw|mo
+25|ch||||||1ge|1ku|mo
+26|ch||||||1gd|1kt|mo
+27|ch||||||1gd|1ks|mo
+28|ch||||||1gc|1ks|mo
+29|ch||||||1gc|1kr|mo
+30|ch||||||1gd|1kq|mo
+31|ch||||||1gd|1kp|mo
+32|ch||||||1gd|1kn|mo
+33|ch||||||1gd|1kl|mo
+34|ch||||||1ge|1km|mo
+35|ch||||||1ge|1kn|mo
+36|ch||||||1ge|1kp|mo
+37|ch||||||1ge|1kr|mo
+38|ch||||||1ge|1ks|mo
+39|ch||||||1gf|1ku|mo
+40|ch||||||1gg|1kv|mo
+41|ch||||||1gh|1ku|mo
+42|ch||||||1gg|1kt|mo
+43|ch||||||1gg|1kr|mo
+44|ch||||||1gg|1kp|mo
+45|ch||||||1gg|1ko|mo
+46|ch||||||1gg|1km|mo
+47|ch||||||1gh|1kn|mo
+48|ch||||||1gh|1kp|mo
+49|ch||||||1gh|1kq|mo
+50|ch||||||1gh|1ks|mo
+51|ch||||||1gi|1kr|mo
+52|ch||||||1gj|1kq|mo
+53|ch||||||1gk|1ko|mo
+54|ch||||||1gi|1kn|mo
+55|ch||||||1g7|1kv|mo
+56|ch||||||1g7|1kv|mo
+57|ch||||||1g7|1ku|mo
+58|ch||||||1g7|1kt|mo
+59|ch||||||1g7|1kr|mo
+6|ch||||||1g9|1kj|mo
+60|ch||||||1g8|1kr|mo
+61|ch||||||1g9|1kt|mo
+62|ch||||||1g9|1kt|mo
+63|ch||||||1g9|1ku|mo
+64|ch||||||1g9|1kv|mo
+65|ch||||||1g9|1kw|mo
+66|ch||||||1g8|1ky|mo
+67|ch||||||1g8|1l0|mo
+68|ch||||||1g9|1l1|mo
+69|ch||||||1g9|1l3|mo
+7|ch||||||1ga|1kl|mo
+70|ch||||||1g9|1l5|mo
+71|ch||||||1g9|1l6|mo
+72|ch||||||1g8|1l6|mo
+73|ch||||||1g7|1l6|mo
+74|ch||||||1g6|1l6|mo
+75|ch||||||1g5|1l5|mo
+76|ch||||||1g5|1l4|mo
+77|ch||||||1g4|1l2|mo
+78|ch||||||1g4|1l1|mo
+79|ch||||||1g4|1kz|mo
+8|ch||||||1ga|1kn|mo
+80|ch||||||1g4|1ky|mo
+81|ch||||||1g5|1kx|mo
+82|ch||||||1g6|1ky|mo
+83|ch||||||1g6|1kz|mo
+84|ch||||||1g6|1l1|mo
+85|ch||||||1g6|1l3|mo
+86|ch||||||1g6|1l4|mo
+87|ch||||||1g7|1l4|mo
+88|ch||||||1g7|1l2|mo
+89|ch||||||1g7|1l1|mo
+90|ch||||||1g7|1kz|mo
+91|ch||||||1g7|1ky|mo
+Apartaman Daly|ap||||||1c7|1jj|mo
+Appartement touristique (nom non renseigné)|ap|||Velog Jože 10|||1hr|1n6|mo
+Boutique Camping Santa Marina|cp|5||Santa Marina 12 52465 Vabriga|52465||1g9|1l6|m|753
+Kod Stelio|ap|||Ribarska 3|||1hg|1n8|mo
+Lanterna Sunny Resort by Valamar (ex Lanterna)|ap|2||Ulica Lanterna 11 52465 Vabriga|52465||||m|7
+Maison d'hôtes (nom non renseigné)|mh|3|||||1l3|1lf|mo

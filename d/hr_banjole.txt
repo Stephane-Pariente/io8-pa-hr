@@ -1,0 +1,20 @@
+@hr_banjole|44.7|13.7|hr|Banjole
+#6|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARENA HOSPITALITY GROUP d.d. Smareglina ulica 3, 52100 Pula (31/10/2026)
+#94|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CENTINERA RESORT d.o.o. Indije 1, 52100 Banjole (31/10/2026)
+#780|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMP DIANA, zajednički obrt za ugostiteljstvo, vl. Deana Modrušan i Kristijan Modrušan Kaštanjež 100, 52100 Banjole (31/10/2026)
+#868|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKI OBRT PEŠKERA,vl. Estera Kliba Grakalić Indije 73, 52100 Banjole (31/10/2026)
+#873|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt PIŠKERA, vl.Branko Iveša Indije 49, 52100 Banjole (31/10/2026)
+#893|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUZI d.o.o. Dvorine 64, 52100 Banjole (31/10/2026)
+Aparthotel del Mar|h|||Glavica 7|||xt|19y|o
+Apartment Solina|mh||||||10z|1ak|o
+Centinera|x|3|151|Indije 1 52100 Banjole|52100||||m|94
+Apartmani Sandra|ch||||||xq|181|mo
+Diana|cp|2||Kaštanjež 100 52100 Banjole|52100||||m|780
+Dianaville|ap|||Dračice 31|52203||zi|19r|mo
+Funčić|ap||||||ww|17r|mo
+Indije|cp|4||Indije 96 52100 Banjole|52100||||m|6
+Peškera|cp|3||Indije 73 52100 Banjole|52100||||m|868
+Piškera|cp|2||Indije 49 52100 Banjole|52100||||m|873
+Rojnić|cp|3||Dvorine 26a 52100 Banjole|52100||||m|893
+Villa Bay I|ch|4||Mušoga 13|52100||xr|1cr|mo
+Villa Bay II|ch|4||Mušoga 12|52100||xs|1cp|mo

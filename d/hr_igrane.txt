@@ -1,0 +1,7 @@
+@hr_igrane|43.0|17.0|hr|Igrane
+#51|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI ŽIVOGOŠĆE d.d. Porat 136, 21329 Živogošće (31/10/2026)
+Tui Blue Makarska|h|4|142|Igrane 320 21329 Igrane|21329||1hy|12j||51
+Apartmani Irena|ap||||||1id|147|mo
+Appartement touristique (nom non renseigné)|ap||||||1ig|13l|mo
+Sobe Apartmani|ap|||Igrane 50|||1in|137|mo
+Villa Stari Ribar|ap||||||1ie|146|mo

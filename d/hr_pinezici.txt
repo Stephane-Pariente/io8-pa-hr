@@ -1,0 +1,10 @@
+@hr_pinezici|44.9|14.3|hr|Pinezići
+‎Holiday house Denis|ch|3|2|Njivine 2|51500||14u|1ei|mo
+Apartmani Jelušić|ap|||Luvere 9|||13n|1ef|mo
+Apartmani Judita|ap|4||Njivine 31|51500||158|1e0|mo
+Apartmani u Stipe|ap||||||14z|1e9|mo
+Apartment Pezić|ap|3||Njivine 35|||159|1dw|mo
+Kucaza|ap|||29f|||15p|1go|mo
+Lavanda Appertments&Studios|ap|||Centar 2a|||14j|1e8|mo
+Rustic apartment Evelin|ap|4||Pava Žužića 5|||14f|1dt|mo
+Villa Stina|ap|4||Pava Žužića 26|||14b|1dg|mo

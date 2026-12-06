@@ -1,0 +1,32 @@
+@hr_lovran|45.1|14.1|hr|Lovran
+#37|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LIBURNIA RIVIERA HOTELI d.d. Ulica maršala Tita 198, 51410 Opatija (31/10/2026)
+#200|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : POL-MOT d.o.o. Šetalište Maršala Tita 19/2, 51415 Lovran (31/10/2026)
+#207|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : L. TURIST d.o.o. Maršala Tita 60, 51415 Lovran (31/10/2026)
+#433|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STANGER d.o.o. Šetalište maršala Tita 128, 51415 Lovran (31/10/2026)
+#539|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DMVa Senić, obrt za hotelijerstvo i poljoprivredu, vl. Dunja Senić, Vanja Senić i Marko Senić Tratinska ulica 36, Zagreb (31/10/2026)
+#588|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ETO d.o.o. Maršala Tita 34, Lovran (31/10/2026)
+#651|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NIKOLAC GROUP d.o.o., Lovranska Draga 1, Lovranska Draga (31/10/2026)
+#674|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LOVRANSKE VILE d.o.o. Viktora Cara Emina 11, 51415 Lovran (31/10/2026)
+#689|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKI OBRT ŠTANGER, vl. Igor Stanger Ulica maršala Tita 128, 51415 Lovran (31/10/2026)
+Excelsior|h|4|185|Maršala Tita 15 51415 Lovran|51415||1ii|1d0||37
+Lovran|h|3|56|Šetalište Maršala Tita 19/2 51415 Lovran|51415||1ib|1cz||200
+Park|h|4|54|Maršala Tita 60 51415 Lovran|51415|||||207
+Hotel Stanger|h|3|23|Šetalište maršala Tita 128 51415 Lovran|51415|||||433
+Villa Vera|h|4|17|Šetalište maršala Tita 5 51415 Lovran|51415|||||539
+Villa Eugenia|h|4|15|Maršala Tita 34 51415 Lovran|51415||1iu|1cw||588
+Draga di Lovrana|h|4|11|Lovranska Draga 1 51415 Lovran|51415||1cu|163||651
+Villa Astra|h|4|10|Viktora Cara Emina 11 51415 Lovran|51415|||||674
+Boutique Hotel Acacia|h|4|8|Šetalište maršala Tita 128 51415 Lovran|51415||1e4|1bt||689
+Apartment Magnolia|mh|||Žrtava fašizma 2a|51415||1hp|1cv|o
+Apartment Sandra|h||||||1j5|19p|o
+Hostel Link|ah|||Šetalište maršala Tita|||1j1|1d3|o
+Ikador|h||||||1k5|1eb|o
+Pension Villa Ana|mh||||||1jb|1bg|o
+Villa Atlanta|h||||||1hx|1cv|o
+Villa Laurel|ah|3|||||1jc|1d5|o
+Villa Palazzo|mh||||||1gr|1c4|o
+willa Carolina|mh||||||1gl|1c8|o
+Apartman Stella|ap||||||1j5|1bk|mo
+Apartmani Belsito|ap|||Šetalište maršala Tita 75|51415||1gl|1cs|mo
+Campsite & Holiday Resort Medveja|cp|3||Medveja 7 51415 Lovran|51415||||m|37
+Rooms "Lina"|ap|||Brajdice 63|51415||1gx|1b3|mo

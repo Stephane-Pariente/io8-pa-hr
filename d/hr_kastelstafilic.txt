@@ -1,0 +1,7 @@
+@hr_kastelstafilic|43.4|16.2|hr|Kastel Stafilic
+#646|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : M.C. TRGOVINA d.o.o., Franje Tuđmana 29, Kaštel Štafilić, 21216 Kaštel Stari (31/10/2026)
+Adria|h|3|11|Franje Tuđmana 969 21216 Kaštel Štafilić|21216|||||646
+Resnik|h|2|||||139|w7|o
+Apartment House Jerko|ap|||Mate Radeljkovića 4|21216||144|vz|mo
+Chalet (nom non renseigné)|ch||||||13a|vj|mo
+Perkovic Apartmani|ch||||||13j|w1|mo

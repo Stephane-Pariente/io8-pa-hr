@@ -1,0 +1,29 @@
+@hr_krnica|44.8|13.8|hr|Krnica
+#108|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RESORT DUGA UVALA d.o.o. Ive Robića 2, Zagreb (31/10/2026)
+#399|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL CARMEN OBRT ZA UGOSTITELJSTVO, vl. Karmen Drndić Luka Krnica bb, 52208 Krnica (31/10/2026)
+Duga Uvala (ex Croatia)|h|3|128|Duga uvala 1 52208 Krnica|52208|||||108
+Carmen|h|3|24|Luka Krnica 146 52208 Krnica|52208|||||399
+Agroturiyam Istra Partner|mh||||||1k8|1h5|o
+Apartmani Boehning - Zgrada Dub|mh|||Duga uvala Dub|||yj|1qk|o
+Hostel Cvrčak|ah|||Duga Uvala|52208||yz|1rp|o
+Resort Duga Uvala|h||||||zi|1qr|o
+Villa 107|mh||||||18d|1fe|o
+Villa 121|mh||||||zt|1jl|o
+Apartments & House Nika|ap||||||12e|1jr|mo
+Apartments Ladonia|ap|||Krnica 64a|52206||1c2|1on|mo
+Appartement touristique (nom non renseigné)|ap||||||12f|1jf|mo
+Basilica villas by MERCADO|ap||||||1bp|1p1|mo
+Carpe Diem|ap||||||11x|1jx|mo
+Casa Delphia|ap||||||124|1k4|mo
+House Neele|ap||||||1bz|1oz|mo
+Kuća Angelina|ch||||||1o9|1ie|mo
+VILLA SOLIS - New & Modern - Istria|ap||||||11u|1jv|mo
+Vile Viola holiday homes|ap||||||12g|1jr|mo
+Villa Anadoly|ap||||||12h|1jm|mo
+Villa Elmaso|ap||||||1c5|1pe|mo
+Villa Ivana|ap||||||11u|1jr|mo
+Villa Krnica|ch||||||1cp|1op|mo
+Villa Lelaina|ap||||||126|1k1|mo
+Villa Mare, Istra|ap||||||11u|1j9|mo
+Villa Ruby|ap||||||11x|1jv|mo
+Villa Tris|ap||||||120|1k2|mo

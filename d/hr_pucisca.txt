@@ -1,0 +1,8 @@
+@hr_pucisca|43.2|16.5|hr|Pučišća
+#581|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KREDENCA d.o.o. Bajagić 11, 21241 Obrovac Sinjski (31/10/2026)
+#582|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : KREDENCA d.o.o., Bajagić 11, Obrovac Sinjski (31/10/2026)
+Puteus Palace|h|5|15|Trg Sv. Jeronima 4 21412 Pučišća|21412||150|1sq||581
+Puteus Palace|h|5|15|Trg Sv. Jeronima 4, Pučišća|||150|1sq||582
+Villa Girasole|mh|||Put Čada 33|||13s|1zi|o
+Apartmanska kuća "Roberta"|ap|||Prehavac 1|||14x|1qc|mo
+Robinson House|ch||||||12n|1gj|mo

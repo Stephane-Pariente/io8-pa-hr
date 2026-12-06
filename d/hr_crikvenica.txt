@@ -1,0 +1,90 @@
+@hr_crikvenica|44.2|14.5|hr|Crikvenica
+#17|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRAN d.d. Bana Jelačića 16, 51260 Crikvenica (31/10/2026)
+#100|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MEDITERAN d.o.o. Banija 15, Karlovac (31/10/2026)
+#120|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL KVARNER PALACE d.o.o., Ilica 1, Zagreb (31/10/2026)
+#158|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAN-PLANET d.o.o., Strossmayerovo šetalište 8, 51260 Crikvenica (31/10/2026)
+#208|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILA RUŽICA d.o.o. Bana Jelačića 1, 51260 Crikvenica (31/10/2026)
+#261|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MBM-COMMERCE d.o.o. Soblinečka ulica 14A Soblinec (31/10/2026)
+#375|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : JADRAN d.d. Bana Jelačića 16, Crikvenica (31/10/2026)
+#457|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt MUDRAŽIJA, vl. Radovan Mudražija, Viktora Finderlea 5, Crikvenica (31/10/2026)
+#549|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ERA EUFORIJA d.o.o. Vjekoslava Heinzela 17, Zagreb (31/10/2026)
+#683|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TURISMO d.o.o. Ulica braće Buchoffer 1, 51260 Crikvenica (31/10/2026)
+Omorika s dvije depandanse|h|4|169|Milovana Muževića 20 51260 Crikvenica|51260|||||17
+Mediteran|h|3|144|Gajevo šetalište 18 51260 Crikvenica|51260|||||100
+Hotel Kvarner Palace (ex Therapia)|h|4|114|Braće Buchoffer 12 51260 Crikvenica|51260|||||120
+Crikvenica|h|4|78|Strossmayerovo šetalište 8 51260 Crikvenica|51260||7il|1gf||158
+Kaštel|h|3|74|Frankopanska 22 51260 Crikvenica|51260||15s|4m7||17
+Vila Ružica s depandansama Villa Coltelli, Paviljon 1, Paviljon 2 i Paviljon 3|h|3|54|Bana Jelačića 1 51260 Crikvenica|51260|||||208
+Life Center Kroatien|ah||50|Šetalište Vladimira Nazora 55|51260||7hc|1jm|o
+AD Turres|h|3|40|Kralja Tomislava 111 51260 Crikvenica|51260||7mr|1dw||17
+Aminess Younique Narrivi Hotel|h|5|40|Trg Stjepana Radića 12, Crikvenica||||||261
+Zagreb|h|2|40|Strossmayerovo šetalište 42 51260 Crikvenica|51260|||||17
+Esplanade|h|4|38|Strossmayerovo šetalište 52 51260 Crikvenica|51260|||||17
+Heritage Hotel Stypia|h|4|25|Strosmmayerovo šetalište 42, Crikvenica||||||375
+Stypia|h|4|25|Strossmayerovo šetalište 42, Crikvenica||||||17
+Hotel Villa Aurora|h|3|21|Ante Starčevića 32, Crikvenica||||||457
+Hotel Solterra|h|4|16|Strossmayerovo šetalište 54, Crikvenica||||||549
+Villa Emilia|h|4|9|Ulica bana Jelačića 14 51260 Crikvenica|51260|||||683
+Apartman Tihana|mh|||Podšupera 40|51260||7hq|1le|o
+Hostel Stoimena|ah|||Šetalište Vladimira Nazora 75|51260||7gx|1kl|o
+Hotel Omorika|h|4||Ulica Milovana Muževića 20|51260||7mk|1cp|o
+Ivančica|h||||||7jg|1i0|o
+Jarmila|mh||||||7kd|1er|o
+Kvarner Palace|h|||Ulica braće doktor Sobol 1|51260||7kq|1f1|o
+Little villa Tony|mh||||||7j6|1fu|o
+Maja Pađen|mh|||Ante Starčevića 6|51260||7jz|1g0|o
+Naše ubytováni|mh||||||7hp|1jv|o
+Nena Apartmani|mh|||Ulica kneza Domagoja 2|23249||15q|4na|o
+Ribica|mh||||||7hn|1iy|o
+Ultima Apartment|mh||||||167|4mg|o
+Vila Ružica|h|3|||||7k0|1f9|o
+apartmani Vila Jadranka|mh||||||7gn|1lq|o
+Ad Turres|x|3|351|K. Tomislava 111 51260 Crikvenica|51260||7mr|1dw|m|17
+Apartmani Lucija|ap||4||||15o|4qa|mo
+Apartament ANA|ap||3||||15j|4mo|mo
+Villa Rouge|ap||3|Ulica Pavla Radića 45|51260||7ji|1ga|mo
+Apartment Laura|ap||1|Strossmayerovo šetalište 48|51260||7j7|1fq|mo
+Apartmani Batana|ap||||||14r|4ot|mo
+Apartmani Vlašić|ap|||Odv. Goranske Ulice 1|51260||7j6|1jq|mo
+Apartment Lala|ap||||||7hu|1iy|mo
+Apartment San Antonio|ap|||Marusicev Zajam 2|51260||7ja|1jd|mo
+Apartments Villa Klaudia|ap|||Goranska 12 d|51260||7j7|1kf|mo
+App. Kala|ap|||Ulica Kala Svetog Antuna 25|||7is|1gu|mo
+Appartement touristique (nom non renseigné)|ap||||||7io|1j6|mo
+Appartement touristique (nom non renseigné)|ap|||20|||7i1|1i3|mo
+Appartement touristique (nom non renseigné)|ap|||Ladvič 12d|||7iz|1m9|mo
+Appartement touristique (nom non renseigné)|ap|||Zidine 79|||7ir|1kw|mo
+Appartement touristique (nom non renseigné)|ap||||||7m2|1dd|mo
+Appartement touristique (nom non renseigné)|ap||||||7mc|1cs|mo
+Appartement touristique (nom non renseigné)|ap||||||7lb|1du|mo
+Appartement touristique (nom non renseigné)|ap|||Put Dolcu 29|||7jc|1l0|mo
+Art Gallery House|ap|||Gornja Draga|51260||7ig|1nt|mo
+Chalet (nom non renseigné)|ch||||||7ig|1j8|mo
+Hôtel (nom non renseigné)|h||||||7j2|1kh|mo
+Hôtel (nom non renseigné)|h||||||7ll|1dg|mo
+I. paviljon|ch||||||7my|1dd|mo
+II. paviljon|ch||||||7mu|1de|mo
+III. paviljon|ch||||||7mq|1de|mo
+IV. paviljon|ch||||||7mm|1dd|mo
+IX. paviljon|ch||||||7mk|1dt|mo
+Lacić|ap|||Goranska 8|||7j1|1kk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||7m6|1dj|mo
+Mary|ap|||1|||7iu|1jb|mo
+Meeresblick|ap|||3|||7it|1jc|mo
+PAG Vrčiči - apartmants|ap||||||1el|4q1|mo
+SKY apartment|ap||||||15e|4m6|mo
+V. paviljon|ch||||||7ms|1d7|mo
+VI. paviljon|ch||||||7mv|1d5|mo
+VII. paviljon|ch||||||7mi|1di|mo
+VIII. paviljon|ch||||||7mj|1do|mo
+Vila Amalija|ch|||Benići 22|51260||7ih|1j8|mo
+Villa Katarina|ap|||Put Dolcu 21|||7j4|1l1|mo
+Villa Lili|ap|||3a|||7is|1jd|mo
+Villa Nada|ap|||Benići 60|51269||7im|1ix|mo
+X. paviljon|ch||||||7me|1db|mo
+XI. paviljon|ch||||||7mh|1d7|mo
+XII. paviljon|ch||||||7ml|1d3|mo
+XIII. paviljon|ch||||||7mt|1d0|mo
+XIV. paviljon|ch||||||7mx|1d0|mo
+XV. paviljon|ch||||||7n0|1d7|mo
+Škoda apartmani|ap||||||16c|4mh|mo

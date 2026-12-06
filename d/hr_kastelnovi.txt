@@ -1,0 +1,10 @@
+@hr_kastelnovi|43.4|16.2|hr|Kaštel Novi
+#745|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BENJAMIN HOTEL d.o.o. Cesta dr. Franje Tuđmana 641, 21215 Kaštel Lukšić (31/10/2026)
+Benjamin|h|3||Ulica Sv. Petra od Klobučca 4 21216 Kaštel Novi|21216|||||745
+Pansion Jeric / Tegeto|mh||||||15g|100|o
+Villa  Fides|mh|||Put sv. Jurja 81|21216||18e|xh|o
+Villa Sol|h|||Ivana Danila 30|||161|13u|o
+Appartement touristique (nom non renseigné)|ap|||Polinovac 36|21216||15v|12u|mo
+Mali Mate|ap||||||15x|14c|mo
+Rotondo Apartments|ap||||||152|11o|mo
+Villa Isabella|ap|||Put blata 1|21217||16a|12o|mo

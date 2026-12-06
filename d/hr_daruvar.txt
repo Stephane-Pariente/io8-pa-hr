@@ -1,0 +1,10 @@
+@hr_daruvar|45.4|17.1|hr|Daruvar
+#66|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille LJEČILIŠNI ; exploitant : DARUVARSKE TOPLICE - Specijalna bolnica za medicinsku rehabilitaciju, Julijev Park 1, Daruvar (31/10/2026)
+#74|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DARUVARSKE TOPLICE Julijev Park 1, 43500 Daruvar (31/10/2026)
+#668|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DAING d.o.o Ivana Zajca 5, 43500 Daruvar (31/10/2026)
+Hotel TERMAL s depandansom Arcadia|x|3|182|Julijev Park 13, Daruvar||||||66
+Termal s depandansom Arcadia|h|3|169|Julijev Park 1 43500 Daruvar|43500|||||74
+Mladimir|h|3|10|Ivana Zajca 1 43500 Daruvar|43500||1hl|zc||668
+Hotel Balise|h|2||Trg kralja Tomislava 22|43500||1he|y9|o
+Hotel Termal|h|3||Julijev park 13|||1iu|zm|o
+Sobe Slavonija|h||||||1he|yf|o

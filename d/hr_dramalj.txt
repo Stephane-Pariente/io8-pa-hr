@@ -1,0 +1,25 @@
+@hr_dramalj|45.0|14.5|hr|Dramalj
+#149|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CRV RIVIERA d.o.o. Bukevje 1, Orle Velika Gorica (31/10/2026)
+#467|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALI TURIZAM d.o.o. Vilajska ulica 9 Osijek (31/10/2026)
+#525|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ABALONE d.o.o. Braće Car 6 (31/10/2026)
+Riviera|h|2|93||||1gu|1bf|o
+Riviera s depandansama|h|2|86|Gajevo šetalište 30 51265 Dramalj|51265|||||149
+Vali|h|4|21|Gajevo šetalište 35 51265 Dramalj|51265|||||467
+Abalone s depandansom (ex Grand hotel Dramalj)|h|4|17|Braće Car 4 i 6 51265 Dramalj|51265|||||525
+Abalone Hotel|h|4||Ulica braće Car 6|||1h4|1b3|o
+Apartmani Fedora|h|||Kacjak 22a|51265||1k9|16p|o
+Apartments Balticadriatic|ah|||Dramaljsko selce 33|||1je|19t|o
+App Lukin|mh|||Ulica Kačjak 46|||1jt|17u|o
+Hostel Čakovec|ah||||||1hi|1an|o
+Tourist settlement Kačjak|h|||Kačjak|||1k4|15n|o
+VillaCD Carpe Diem|h|||Vukovarska ulica 118|51265||1i5|1ap|o
+Abalone apartments|ap|||Ulica braće Car 20|||1hg|1ap|mo
+Appartement touristique (nom non renseigné)|ap||||||1hi|1b3|mo
+Appartement touristique (nom non renseigné)|ap||||||1ii|1ai|mo
+Appartement touristique (nom non renseigné)|ap||||||1hu|1ap|mo
+Appartement touristique (nom non renseigné)|ap||||||1h6|1bi|mo
+Danica|ap|||Ulica braće Košuljandić 43|||1i3|1a9|mo
+Franka Sea View Apartments Dramalj-Crikvenica|ap|||Vukovarska ulica 54|51265||1he|1bs|mo
+Hôtel (nom non renseigné)|h||||||1kd|15n|mo
+Vila Greta|ap|||Ulica braće Car 12|||1ha|1au|mo
+Villa Chiara|ap||||||1in|1ax|mo

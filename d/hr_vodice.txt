@@ -1,0 +1,91 @@
+@hr_vodice|43.6|15.6|hr|Vodice
+#39|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OLYMPIA VODICE d.d. Ljudevita Gaja 6, 22211 Vodice (31/10/2026)
+#104|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI VODICE d.d. Grgura Ninskog 1, 22211 Vodice (31/10/2026)
+#126|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL IMPERIAL VODICE d.d., Put Vatroslava Lisinskog 2, 22211 Vodice (31/10/2026)
+#190|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KEJ d.o.o. Ljudevita Gaja 4, 22211 Vodice (31/10/2026)
+#346|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HAPPY BARS d.o.o., Trgovačka ulica 2, Zagreb (31/10/2026)
+#357|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL SCALA d.o.o. Ante lasan Kabalera 22 (31/10/2026)
+#415|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IVAS GRADNJA d.o.o. Vatroslava Lisinskog 24, 22211 Vodice (31/10/2026)
+#497|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ORION - VODICE d.o.o Stablinac 2, 22211 Vodice (31/10/2026)
+#550|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RUDAN d.o.o. 9. rujan 1/H, 52341 Žminj (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+#739|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARANCINI RESIDENCE d.o.o. Srima I 100B, Vodice (31/10/2026)
+#920|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILE-MATILDE d.o.o. Prelčeva 46, 10360 Sesvete (31/10/2026)
+Olympia|h|4|241|Ljudevita Gaja 6 22211 Vodice|22211||179|1fn||39
+Olympia Sky|h|4|149|Ljudevita Gaja 6 22211 Vodice|22211|||||39
+Punta|h|4|132|Grgura Ninskog 1 22211 Vodice|22211|||||104
+Imperial|h|3|105|Put Vatroslava Lisinskog 2, 22211 Vodice|22211|||||126
+Miramare|h|4|61|Ljudevita Gaja 4 22211 Vodice|22211|||||190
+Nikola|h|3|28|Ante Lasana - Kabalera 51 22211 Vodice|22211|||||346
+Scala|h|4|27|Ante Lasan Kabalera 22 22211 Vodice|22211|||||357
+Stella Maris (ex Jadran Plavi)|h|3|24|Put Vatroslava Lisinskog 28A 22211 Vodice|22211|||||415
+Orion|h|3|19|Stablinac 2 22211 Vodice|22211|||||497
+Hotel Vila Radin|h|4|16|Grgura Ninskog 10 22211 Vodice|22211|||||550
+Apartman Centar Vodice|mh||3|Obala Ive Juričev Cota 24|22211||180|1cw|o
+"Lucija"|mh||||||15v|1hv|o
+3 palme|mh||||||149|1kc|o
+Antonina|h||||||16d|1bg|o
+Apartman Club Vodice|mh|||Šibenska ulica 12|||179|1gu|o
+Apartmani Stela|mh|||Pudarica 49|||18c|1a5|o
+Apartment Matic|mh|||Zatonska 141a|22211||1ba|1ds|o
+Apartments Bibic|mh|||Zatonska 141|||1ba|1du|o
+Apatmani Eva|mh|||Blata 52B|||176|19v|o
+Apatmani Leko|mh|||Blata 92|||17k|19c|o
+Arancini Residence|h|4||Mićin Stanka 9d, Vodice||||||739
+Arausa|h||||||16h|1bw|o
+Arausana|h||||||16b|1bo|o
+Bilan Pansion|mh|||Blata 1|22211||179|1bh|o
+Bili kamen|h||||||16l|1bd|o
+Bonaca|mh||||||153|1kl|o
+Hotel Vodice|h||||||18y|1fh|o
+Imperijal|h|3|||||16p|1gd|o
+Inn|ah||||||18r|1es|o
+Island memories|mh|3|||||107|1gh|o
+Kendes|mh||||||16q|1hg|o
+Kristina|h|||Šetalište Miše Sladoljeva 3|22211||16s|1bz|o
+Lovrić|mh||||||16f|1gz|o
+Tri palme|mh|4||Ulica IX 109|||zu|1gx|o
+Villa "Marija"|mh||||||15w|1gx|o
+Villa Americana|mh||||||16b|1hp|o
+Villa Lovorka|mh|||Blata 59|||16x|19c|o
+Villa Radin|h||||||16e|1bs|o
+Villa Spanja|mh|||Blata 37|||16z|19w|o
+Villa Zeferina|mh||||||174|1as|o
+apartman Barbi 2+2|mh|||Ulica IX 39a|||10o|1g3|o
+apartman Dupin|mh|4||Ulica IX 111|||zt|1gy|o
+apartmani Bulat|mh|||Ulica IX - Južna obala 69|||10d|1gg|o
+pansion Karoca|mh||||||14d|1je|o
+villa "Aurelia"|mh|||Lovetovo IV 1|||15u|1h1|o
+villa "Ruza"|mh|||Srima I 4|||160|1hv|o
+villa Luciana|mh|4|||||zz|1gx|o
+ACI marina Vodice|x|3||Artina 13A 22211 Vodice|22211||||m|727
+Apartmani Nikolić|ap|3|||||170|1i4|mo
+Apartments Danica|ap||||||17e|19f|mo
+Apatmani Valentino|ap|||Blata 96|||17j|19e|mo
+Appartement touristique (nom non renseigné)|ap||||||19n|1cc|mo
+Appartement touristique (nom non renseigné)|ap|||Ante Starčevića 19a|||193|1a2|mo
+Appartement touristique (nom non renseigné)|ap|3||Ulica VIII 6|||113|1ga|mo
+Bilić|ap||||||192|1bt|mo
+Dalmacia|ap||||||158|1ib|mo
+Holiday Home Tonci|ap||||||171|1bx|mo
+Hôtel (nom non renseigné)|h||||||169|1hb|mo
+Juricev|ap||||||16z|1bi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||116|1g2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Južna obala 103|||103|1h4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11i|1gq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica IV 16b|||11s|1h4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica IX 63|||10h|1ge|mo
+Maison d'hôtes (nom non renseigné)|mh|3||Ulica VI 72|||11i|1fe|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica V 24b|||12g|1gh|mo
+Manda|ap||||||176|1au|mo
+Mani|ap||||||16q|1gv|mo
+Martina|ap||||||14v|1jz|mo
+Mery S gallery|ap||||||14j|1lq|mo
+Refresh Holiday|ap|||Žrtava Fašizma 13|22211||16v|1bn|mo
+Roca|ap||||||170|1bm|mo
+Tayla apartments|ap||||||193|1eh|mo
+Tomica|ap||||||16y|1bi|mo
+Villa Angeli|ap||||||174|1gz|mo
+Villa Marina|ap||||||14k|1lr|mo
+Villa Punta Vodice|ap||||||16u|1bs|mo
+Ville Matilde|ap|3||Ljudevita Gaja 6 22211 Vodice|22211||17p|1f3|m|920

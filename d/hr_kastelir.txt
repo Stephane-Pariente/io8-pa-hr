@@ -1,0 +1,11 @@
+@hr_kastelir|45.2|13.5|hr|Kastelir
+Kastel Kaštelir|h||||||sx|1gb|o
+Villa Perla|ch||4||||s0|1e2|mo
+Apartmani Zugan|ch||||||se|1fn|mo
+Appartement touristique (nom non renseigné)|ap||||||rz|1ef|mo
+Villa Claudia|ch|||Brnobici 94A|||ry|1en|mo
+Villa Flamingo|ch||||||tk|1e0|mo
+Villa Gabrijela|ch||||||tb|1ea|mo
+Villa Petra|ch|||23|52464||rv|1fn|mo
+Villa Sara|ch||||||ta|1ec|mo
+Villa Vistra|ch||||||sl|1fs|mo

@@ -1,0 +1,162 @@
+@hr_porec|45.0|13.4|hr|Poreč
+#1|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAVA LAGUNA d.d. Rade Končara 12, Poreč (31/10/2026)
+#3|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLAVA LAGUNA d.d. Rade Končara 12, 52440 Poreč (31/10/2026)
+#5|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IMPERIAL RIVIERA d.d. Jurja Barakovića 2, 51280 Rab (31/10/2026)
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#13|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, Poreč (31/10/2026)
+#148|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BO HOTEL PALAZZO d.o.o. Obala maršala Tita 25, 52440 Poreč (31/10/2026)
+#203|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HP DUGA d.o.o. Rade Končara 1, 52440 Poreč (31/10/2026)
+#275|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOSTIN d.o.o. Barčićeva 9, 10000 Zagreb (31/10/2026)
+#294|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VISURA d.o.o. Rade Končara 52, 52440 Poreč (31/10/2026)
+#461|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL MAURO d.o.o. Čulinečka cesta 152, 10000 Zagreb (31/10/2026)
+#553|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : TITUS VERUS d.o.o., Trg Marafor 9, Poreč (31/10/2026)
+#570|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : AMES REAL ESTATE ONE d.o.o. Otokara Keršovanija 6, Poreč (31/10/2026)
+#621|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOLIDAY 1961 j.d.o.o. Buići 36, 52440 Poreč (31/10/2026)
+#648|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DA TONI d.o.o. Bože Milanovića 2, 52440 Poreč (31/10/2026)
+#695|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PARADISO INVEST d.o.o., Filipini 1b, Poreč (31/10/2026)
+#728|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ISTRAŽIVAČ d.o.o. Križnog puta 151/a, 32221 Nuštar (31/10/2026)
+#841|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : USLUGA POREČ d.o.o. Mlinska 1, 52440 Poreč (31/10/2026)
+#844|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMP MATERADA d.o.o. Čulinečka cesta 152, 10000 Zagreb (31/10/2026)
+Delfin|h|2|794|Zelena laguna 27 52440 Poreč|52440||1ij|1fc||1
+Materada Plava Laguna (ex Laguna Materada)|h|3|400|Materada 35 52440 Poreč|52440|||||3
+Mediteran Plava Laguna (ex Mediteran)|h|3|332|Plava Laguna 1 52440 Poreč|52440|||||3
+Valamar Parentino Hotel (ex Valamar Zagreb Hotel)|h|4|329|Pical 1 52440 Poreč|52440|||||5
+Albatros Plava Laguna (ex Laguna Albatros)|h|4|324|Zelena Laguna bb 52440 Poreč|52440|||||3
+Parentium Plava Laguna (ex Laguna Parentium)|h|4|269|Zelena Laguna 6 52440 Poreč|52440|||||3
+Molindrio Plava Laguna (ex Laguna Molindrio)|h|4|265|Zelena laguna 2 52440 Poreč|52440|||||3
+Hotel Rubin (ex Valamar Rubin)|h|3|253|Brulo 3 52440 Poreč|52440|||||7
+Valamar Diamant Hotel & Residence (ex Diamant)|h|4|244|Brulo 1 52440 Poreč|52440|||||7
+Sunny Poreč by Valamar (ex Valamar Crystal Hotel)|h|4|229|Brulo 2 52440 Poreč|52440|||||7
+Plavi Plava Laguna (ex Plavi)|h|3|214|Zelena Laguna 10 52440 Poreč|52440|||||3
+Zorna|h|3|211|Zelena Laguna 15 52440 Poreč|52440|||||3
+Istra Plava Laguna|h|3|192|Zelena Laguna 12 52440 Poreč|52440|||||3
+Valamar Isabella Hotel|h|4|180|Otok Sv. Nikola 52440 Poreč|52440||1q6|1fs||7
+Gran Vista Plava Laguna (ex Laguna Gran Vista)|h|3|170|Zelena Laguna 13 52440 Poreč|52440|||||3
+Park Plava Laguna (ex Laguna Park)|h|4|154|Špadići 15b 52440 Poreč|52440|||||3
+Valamar Riviera Hotel & Residence s depadansama Valamar Villa Parentino i Villa Polesini (ex Neptun)|h|4|114|Obala maršala Tita 15, 18 i 26 52440 Poreč|52440|||||7
+Valamar Collection Isabella Island Resort (ex Island Hotel Fortuna)|x|4|90|Otok Sv. Nikola 52440 Poreč|52440|||||7
+Palazzo|h|4|88|Obala maršala Tita 24 52440 Poreč|52440|||||148
+Poreč|h|3|55|Rade Končara 1 52440 Poreč|52440||1qa|1it||203
+Flores (ex Hostin)|h|4|39|Rade Končara 4 52440 Poreč|52440|||||275
+Vista|h|3|36|Rade Končara 52 52440 Poreč|52440|||||294
+Mauro|h|4|21|Obala maršala Tita 15 52440 Poreč|52440|||||461
+Martis Forum|h||16|Trg Marafor 9, Poreč||||||553
+Hotel Ames|h||15|Otokara Keršovanija 6, Poreč||||||570
+Villa Holiday|h|3|13|Buići 36 52440 Poreč|52440|||||621
+Jadran Hotel, Valamar Collection|h|5|12|Eugena Kumičića 3, Poreč||||||13
+Boutique Hotel Melissa|h|4|11|Bože Milanovića 2 52440 Poreč|52440|||||648
+Paradiso (ex Filipini)|h|3|8|Filipini 1 52440 Poreč|52440|||||695
+Adeo|h|4||Stancija Molindrio 16 52440 Poreč|52440|||||728
+Aparthotel|h|||Vladimira Gortana 2|52440||1qt|1iv|o
+Apartmani Lanterna|h||||||2a2|1dm|o
+Apartmani Saša|mo|||Gornji Špadići Santarija 12|52440||1y7|1mp|o
+Flores|h|4|||||1ps|1ib|o
+Hostel Papalina|ah|||Ulica Vladimira Nazora 9|||1r2|1i3|o
+Hotel Galijot|h||||||1ly|1gi|o
+Hotel Laguna Albatros|h|4|||||1is|1hh|o
+Hotel Materada Plava Laguna|h|3||Materada 35|52440||1wu|1i7|o
+Hotel Mediteran|h|||Plava Laguna 1|52440||1n2|1if|o
+Irena No 6|mh|||Vinja 15|52440||1xl|1kz|o
+Laguna Park|h|4||Špadići 15b|||1vg|1k5|o
+Maj Residence|h||||52440||1xy|1l2|o
+Marea Valamar Collection Suites|h|||Šetalište Antona Restovića 25|52440||1v4|1jl|o
+Sunny Poreč|h|4||Brulo 2|||1nm|1it|o
+Sunny Poreč by Valamar (ex Valamar Diamant Hotel & Residence)|x|4||Brulo 1/1 52440 Poreč|52440|||||13
+Tamaris|h|4||Lanterna 6|53465||2aq|1df|o
+Valamar Diamant|h|||Brulo 1|52440||1ne|1j9|o
+Valamar Parentino Hotel|h|4||Pical 1|52440||1t9|1jj|o
+Valamar Pinia|h|3||Špadići 2|52440||1uo|1ji|o
+Valamar Rubin|h|||Brulo 3|||1ny|1in|o
+Vila Marinela|mh|||Kvajera 32|52440||1xp|1la|o
+Villa Ana|mh|||Vinja 36|52440||1xl|1lf|o
+Villa Ana|mh|||Lošinjska 9|52440||1uy|1ka|o
+Villa David|mh|||Dalmatinska Ulica 2|52440||1xn|1n4|o
+Villa Duga|mh|||Dalmatinska Ulica 5|52440||1xo|1ne|o
+Villa Hope|mh|||Vinja 8|52440||1xm|1l3|o
+Villa Margerita|mh|||Ulica Palacina 6|52440||1xf|1lk|o
+Villa Otilija|mh|||Santarija 14|52440||1ya|1mp|o
+Vojvoda|mh||||||21a|1hq|o
+Galijot (ex Laguna Galijot)|x|4|153|Plava Laguna 18 52440 Poreč|52440||||m|3
+Valamar Collection Marea Suites (ex Pinia Residence)|x|5|108|Šetalište Antona Restovića 25 52440 Poreč|52440||||m|7
+Isabella Island Resort, Valamar Collection (ex Valamar Isabella Miramare Island Resort)|x|5|43|Otok sv. Nikola 52440 Poreč|52440||||m|7
+Apartments Nadia|ap||2|Ulica France Prešerna 8|52440||1r2|1no|mo
+Adela|ap||||||2an|1bt|mo
+Adrijana Poreč 1, Adrijana Poreč 2|ap|||Ulica Stipe Rajka 5|||1s8|1k1|mo
+Alice Rooms|ap|||Drage Gervaisa 6|||1sl|1k8|mo
+Amalia|ap||||||2ai|1bs|mo
+Ana|ap||||||2al|1bl|mo
+Anemona|ap||||||2ax|1c6|mo
+Apartmani Hrastic Porec|ap||||||1r6|1mq|mo
+Apartmani Jasna|ap|||Ročka ulica 4|||1xd|1om|mo
+Apartmani Materada Residence Poreč|ch|||Materada 31|52440||1wh|1in|mo
+Apartmani Molindrio|ch|||Molindrio 13C|52440||1kl|1kz|mo
+Apartmani Sanja|ap|||Ulica Materada 29|||1wc|1jn|mo
+Apartmani Vino|ap||||||1ks|1l3|mo
+Apartment Mouette|ap|||Ulica Ive Andrića 25A|52440||1r3|1nb|mo
+Apartment Nina & Mauro|ap|||Ulica Ive Andrića 25D|52440||1r3|1n8|mo
+Apartments Barbic|ap|||Ulica France Prešerna 10|52440||1r2|1nr|mo
+Apartments Bellevue Plava Laguna|ap|||Plava Laguna 10|52440||1mm|1ht|mo
+Apartments Rita|ap||||||1qt|1nc|mo
+Apartments Villa Elena|ap|||Ulica France Prešerna 6|52440||1r3|1nl|mo
+Appartement touristique (nom non renseigné)|ap||||||1wl|1mc|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Mattea Benussija Cia 3|||1p2|1il|mo
+Appartement touristique (nom non renseigné)|ap|||Ive Lole Ribara 2|||1pt|1iq|mo
+Appartement touristique (nom non renseigné)|ap|||Ulica Stipe Rajka 31|||1sk|1k0|mo
+Astra|ap|2||Zelena Laguna 18 52440 Poreč|52440||||m|3
+Barbara|ap||||||2ah|1c1|mo
+Beach House|ap|||Ulica Materada 28|||1wb|1jl|mo
+Beletic Damir|ap||||||1op|1je|mo
+Bellevue Plava Laguna (ex Laguna Bellevue)|x|4||Plava Laguna 10 52440 Poreč|52440||||m|3
+Biserka|ap||||||2ae|1c0|mo
+Borka|ap||||||2ah|1ca|mo
+Branka|ap||||||2ac|1c8|mo
+Calendula|ap||||||2b5|1cn|mo
+Camping Bijela Uvala|cp|4||Ulica Bijela Uvala 1 52440 Poreč|52440||||m|3
+Daniela|ap||||||2a8|1cj|mo
+Daria|ap||||||2a5|1cq|mo
+Dina|ap||||||2a4|1cf|mo
+Eda|ap||||||29w|1cn|mo
+Ema|ap||||||2a0|1cp|mo
+Eva|ap||||||2a1|1cu|mo
+Franka|ap||||||29w|1cx|mo
+Gabriela|ap||||||29q|1cv|mo
+Gordana|ap||||||29s|1d2|mo
+Helena|ap||||||29q|1db|mo
+Hermina|ap||||||29n|1d9|mo
+Hôtel (nom non renseigné)|h||||||1ql|1j1|mo
+Ida|ap||||||29m|1dk|mo
+Istra Premium Camping Resort by Valamar (ex Istra)|cp|5||Funtana, Grgeti 35 52440 Poreč|52440||||m|7
+Jadranca|ap||||||29h|1dq|mo
+Jasna|ap||||||29j|1di|mo
+Jelica|ap||||||29h|1dw|mo
+Julia|ap||||||29d|1dk|mo
+Lanterna|ap||||||2a8|1cv|mo
+Lanterna Premium Camping Resort by Valamar (ex Lanterna)|cp|4||Lanterna 1 52440 Poreč|52440||||m|7
+Leporitz|ap|||Pazinska 1|||1s5|1l4|mo
+Magnolia|ap||||||2az|1c1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Vinja 13|52440||1xj|1ky|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ul. Poses 13|52440||1yd|1lg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bračka ul. 3A|52440||1w7|1lt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica Massa Lombarde 11|||1t1|1k4|mo
+Marina Poreč (ex Usluga Poreč)|x|3||Mlinska 1 52440 Poreč|52440||||m|841
+Materada|cp|4||Materada 32 52440 Poreč|52440||||m|844
+Melisa|ap||||||2b1|1ck|mo
+Menta|ap||||||2b5|1cj|mo
+Mimosa|ap||||||2ax|1cw|mo
+Mirta|ap||||||2av|1co|mo
+Orro Rooms|ap|||Ulica Ive Andrića 31|||1r3|1mu|mo
+Petunia|ap||||||2b2|1cy|mo
+Punika|ap||||||2ax|1c9|mo
+Puntica|cp|3||Puntica 3 52440 Poreč|52440||||m|3
+Rosa|ap||||||2b1|1by|mo
+Salvia|ap||||||2b3|1cs|mo
+Ulika|cp|4||Ulika1, Červar, Poreč|||||m|3
+Veneta Private Residence|ap|||Ulica Ivana Gorana Kovačića 6A|52440||1qz|1nd|mo
+Villa Amanda|ap|||Ive Lole Ribara 6a|||1pn|1iq|mo
+Villa Anton|ap|||Ulica Anke Butorac 30|||1ot|1il|mo
+Villa Karda|ap|||Ive Lole Ribara 8|||1pl|1ir|mo
+Villa Laura|ap|||Ulica Matetića Ronjgova 1|||1sb|1k5|mo
+Villa Maneo|ap|||Arsena Vivode Augustina 13|||1pj|1ij|mo
+Villa Sara|ap|||Podupci 11|52440||1xz|1jy|mo
+Viola|ap||||||2b2|1c6|mo
+apartments Maša|ap|||Ive Andrića 16|52440||1r5|1m9|mo

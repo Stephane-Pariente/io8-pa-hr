@@ -1,0 +1,14 @@
+@hr_solin|43.4|16.3|hr|Solin
+#156|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRESIDENT GRUPA d.o.o. Ulica grada Chicaga 37, 10000 Zagreb (31/10/2026)
+#237|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DOLIS d.o.o. Leopolda Mandića 18, 21204 Dugopolje (31/10/2026)
+President|h|5|80|Kralja Petra Krešimira IV 11 21210 Solin|21210||vf|129||156
+Salona Palace|h|4|47|Don Frane Bulića 87 21210 Solin|21210||13i|1dy||237
+Gravitas Hostel|ah||||||v8|124|o
+Hotel Batuda|h|||Solinska ulica 84|||zi|1er|o
+Hotel President Solin|h|||Ulica Ivana Pavla II. 11|21210||11g|1hd|o
+Kuća Parać|mh|||Paraći 48|21210||12l|1c6|o
+Situs|ah||||||vk|128|o
+Tchaikovsky Hostel Split|ah||||||v4|123|o
+Chalet (nom non renseigné)|ch||||||158|1kd|mo
+Hôtel (nom non renseigné)|h|||Manđerova ulica 30|||vf|12i|mo
+Room Palma|ap|||Ulica Ćirila i Metoda 19|21000||v8|12l|mo

@@ -1,0 +1,4 @@
+@hr_pakrac|45.3|17.0|hr|Pakrac
+#670|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BAŠĆA, obrt za ugostiteljstvo, vl. Tena Vujatović i Ivana Grgić Trg dr. Ivana Šretera 1, Pakrac (31/10/2026)
+Pakrac|h|3|10|Trg Ivana Šretera 1 34550 Pakrac|34550||12n|1h6||670
+Apartments Pakrac|ap||||||12c|1ij|mo

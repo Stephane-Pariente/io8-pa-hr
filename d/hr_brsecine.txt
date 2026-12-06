@@ -1,0 +1,5 @@
+@hr_brsecine|42.6|17.8|hr|Brsečine
+#410|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ARGOSY d.o.o., Brdari 2D, 20233 Brsečine (31/10/2026)
+Osmoliš|h|4|24|Brdari 2D, Brsečine||||||410
+Boutique Hotel Osmolis|h|||Brdari 2|20232||109|17k|o
+Fisherman's House Brsecine|mh||||||zu|16m|o

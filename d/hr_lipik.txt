@@ -1,0 +1,8 @@
+@hr_lipik|45.2|16.8|hr|Lipik
+Hostel Suzzzy|ah|||Potočna ulica 104A|||116|1bk|o
+Paludina|mh|||Ulica kralja Tomislava 1|||12o|1dm|o
+Pansion Babić|mh|||Ulica kralja Tomislava 201|||yz|1ad|o
+Slavonija point|ah||||||uy|41l|o
+Sobe i apartmani Kovačić|ap|2|6|Ulica Hrvatske mladeži 23|34551||1mx|2r9|mo
+Apartmani Marije Terezije|ap|||Udinska ulica 7|34551||1n8|2sr|mo
+Motel (nom non renseigné)|mo|3|||||161|2yn|mo

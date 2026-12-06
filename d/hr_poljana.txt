@@ -1,0 +1,8 @@
+@hr_poljana|43.9|15.0|hr|Poljana
+Apartment Irma|mh||||||1fu|1ew|o
+Holiday Villa Ariana|h|||Put Kušterinih|23273||1fv|1eu|o
+Vila Dalmacija|h||||||1ff|1er|o
+Apartmani Perić|ap||||||1gm|1eq|mo
+Apartment Miva|ap||||||1go|1f6|mo
+Apartments "Katičin"|ap|||Pantalonov prilaz 9|23273||1gw|1e6|mo
+Appartement touristique (nom non renseigné)|ap|||Punta 5|23273||1h9|1f5|mo

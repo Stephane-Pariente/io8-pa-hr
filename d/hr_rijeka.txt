@@ -1,0 +1,82 @@
+@hr_rijeka|45.2|14.2|hr|Rijeka
+#85|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JTH COSTABELLA d.o.o. Tometići 36, 51215 Kastav (31/10/2026)
+#116|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BONAVIA RIJEKA d.o.o. Strossmayerova 1, Rijeka (31/10/2026)
+#159|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRAN HOTELI d.d. Strossmayerova 1, 51000 Rijeka (31/10/2026)
+#429|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STANOVI JADRAN d.d. Kralja Zvonimira 14/IX Split (31/10/2026)
+Hilton Rijeka Costabella Beach Resort & Spa|h|5|194|Opatijska ulica 9|51000||14s|15s|o
+Hilton Costabella Beach Resort & Spa|h|5|160|Opatijska 9 51000 Rijeka|51000|||||85
+Grand Hotel Bonavia (ex Hotel Bonavia Plava Laguna)|h|4|120|Dolac 4 51000 Rijeka|51000|||||116
+Continental|h|3|77|Šetalište Andrije Kačića Miošića 1 51000 Rijeka|51000||129|u9||159
+Hotel Jadran (ex Best Western Hotel Jadran)|h|4|70|Šetalište XIII divizije 46 51000 Rijeka|51000|||||159
+Neboder|h|3|54|Strossmayerova 1 51000 Rijeka|51000||z0|1xn||159
+Armerun|h|4|23|Scarpina 7, Rijeka||||||429
+Apartman "Fiorino"|mh|||Šetalište Trinaeste divizije 46|51000||xb|217|o
+Apartman More|mh||||||131|1dl|o
+Apartman Plasse|mh|||Ulica Berte Jardas 4|||13u|1h0|o
+Apartment Mediteraneo|mh|||Mileve Sušanj 10|||13g|ui|o
+Art Rijeka|ah|||Ulica Senjskih uskoka 1|||10s|1t5|o
+Botel Marina|ah|||Adamićev gat|51000||z2|1ue|o
+Commodious house with 5 bedrooms|mh|||Drenovski put 68|||162|1sn|o
+Das Hostel Rijeka|ah||||||zy|206|o
+Dharma Hostels|ah|||Spinčićeva ulica 2|51000||vu|24h|o
+Dom Crveni Križ Rijeka|ah|||Ulica Janka Polića Kamova 32|||xq|20m|o
+Fun Hostel|ah|||Šetalište Trinaeste divizije 28|51000||xi|20f|o
+HI Hostel Rijeka|ah|||Šetalište Trinaeste divizije 23|||xu|204|o
+Hostel Korzo|ah||||||za|1v9|o
+Hostel Kosy|ah|||Užarska ulica 1|||z2|1w7|o
+Hostel Kvarner|ah|||Alessandra Manzonia 5|51000||10j|1sp|o
+Hotel 4 Opatijska Cvijeta|h|4||Ulica Viktora Cara Emina 6|||125|uf|o
+Hotel Bonavia|h|4||Dolac 4|51000||zk|1v0|o
+Hotel Kontinental|h|3||Šetalište Andrije Kačića Miošića 1|51000||z8|1x7|o
+Mila Apartments|h||||||10a|1te|o
+Old School Hostel|ah|||Brig 45|51000||xu|2ao|o
+Old Town B&B|mh||||||zg|1vn|o
+Prenoćište Kantrida|mo|||Liburnijska ulica 10|51000||12y|1gy|o
+Prenočište "Kod Duje"|ah|||Vodovodna ulica 33a|51000||10i|1xp|o
+Sky Adria|mh|||Ulica Antuna Barca 3b|||13m|1mx|o
+Villa Ambasador|h|||Ulica Feliksa Peršića 1|||131|v9|o
+Villa Nora|mo||||||130|1c5|o
+hostel Morčić|ah|||Jadranski trg 1|||zg|1ui|o
+Apartments Pomerio Rijeka|ap||5|Pomerio 29|51000||105|1tt|mo
+Apartment Pomerio|ap||2|Ivana Rendića 3|51000||10c|1u2|mo
+Apartments Terra I & II|ap||2|Antuna Dalmatina 2|51000||z7|1vt|mo
+Four-star New App "Danijela"|ap||2|Trogirska ulica 3a|51000||12s|1n2|mo
+Adastra Apartmani|ap|||Ulica Andrije Peruča 17|51000||x7|24u|mo
+Apartman DUXiana|ap||||||zu|1um|mo
+Apartman Ena|ap|||Slogin-kula 10|51000||zr|1vf|mo
+Apartman Luna|ap|||Lipa 2C|51000||13j|1ro|mo
+Apartman Vesna|ap|||Školjić 1|||zh|1ww|mo
+Apartmani "Nino"|ap|||Trinajstićeva 11|51000||10o|1v4|mo
+Apartmani Arco Romano|ap||||||zb|1vp|mo
+Apartmani Catriona|ap||||||zh|1uo|mo
+Apartment Point Rijeka|ap|||Zagrebačka ulica 15|51000||yg|1vh|mo
+Apartment Porto Baross|ap|||Ulica Vatroslava Lisinskog 19a|||yj|1vb|mo
+Apartment Rosa|ap||||||14n|1cy|mo
+Apartments Villa Sandra|ap|||Ljubljanska cesta 14|51000||171|12d|mo
+Appartement touristique (nom non renseigné)|ap||||||12k|sv|mo
+Appartement touristique (nom non renseigné)|ap||||||136|t0|mo
+Appartement touristique (nom non renseigné)|ap||||||135|ug|mo
+Appartement touristique (nom non renseigné)|ap||||||133|ti|mo
+Appartement touristique (nom non renseigné)|ap||||||13l|sw|mo
+Appartement touristique (nom non renseigné)|ap||||||12g|tg|mo
+Appartement touristique (nom non renseigné)|ap||||||tz|2kz|mo
+Appartement touristique (nom non renseigné)|ap||||||w2|23f|mo
+Axela Plus|ap||||||12x|t1|mo
+B &B Antonia|ap||||||ts|2lk|mo
+Colors of Life|ap|||Pomerio 23|||105|1u3|mo
+Design Apartment Opatija|ap||||||132|sq|mo
+Drazica|ap||||||12g|ui|mo
+Karolina & Vid|ap|||Ciottina 12|51000||zq|1u2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zl|1u1|mo
+Molo Longo|ap|||Trpimirova ulica 1a|51000||zh|1u4|mo
+Molo Longo|ap|||Beli Kamik 6|||109|1te|mo
+Premium Apartments|ap|||Martina Kontuša 45|||xr|246|mo
+Saint Vitus Apartments|ap|||Ulica Ivana Grohovca 31|||zo|1w7|mo
+Studio Apartman Dali|ap||||51410||13j|ty|mo
+Studio Apartman Stara Vrata|ap||||||zb|1vp|mo
+Studio apartment Corina|ap|||Blažićevo D 23|51000||15d|1l5|mo
+Studio apartments River|ap|||Tkalačka ulica 3|51000||zj|1vb|mo
+Villa Mirna|ap||||||12a|te|mo
+Villa Santis|ap||||||127|tu|mo
+Vrata Jadrana|ap|||Ul. Andrije Mohorovičića 25a|||16b|18f|mo
+моно лонго|ap||||||zz|1tt|mo

@@ -1,0 +1,6 @@
+@hr_skitaca|44.8|14.0|hr|Skitača
+Villa 115|ch||7||||17o|14g|mo
+Apartman Ema|ap||||||1f5|ve|mo
+Appartement touristique (nom non renseigné)|ap||||||1ef|145|mo
+Chalet (nom non renseigné)|ch||||||1gm|si|mo
+Villa Martina|ap|||Skitača 19|52222||1f0|131|mo

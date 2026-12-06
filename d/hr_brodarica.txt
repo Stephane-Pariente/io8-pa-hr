@@ -1,0 +1,14 @@
+@hr_brodarica|43.5|15.8|hr|Brodarica
+"Dinbo"|mh||||||1gc|uk|o
+"Mihelić"|mh||||||1g6|uo|o
+Regina Apartments|mh|||Ulica krapanjskih spužvara 19|22010||1ds|wt|o
+Slavica Apartments|mh|||Ulica krapanjskih spužvara 35|||1ds|x4|o
+Vila Park|mh||||||1dn|wk|o
+Villa "Sunce"|mh||||||1d2|xg|o
+Villa Angelina|mh||||||1g0|vr|o
+Villa Korina|h||||||1dw|wb|o
+villa "Brocan"|mh||||||1fh|ux|o
+villa "Daniela"|mh|||Krapanjskih spužvara 32|||1dx|wi|o
+villa "Mimi'|mh||||||1gg|v7|o
+Apartmani NERA|ap|||Mornarska (Brodarica II) 37|22010||1gl|ve|mo
+SEA STAR apartments|ap|||Zlarinska ulica 9|22010||1h5|tn|mo

@@ -1,0 +1,10 @@
+@hr_orasac|42.5|17.9|hr|Orašac
+#56|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DUBROVAČKI VRTOVI SUNCA d.o.o. Na moru 1, 20234 Orašac (31/10/2026)
+#875|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : POD MASLINOM, ugostiteljski obrt, vl.Božo Dobroević Na komardi 23, 20234 Orašac (31/10/2026)
+Sun Gardens Dubrovnik Hotel (ex Radisson Blu Resort & Spa Dubrovnik Sun Gardens)|h|5|201|Na moru 1 20234 Orašac|20234|||||56
+Dubrovački Vrtovi Sunca|h|||Na moru 1|20236||1i8|wl|o
+Apartment Sladisic|ap||||||1kq|t6|mo
+Pod maslinom|cp|3||20234 Orašac|20234||||m|875
+Sun Gardens Dubrovnik Residences (ex Dubrovački vrtovi sunca)|x|5||Na moru 1 20234 Orašac|20234||||m|56
+Villa La Vagabonda|ch|||Na pržini 7|20234||1jy|ur|mo
+Villa Leona|ap||||||1iy|ym|mo

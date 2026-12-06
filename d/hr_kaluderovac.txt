@@ -1,0 +1,5 @@
+@hr_kaluderovac|44.5|15.0|hr|Kaluđerovac
+Apartment Metlača|mh|3||62|||16s|2ij|o
+B&b Albatros|mh||||||19z|2yd|o
+Linden Tree Retreat & Ranch|h||||||15k|17z|o
+Chalet (nom non renseigné)|ch||||||15f|17s|mo

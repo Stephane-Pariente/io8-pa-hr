@@ -1,0 +1,5 @@
+@hr_br3biogradnamoru|0|0|hr|br.3 Biograd na Moru
+#468|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ŠANGULIN d.o.o. Kraljice Jelene br. 3, Biograd na Moru (31/10/2026)
+#934|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŠANGULIN d.o.o. Kraljice Jelene br. 3, Biograd na Moru (31/10/2026)
+Šangulin Palace|h||21|Obala kralja Petra Krešimira IV, br.3 Biograd na Moru||||||468
+Šangulin Palace|cp|4||Obala kralja Petra Krešimira IV, br. 3 Biograd na Moru|||||m|934

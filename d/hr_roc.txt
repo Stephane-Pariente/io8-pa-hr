@@ -1,0 +1,19 @@
+@hr_roc|45.2|13.9|hr|Roč
+#918|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VELA STINA d.o.o. Stanica Roč 9, Roč (31/10/2026)
+Hostel Roč|ah|||8/1|||1i2|14h|o
+Kolinasi|mh|||Kolinasi 13|||1g5|156|o
+Andrea|ap|4|||||1i9|13e|mo
+Appartement touristique (nom non renseigné)|ap|||35|||1hj|14q|mo
+Appartement touristique (nom non renseigné)|ap|4|||||1i6|145|mo
+Appartement touristique (nom non renseigné)|ap|||Roč 59|||1i9|13h|mo
+Casa Fermeglia|ap|||12|||1hp|14h|mo
+Chalet (nom non renseigné)|ch|3||47|||1he|14y|mo
+Dolores|ap|||Roč 57|||1i8|13k|mo
+Grabar|ap|3|||||1ig|133|mo
+Marinac|ap|3||45|||1hf|14x|mo
+Md|ap||||||1ib|13v|mo
+Pino|ap|3||Roč 52|||1i9|140|mo
+Pod Lipom|ap|3||44|||1hd|150|mo
+Pud Oreh|ap||||||1hm|14m|mo
+Roža|ap|||16|||1hq|14q|mo
+Vela Stina Camping|cp|3||Stanica Roč 75, Roč|||1is|12p|m|918

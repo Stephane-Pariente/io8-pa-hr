@@ -1,0 +1,44 @@
+@hr_plitvickajezera|44.7|15.4|hr|Plitvicka Jezera
+#45|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NP PLITVIČKA JEZERA Josipa Jovića 19, 53231 Plitvička Jezera (31/10/2026)
+#169|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : POTESTAS d.o.o. Hatzeov perivoj 3, 21000 Split (31/10/2026)
+#277|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PLITVICE d.o.o. Ulica 118. brigade hrvatske vojske 3, 53000 Gospić (31/10/2026)
+Jezero|h|3|224|Josipa Jovića 19 53231 Plitvička Jezera|53231||1f2|1op||45
+Bellevue|h|2|74|Plitvička Jezera bb 53231 Plitvička Jezera|53231||1e9|1pn||45
+Plitvice|h|3|52|Josipa Jovića 6 53231 Plitvička Jezera|53231||1eh|1pa||45
+Pansion Breza "A"|mh||6|Plitvica Selo 21A|53231||1in|1i4|o
+Eva Luxury Rooms & Apartments|h||4|Mukinje 27|53231||1cm|1rh|o
+Apartment Alex|mh|||Mukinje 28 I|53231||1ca|1rb|o
+Apartment Aqua Vitae|mh|||Mukinje 21|53231||1cl|1qv|o
+Apartment Happiness|mh||||||1cg|1ra|o
+Apartment Near the lakes|mh||||||1ce|1r9|o
+Apartment Plitvička jezera 6464|mh||||||1ci|1r4|o
+Apartments Eki|mh||||||1cj|1qv|o
+Apartments Jug|mh||||||1c0|1s7|o
+B&B Millenium House|mh|||Jezerce 24|53231||19v|1uu|o
+Cvetković|mh|||28|||19e|1un|o
+Green Lakes House|mh|||Jezerce 25|53231||19w|1uv|o
+Guest House Marijan Spehar|mh|||Rastovača 18|53231||1mx|1nn|o
+Guest House Plitvička|mh||||||1bu|1rz|o
+Guesthouse Bor|mh||||||1bo|1rs|o
+Guesthouse Sven Luketić|mh|3||Rastovača 8|53231||1mm|1m6|o
+Imperial House|mh|||Jezerce 25/1|53231||19v|1uy|o
+Josip Labas|mh||||||1cd|1rc|o
+Nenad|mh||||||1c5|1s8|o
+Pansion Lovrić|mh||||||1bt|1s5|o
+Plitvice Dream|mh||||||1c0|1s2|o
+Plitvički Emaus|mh||||||1c9|1sh|o
+Rooms "Lucija"|mh|||Poljanak 3|53231||1ph|1jv|o
+Rustic Lodge Plitvice|mh|||Jezerce 26|53231||19t|1uy|o
+Sedlan|mh||||||1cn|1ri|o
+Sixteen Lakes Guest House|mh|||Jezerce 20/1|53230||1ao|1tt|o
+Sole Mio|mh||||||1cj|1re|o
+Villa Knežević|ah||||||1bq|1ry|o
+Villa Lika|mh|||Mukinje 63, 53231, Plitvička Jezera, Croatia|53231||1bi|1sc|o
+Villa Mukinje|mh||||||1c1|1rs|o
+Villa Tibor Vukmirovic|mh||||||1c4|1s2|o
+Plitvička Jezera|x|3|39|Ličko Petrovo Selo 112/2 53231 Plitvička Jezera|53231||||m|277
+Apartment Lynx|ap||||||1cf|1rg|mo
+Apartments Nada|ap||||||1cj|1r0|mo
+Chalet (nom non renseigné)|ch||||||19f|1vn|mo
+Fenomen Plitvice|x|4||Plitvica Selo 81 53231 Plitvička Jezera|53231||||m|169
+Maison d'hôtes (nom non renseigné)|mh|||Rastovača 19|53231||1mz|1nn|mo

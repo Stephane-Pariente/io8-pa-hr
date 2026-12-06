@@ -1,0 +1,86 @@
+@hr_sibenik|43.5|13.4|hr|Šibenik
+#10|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SOLARIS d.d. Hoteli Solaris 86, 22000 Šibenik (31/10/2026)
+#173|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILLA DUBROVNIK d.d., Podružnica za turizam ŠIBENIK, Obala Jerka Šižgorića 1, Šibenik (31/10/2026)
+#199|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL JADRAN ŠIBENIK d.d. Obala Franje Tuđmana I.hrv.p.52, 22000 Šibenik (31/10/2026)
+#228|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RIVA SUNCA d.o.o. Obala hrvatske mornarice 1, 22000 Šibenik (31/10/2026)
+#301|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SLAVICA HOTELI d.o.o. Šibenski most 1, 22000 Šibenik (31/10/2026)
+#450|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : UNIQUE PROPERTY GROUP d.d., Kranjčevićeva 45, Split (31/10/2026)
+#532|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TATAMI TRADE d.o.o. Put Žnjana 3/H, 21000 Split (31/10/2026)
+#533|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : TATAMI TRADE d.o.o., Put Žnjana 3/H, Split (31/10/2026)
+#591|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MAXILARI d.o.o., Obala palih omladinaca 6, Šibenik (31/10/2026)
+#693|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SPLITSKA KUĆA ZDRAVLJA d.o.o. Kranjčevićeva 45, 21000 Split (31/10/2026)
+#770|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GEBETSROITHER ŠIBENIK RESORTS d.o.o. Jadrija V 90, Šibenik (31/10/2026)
+#776|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARINA ŠIBENIK d.o.o. Obala Jerka Šižgorića 1, 22000 Šibenik (31/10/2026)
+#796|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AUTOKAMP IMPERIAL VODICE d.d. Vladimira Nazora 53, 22000 Šibenik (31/10/2026)
+#860|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBONJAN RIVIJERA d.d. Nikole Tesle 24, 22000 Šibenik (31/10/2026)
+Jure (ex Holiday Beach)|h|4|384|Hoteli Solaris 86 22000 Šibenik|22000|||||10
+Ivan (ex Millenium Club)|h|4|372|Hoteli Solaris 86 22000 Šibenik|22000|||||10
+Andrija|h|4|245|Hoteli Solaris 86, 22000 Šibenik|22000||1it|j7l||10
+Jakov (ex Meridien)|h|3|238|Hoteli Solaris 86 22000 Šibenik|22000|||||10
+Niko (ex Excelsior)|h|3|220|Hoteli Solaris 86 22000 Šibenik|22000|||||10
+D-Resort Šibenik|h|4|69|Obala Jerka Šižgorića 1 22000 Šibenik|22000||1q1|j98||173
+Jadran|h|3|56|Obala Franje Tuđmana I.hrv. p. 52 22000 Šibenik|22000|||||199
+Bellevue|h|4|49|Obala hrvatske mornarice 1 22000 Šibenik|22000||1sq|j87||228
+Panorama|h|4|34|Šibenski most 11 22000 Šibenik|22000||20p|ivg||301
+Life Palace|h|4|17|Trg Šibenskih palih boraca 1 22000 Šibenik|22000||1tc|j7v||532
+Life Palace|h|4|17|Trg šibenskih palih boraca 1, Šibenik|||1tc|j7v||533
+Armerun|h||14|Obala palih omladinaca 6, Šibenik||||||591
+Heritage Hotel King Krešimir|h|4|8|Dobrić 2 22000 Šibenik|22000|||||693
+Heritage Hotel King Krešimir|h|4|8|Dobrić 2, Šibenik||||||450
+villa Sebenico|mh||3|bilice grubišići 22a|||244|jaw|o
+Apartman Luca|mh||||||1qk|iil|o
+Apartmani Zafranović|mh||||||1r1|igv|o
+Apartment Arcus|mh|||Don Krste Stošića|||1tg|j7v|o
+Apartments & Rooms Krecak Šibenik|mh|||Drniških žrtava 12a|22000||1v3|j73|o
+Armerun Heritage Hotel & Residences|h|||Obala palih omladinaca 6|22000||1tq|j77|o
+Beach House Jadrija|mh|||Jadrija II 44|22000||1qr|iup|o
+Fenice Palace|h||||||1te|j89|o
+Holiday home Neda|mh|||Daska 58A|22000||1td|jm6|o
+Hostel Globo|ah|||Sarajevska ulica 2|22000||1sl|j8k|o
+Hostel Mare|ah|||Ulica kralja Zvonimira 40|22000||1to|j86|o
+Hostel Old Town 1819|ah|||Kralja Tomislava 6|22000||1t9|j85|o
+Hostel Splendido|ah|||Ulica Eugena Kvaternika 11|22000||1sn|j8s|o
+Hotel Ivan|h|4|||||1ig|j73|o
+Hotel Jure|h|4|||||1ib|j63|o
+Hotel Niko|h|3|||||1id|j5c|o
+House Marijana|mh||||||1me|j0c|o
+Ille Apartments|mh||||||1tx|j75|o
+Indigo|ah|||Jurja Barakovića 3|22000||1t7|j81|o
+King Krešimir Heritage Hotel|h|4||Dobrić 2|||1ta|j7w|o
+Libra|mh|||Horacija Fortezze 2B|||1tj|j7y|o
+Maestral|h|||Ulica IX 1|||1qd|iii|o
+Odmaralište "Požega"|ah|||Ulica VIII 41|||1pl|ii7|o
+Pension Šibenik|mh||||||1tm|j7j|o
+Peski|ah|||Ulica VIII 39|||1py|iht|o
+Solaris Vile Kornati|h||||||1ja|j47|o
+apartman|mh||||||1qo|ihx|o
+Bella Vista|ap||3|Stara cesta 19/A|22000||1vj|j7z|mo
+Adriatic Suites|ap||||||1td|j8j|mo
+Ante Vrvilo|ch||||||1pr|ik1|mo
+Apartmani Bella|ap|||Stube Dragojevića 1|||1te|j7p|mo
+Apartmens Zara|ap|||Podlukovnik Bilice 47|22000||1z7|je8|mo
+Apartmán Adria|ap||||||1lv|j0m|mo
+Appartement touristique (nom non renseigné)|ap||||||1t7|j82|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1tf|j8r|mo
+Appartement touristique (nom non renseigné)|ap||||||1ns|jdd|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1qd|igw|mo
+Basic Mansion|ap|||Ulica Milice i Turka 12|22000||1p0|jay|mo
+Camping Resort Šibenik|cp|4||Jadrija V 90, Šibenik|||1rq|irw|m|770
+D-Marin Mandalina Marina|x|4||Obala Jerka Šižgorića 1 22000 Šibenik|22000||||m|776
+ERE Apartment|ap||||||1uk|ilt|mo
+Ella|ap||||||1vg|j6k|mo
+Imperial|cp|3||Put Vatroslava Lisinskog 2 22000 Šibenik|22000||||m|796
+Maison d'hôtes (nom non renseigné)|mh||||||1qh|iid|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica Paška Trlaje 3|||1uo|j7o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ts|j7a|mo
+Maison d'hôtes (nom non renseigné)|mh|3|||||1q6|iiu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jadrija IV 61|22000||1r6|iu9|mo
+Mario's|ap||||||1tz|j8h|mo
+Medulić Palace|ap||||||1tb|j7y|mo
+Obonjan|cp|4||otok Obonjan 22000 Šibenik|22000||||m|860
+Old Šibenik Cozy Design Apartment|ap|||Ulica Matije Gupca 16|22000||1sw|j9o|mo
+Rialto Luxury Apartments|ap|||Ulica Kraljice Jelene 6|||1t9|j8b|mo
+Solaris|cp|4||Hoteli Solaris 86 22000 Šibenik|22000||dsq|1fo|m|10
+Villa Doris|ap||||||1jb|j3z|mo
+Ville Kornati|ap|4||Hoteli Solaris 86 22000 Šibenik|22000||||m|10
+Šibenik Apartments Stars|ap|||Zadarska ulica 5|22000||1ts|j87|mo

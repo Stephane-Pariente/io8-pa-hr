@@ -1,0 +1,4 @@
+@hr_ribnik|45.4|15.2|hr|Ribnik
+#904|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SRCE PRIRODE d.o.o. Gorica Lipnička 8, 47272 Ribnik (31/10/2026)
+Motel Pavlaković|mo||||||1k9|272|o
+Srce prirode|cp|4||Gorica Lipnička 8 47272 Ribnik|47272||19l|1hk|m|904

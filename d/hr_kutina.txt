@@ -1,0 +1,5 @@
+@hr_kutina|45.3|16.6|hr|Kutina
+#229|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL KUTINA d.o.o. Dubrovačka 4, 44320 Kutina (31/10/2026)
+Kutina|h|3|49|Dubrovačka 4 44320 Kutina|44320||1ea|1ct||229
+Vila Garić|h||||||2me|1bg|o
+Maison d'hôtes (nom non renseigné)|mh||||||xk|2c9|mo

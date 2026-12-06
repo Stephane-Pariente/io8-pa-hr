@@ -1,0 +1,24 @@
+@hr_murter|43.7|15.4|hr|Murter
+#889|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC SUNSET d.o.o. Petra Zoranića 2A, 22243 Murter (31/10/2026)
+#899|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : M.J. COMMERCE d.o.o. Ulica Jurja Dalmatinca 17, 22243 Murter (31/10/2026)
+Apartmani Nada Kopriva|mh||||||yc|1ec|o
+Colentum|h|3|||||wk|1e0|o
+Hotel Murter|h||||||w1|1fl|o
+Pansion "vera"|mh||||||xg|1eu|o
+Pansion Reflektor|h||||||wj|1dk|o
+Pansion Stones|mh||||||wp|1h2|o
+Pavlic Apartments|mh||||||ye|1k3|o
+Prišnjak|mh||||||yu|184|o
+Vila Karamatić|mh||||||x7|1es|o
+Apartman Kate|ap|||Ulica žrtava ratova 28|22243||x4|1eq|mo
+Apartmani Lajci|ap|||Lajči 20|||yp|1dt|mo
+Apartment Lili|ap|3||Marka Marulića 14|||xv|1el|mo
+Appartement touristique (nom non renseigné)|ap|3|||||yr|1ih|mo
+Appartement touristique (nom non renseigné)|ap||||||yp|1jb|mo
+Basil Rooms & Apartments|ap|||41|||yk|1ii|mo
+Branka Murter|ap|||Put Škole 3|||wz|1hq|mo
+Chalet (nom non renseigné)|ch||||||uk|1fm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x7|1kt|mo
+Mate|ap|||Kornatska ulica 1|22243||xo|1fm|mo
+Rehut Murter Slanica|cp|3||Turistička 1A 22243 Murter|22243||||m|889
+Slanica|cp|3||Uvala Slanica bb 22243 Murter|22243||xb|1eq|m|899

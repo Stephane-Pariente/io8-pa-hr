@@ -1,0 +1,6 @@
+@hr_racisce|42.8|16.9|hr|Račišće
+Apartman Ivan|mh||||||1c5|x1|o
+Apartmani Anton Matić "TRCIN"|ap|||Račišće 364|20264||1bs|14t|mo
+Apartment near the sea in Racisce|ap||||||1ch|xu|mo
+Apartments "Botica"|ap||||||1bp|14z|mo
+Apartments Lovrić|ap|||Račišće 126|20264||1bq|wu|mo

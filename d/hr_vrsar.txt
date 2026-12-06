@@ -1,0 +1,33 @@
+@hr_vrsar|45.0|13.4|hr|Vrsar
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#14|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAISTRA d.d. Obala Vladimira Nazora 6, 52210 Rovinj (31/10/2026)
+#622|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SPIZA j.d.o.o. Brostolade 23, 52450 Vrsar (31/10/2026)
+#788|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MONTRAKER d.o.o. Obala maršala Tita 1/a, 52450 Vrsar (31/10/2026)
+Pineta|h|3|96|Pineta 1 52450 Vrsar|52450||151|1jv||14
+Villa Vrsar|h|3|13|Brostolade 23 52450 Vrsar|52450||16a|1ni||622
+Hotel Vista|h|||Rade Končara 52|||15p|1l2|o
+Pansion Manuela|mh|||Brostolade 1|52450||15v|1mz|o
+Koversada Rooms (ex Villas Koversada)|x|2|216|Koversada 2 52450 Vrsar|52450||||m|14
+Petalon|x|4|176|Petalon 5 52450 Vrsar|52450||||m|14
+Belvedere|x|4|134|Petalon 1 52450 Vrsar|52450||||m|14
+Apartmani Žužić|ap|||Brostolade 39|52450||15w|1nl|mo
+Apartments Jurić|ap|||Brostolade 46|52450||161|1ni|mo
+Appartement touristique (nom non renseigné)|ap|||Limska 18|52450||15c|1lb|mo
+Appartement touristique (nom non renseigné)|ap||||||15y|1kj|mo
+Appartement touristique (nom non renseigné)|ap|||Resort Belvedere 301-348|||14n|1jf|mo
+Appartement touristique (nom non renseigné)|ap|||Resort Belvedere 467-484|||14a|1j3|mo
+Appartement touristique (nom non renseigné)|ap||||||124|1kv|mo
+Appartement touristique (nom non renseigné)|ap||||||11p|1ky|mo
+Chalet (nom non renseigné)|ch|||21|||10o|1n6|mo
+Danica Miladinović|ap|||Rade Konicara 9|52450||15h|1lh|mo
+Funtana|x|2||Ribarska 11 52450 Vrsar|52450||1bi|1jz|m|788
+Hôtel (nom non renseigné)|h||||||12t|1k0|mo
+Koversada Park Camping Resort (ex Koversada)|cp|4||52450 Vrsar|52450||||m|14
+Naturist Park Koversada Apartments (ex Koversada)|ap|4||Koversada 1 52450 Vrsar|52450||||m|14
+Orsera Camping Resort by Valamar (ex Orsera)|cp|3||Sv. Martin 2/1 52450 Vrsar|52450||||m|7
+Pension Manuela|ap|||Brostolade 12|52450||15w|1n8|mo
+Porto Sole|cp|4||Petalon 1 52450 Vrsar|52450||13d|1kh|m|14
+Riva|ap|3||Obala maršala Tita 27b 52450 Vrsar|52450||||m|14
+Studio Apartment Papalina|ap|||Vala 6|52450||152|1lm|mo
+Upper Sea View Appartments|ap|||Brostolade 41|52450||15v|1nj|mo
+Valkanela|cp|4||52450 Vrsar|52450||||m|14

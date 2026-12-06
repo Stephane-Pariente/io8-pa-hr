@@ -1,0 +1,4 @@
+@hr_lucko|45.6|15.7|hr|Lučko
+#650|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt TONKOVIĆ, vl. Biserko Tonković Hojnikova 43, 10251 Hrvatski Leskovac (31/10/2026)
+Calypso|h|3|11|Ventilatorska bb 10250 Lučko|10250||16v|1fh||650
+Hôtel (nom non renseigné)|h||||||18i|1id|mo

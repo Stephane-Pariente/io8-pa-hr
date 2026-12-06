@@ -1,0 +1,8 @@
+@hr_osor|44.5|14.2|hr|Osor
+#749|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRANKA TURIZAM d.o.o. Dražica 1, 51550 Mali Lošinj (31/10/2026)
+#883|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JAZON d.o.o. Osor 8, 51554 Osor (31/10/2026)
+Villa Goga|mh||||||2ca|1be|o
+Apartmani Kristina & Vladimir Krpešić|ap|||Stivan 57a, Martinšćica|||282|1dk|mo
+Bijar|cp|2||Osor 51554 Osor|51554||||m|749
+Preko mosta (ex Autokamp Preko mosta)|cp|2||Osor 8 51554 Osor|51554||||m|883
+Villa Antiqua|ch|||23|||1hu|1i4|mo

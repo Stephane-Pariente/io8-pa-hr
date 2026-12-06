@@ -1,0 +1,10 @@
+@hr_kastav|45.2|14.2|hr|Kastav
+#574|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KUKURIKU d.o.o. Trg Matka Laginje 1/A, 51215 Kastav (31/10/2026)
+#575|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : KUKURIKU d.o.o., Trg Matka Laginje 1A, Kastav (31/10/2026)
+Kukuriku|h|4|15|Trg Lokvina 3 51215 Kastav|51215||1c6|154||574
+Kukuriku|h|4|15|Trg Lokvina 3, Kastav|||1c6|154||575
+Apartman Tijan|ap|||Ulica Matka Mandića 13|51215||1br|15d|mo
+Appartement touristique (nom non renseigné)|ap|||Brnini 24|||1cq|13m|mo
+Kuca za odmor|ap|||43|||1gz|16l|mo
+Villa Lavanda|ch|||Spinčići 69A|51215||1cm|118|mo
+kuca za odmor|ap||||||1fj|176|mo

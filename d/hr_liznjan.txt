@@ -1,0 +1,13 @@
+@hr_liznjan|44.7|13.8|hr|Ližnjan
+#167|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARINA IBACOM d.o.o. Glavica 7, Banjole (31/10/2026)
+#458|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LIVADIĆ d.o.o. Put za Marleru 5, 52203 Ližnjan (31/10/2026)
+Livadić|h|3|21|Put za Marleru 5 52203 Ližnjan|52203|||||458
+LacoDeLama|mh|||Vrh 7|52204||zs|184|o
+Villa Perla|mh||||||101|18j|o
+Del Mar Emotion|x|3|72|Put za Puntice 102, Ližnjan|||||m|167
+Chalet (nom non renseigné)|ch||||||zy|16r|mo
+Holiday Home Marijana|ch|||Munat 40|52204||zx|16r|mo
+Ljubica|ap|||Smiljevac 27|52203||y6|18i|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zp|198|mo
+Villa Ines-apartmani|ch|||Put za Marleru 61|52204||wx|1av|mo
+kuća za odmor Matija|ap|||sv.Mihovil 46c|52204||116|16o|mo

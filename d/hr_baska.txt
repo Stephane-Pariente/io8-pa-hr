@@ -1,0 +1,36 @@
+@hr_baska|44.8|14.6|hr|Baška
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#303|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : POLAR 1, d.o.o. Kajfešov brijeg 16 , 10000 Zagreb (31/10/2026)
+#547|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : FORZA BAŠKA d.o.o., Kralja Zvonimira 98, Baška (31/10/2026)
+Corinthia Baška Sunny Hotel by Valamar|h|3|341|Emila Geistlicha 39 51523 Baška|51523|||||7
+Zvonimir Sunny Hotel by Valamar (ex Zvonimir)|h|4|85|Emila Geistlicha 48 51523 Baška|51523|||||7
+Dobrovit (ex Tamaris)|h|3|33|Emila Geistlicha 54b 51523 Baška|51523|||||303
+Forza|h||16|Kralja Zvonimira 98, Baška||||||547
+Apartman-Studio "Fiorino"|mh|||Kralja Zvonimira 37|51523||1b7|17u|o
+Atrium Baška Residence|h|5|||||1at|15w|o
+Bed & Breakfast Došen|mh|||Šantis 21|||1c6|14h|o
+Celjski Dom|ah|||Emila Geistlicha 50|||1a0|14w|o
+Corinthia Baška|h|3||Emila Geistlicha 39|51523||1aq|15d|o
+Dobrovit|h|3||Emila Geistlicha 54b|||197|14y|o
+Heritage Forza Hotel|h||||||1b7|16t|o
+Isola|h||||||1bu|152|o
+Pansion Zadravec|mh||||||18z|140|o
+Zvonimir Sunny|h|4||Emila Geistlicha 48|||1ag|15h|o
+Cozy apartment Baška, Krk Mikac|ap||3|Popa Petra Dorčića 33|51523||1b1|151|mo
+Apartmani Dorčič|ap|||Dol 34|||1bk|182|mo
+Apartmani Sanja|ap|||Vladimira Nazora 18|||1bd|187|mo
+Authentic Baška|ap|||Kralja Zvonimira 62|||1b6|17d|mo
+Baška Beach Camping Resort by Valamar (ex Zablaće Camping Resort by Valamar)|cp|4||Emila Geistlicha 39 51523 Baška|51523||||m|7
+Baška Beach House|ap||||||1b9|17w|mo
+Bunculuka|cp|4||Kricin 30 51523 Baška|51523||||m|7
+Burin|ap|||Creska 9|||1c2|14w|mo
+Fioribell|ap|||Zdenke Čermakove 12|||1b4|15q|mo
+Fioribell Gruh|ap|||Zagrebačka 21|||1bt|16k|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kralja Zvonimira 105|||1b4|17a|mo
+Maja|ap|||Vinogradska 5|||1c2|15l|mo
+Memories|ap|||Kralja Zvonimira 170|||1br|14h|mo
+Miljenka|ap|||Kralja Zvonimira 164|||1bp|14n|mo
+Villa Adria|ap|4||Emila Geistlicha 34 51523 Baška|51523||||m|7
+Villa Ana|ap|||Prilaz Kupalištu 1|||1b5|165|mo
+Villa Eda|ap|||Prilaz Kupalištu 5|||1b4|165|mo
+Villa Ivka Apartments|ap|||Kralja Zvonimira 126|||1bc|15s|mo

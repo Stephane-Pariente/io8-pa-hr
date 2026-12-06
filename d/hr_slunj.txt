@@ -1,0 +1,51 @@
+@hr_slunj|45.0|15.4|hr|Slunj
+#186|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Turističko ugostiteljski obrt MIRJANA RASTOKE, vl. Dario Flanjak Donji Nikšić 101, 47240 Slunj (31/10/2026)
+Mirjana|h|4|62|Donji Nikšić 101 47240 Slunj|47240|||||186
+Family Puškarić|mh||3|Melnička ulica 3|47240||tp|1fh|o
+Apartman Noel|mh||2|Ulica Ivšić brdo 10b|47240||wu|1ei|o
+Apartment Saga|mh|3|2||||wi|1e0|o
+Ana|mh|3|||||x2|1fc|o
+Andrea|mh|1|||||wy|1fc|o
+Apartman Petrović|mh||||||vp|1js|o
+Apartment Bastaja|mh|3|||||ws|1dk|o
+Apartment Garden|mh||||||v3|1fh|o
+Apartment Ivanka|mh|||Cvitović 25/1|47240||14w|1iu|o
+Apartment Kolaković|mh|3|||||wg|1ef|o
+Apartment Loza|mh||||||v4|1fh|o
+Apartment Pavlešić|mh|3|||||wj|1eq|o
+Apartment Tomy|mh||||||ut|1er|o
+Apartment VI & MI|mh||||||w4|1h3|o
+Apartment Višnja|mh|3|||||vo|1f8|o
+Apartments Lucija|mh||||||yq|1d2|o
+Apartments Strmac|mh||||||xw|1fl|o
+Apartments and Rooms Štefanac|mh||||||ur|1f2|o
+Apartments Žalac|mh||||||x2|1f3|o
+Barbara|mh|||Novo naselje I 3|47240||uv|1fp|o
+Daniela|mh|2|||||ww|1fe|o
+Grand|h||||||1vc|15s|o
+Guest House Buk|mh||||||xu|1fi|o
+Guest House Ivšić|mh|1|||||wq|1e6|o
+Guest House Izvor|mh|3|||||u3|1fn|o
+Guest House Karlo|mh||||||vc|1eh|o
+Guest House Nena|mh||||||xu|1fe|o
+Guest House Tena|mh||||||uf|1fn|o
+Guesthouse Cindrić|mh||||||wi|1hc|o
+Hotel Mirjana & Rastoke|h|4||Donji Nikšić 101|47240||16b|186|o
+Iris|mh|3||Ulica Augusta Šenoe 44|||ug|1fg|o
+Ivanka / Buneta|mh|3||Rastoke 9a|||xq|1g6|o
+Lara|mh||||||wz|1fe|o
+Maria|mh|3|||||x1|1ff|o
+Milka Vukinovoć|mh||||||17g|18a|o
+Pansion Park|mh|||Trg dr. Franje Tuđmana 15|47240||vw|1fk|o
+Pod Lipom|mh|||Rastoke 13|47240||xp|1fy|o
+Rooms & Apartment Paola|mh|3|||||x1|1ex|o
+Rooms Beba|mh||||||uj|1f1|o
+Rooms Jana|mh|||Novo naselje I 6|47240||ut|1fv|o
+Rooms Marijana Obrovac|mh|3|||||us|1fx|o
+Rooms Pino|mh|3|||||146|17x|o
+Sobe Ivanka|mh|3|||||xp|1g6|o
+Apartman Slap|ap|||Rastoke 26|47240||xa|1fe|mo
+Appartement touristique (nom non renseigné)|ap||||||11b|198|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xj|1fy|mo
+Maison d'hôtes (nom non renseigné)|mh|3|||||wc|1g0|mo
+Rooms S&I Korana|ap||||||1s3|14v|mo

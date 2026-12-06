@@ -1,0 +1,5 @@
+@hr_kanfanar|45.0|13.6|hr|Kanfanar
+Villa Kontija|mh|||Kloštar 6|52325||139|sp|o
+Kuća Krunčići|ch||||||13p|12j|mo
+Villa Eni|ap||||||13u|12f|mo
+Villa Ventura|ch||||||1d3|w3|mo

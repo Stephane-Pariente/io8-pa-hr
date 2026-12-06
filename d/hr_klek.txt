@@ -1,0 +1,7 @@
+@hr_klek|0|0|hr|Klek
+#607|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL PLAŽA d.o.o. Plaža 7, 20356 Klek (31/10/2026)
+#752|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljstvo, uzgoj voća i povrća, izajmljivanje, poslovanje nekretninama BONACA, vl.Damir Deak Peča 1/9, 20356 Klek (31/10/2026)
+#811|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TURISTIČKO NASELJE KLEK d.o.o. Andrije Kačića Miošića 73, 20350 Metković (31/10/2026)
+Plaža|h|3|14|Plaža 7 20356 Klek|20356|||||607
+Bonaca|ap|3||Peča 1/9 20356 Klek|20356||||m|752
+Klek|ap|2||Trg palmi 1 20356 Klek|20356||||m|811

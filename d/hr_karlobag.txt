@@ -1,0 +1,16 @@
+@hr_karlobag|44.4|14.9|hr|Karlobag
+#616|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : A.M.P. TRGOVINA I USLUGE D.O.O. Trg dr. Franje Tuđmana 1, 53288 Karlobag (31/10/2026)
+Palace Vrkljan|h|3|13|Trg dr.Franje Tuđmana 1 53288 Karlobag|53288|||||616
+Baške Oštarije|ah|||Baške Oštarije 31|||yz|227|o
+Hana|mh||||||10e|1b0|o
+Hostel Čelina|ah|||Ledenik Cesarički 1|53288||zi|1nk|o
+Hotel Zagreb|h|||Obala Vladimira Nazora 25|53288||101|1ap|o
+Val|ah||||||z0|1bt|o
+Apartmani Marinko|ap||2|Punta 19|53288||zi|1bq|mo
+Apartman Grkinić|ap||||||yp|1c2|mo
+Apartmani Mate Vrban|ap||||||zy|1bf|mo
+Apartments Danica|ap|||Kneza Domagoja 5|53288||zv|1bi|mo
+Apartments Zuanović|ap||||||z7|1cw|mo
+Appartement touristique (nom non renseigné)|ap||||||yn|1c4|mo
+Appartement touristique (nom non renseigné)|ap||||||yy|1d5|mo
+Magdalena apartments|ap||||||zq|1cr|mo

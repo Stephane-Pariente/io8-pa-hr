@@ -1,0 +1,78 @@
+@hr_starigrad|43.0|13.6|hr|Starigrad
+#16|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNCE HOTELI d.d. Radnička cesta 43, 10000 Zagreb (31/10/2026)
+#33|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HELIOS FAROS d.d. Priko bb, 21460 Stari Grad (31/10/2026)
+#223|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HVAR STAR RESIDENCE d.o.o. Dubrovačka 18, 21000 Split (31/10/2026)
+#502|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL VICKO COMMERCE d.o.o. Jose Dokoze 20, 23244 Starigrad (31/10/2026)
+#686|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MEP ING d.o.o. 6. Južna obala br. 2, 10000 Zagreb (31/10/2026)
+#724|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KOMA-MARAS d.o.o. Ulica dr. Franje Tuđmana 111, Starigrad (31/10/2026)
+#797|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMP JAKOV obrt za ugostiteljstvo, vl. Martina Bulić Glavičice bb, 23244 Starigrad (31/10/2026)
+#809|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ALAN, Obrt za usluge kampiranje i frizerske usluge, vl. Jadranka Marasović Ulica dr. Franje Tuđmana 16/B, 23244 Starigrad (31/10/2026)
+#853|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : J.U. NACIONALNI PARK PAKLENICA Dr.Franje Tuđmana 14a, 23244 Starigrad (31/10/2026)
+#855|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt PLANTAŽA, vl.Tomislav Ramić Put plantaže 2, 23244 Starigrad (31/10/2026)
+Arkada|h|2|262|Priko bb 21460 Stari Grad|21460|||||33
+Lavanda s dvije depandanse|h|2|169|Naselje Helios 6 21460 Stari Grad|21460|||||33
+Maslina|h|5|50|Uvala Maslinica 21460 Stari Grad|21460|||||223
+Vicko|h|3|19|Jose Dokoze 20 23244 Starigrad|23244||a0c|e64||502
+Antica|h|4|8|Trajektno pristanište 3 21460 Stari Grad|21460||icr|xv||686
+Tota|h|3|2|Trg Stjepana Radića 1b, Starigrad||||||724
+Amicor Green|h||||||1g5|n24|o
+Ancora Faros|h||||||1f8|n4k|o
+Apartmani Razović|mh|||Put Gospojice 15|21460||1n2|ne8|o
+Aria di Mare|mh|||Ulica dr. Franje Tuđmana 13|23244||9ze|e7n|o
+Barun|mh||||||a0u|e5i|o
+Bluesun Hotel Alan|h|||Ulica dr. Franje Tuđmana 14|23244||9x8|e9g|o
+Brias apartmani|mh||||||9yj|e9i|o
+Delfin|mh||||||9zv|e6e|o
+Hostel Sunce|ah|||Ulica don Mihovila Pavlinovića 2|||1f1|n5b|o
+Hotel Arkada Sunny|h||||||1g8|n18|o
+Hvar Places hotel|h||||||1fu|n1k|o
+Ivančev dom|mh||||||ae5|ejj|o
+Kika|mh||||||9zd|e7j|o
+Pansion Anđelko|mh||||||9zw|e6e|o
+Pension Neven|mh||||||9xq|e9r|o
+Rajna|h||||||9x0|eb1|o
+Ramića Dvori|mh||||||aed|ej5|o
+Riviera|mh|||Ulica dr. Franje Tuđmana 71|23244||9y0|e95|o
+Roli|mh||||||9zu|e6i|o
+Rooms Sara|h||||||icr|xy|o
+San Nikola|ah|||Bartola Kašića 10|||1ex|n53|o
+Vila Velvet|mh||||||a09|e5z|o
+Villa Ana|mh|3|||||9yk|e8d|o
+Villa Bianca|mh|||Rudina 25|21460||1je|n2u|o
+Villa Fontana|mh||||||9z1|e76|o
+apartman Marija|mh||||||a0f|e5t|o
+Alan|x|3|187|Dr. Franje Tuđmana 14 23244 Starigrad|23244||||m|16
+Apartments Maša|ap||7|Strossmayerova ulica 19|23244||9xs|eak|mo
+TEUTA Apartments Stari Grad Hvar|ap||5|Trg Ambroza Vranjicana 14|21460||1f4|n59|mo
+Bosi I Goli|ap||4|Tribanjska ulica 15|23244||a0q|e4z|mo
+White Beauty|ap||2|Ulica Nikole Tesle 1|21460||1fo|n52|mo
+Alternative Tourist Board, Hvar Island Concierge|ap||||||1f2|n4k|mo
+Anića Kuk|ap||||||9yc|ebb|mo
+Apartmani Madrugada|ap||||||1ff|n56|mo
+Apartmani Mirjana|ap||||||9yq|eaa|mo
+Apartment Ira|ap|||Jose Dokoze 78|||a1r|e4q|mo
+Apartment Nediljka|ap|||Ulica Alojzija Stepinca 12|23244||a09|e7d|mo
+Apartments Buco|ap|||Ulica Jose Dokoze 47|||a0l|e5g|mo
+Appartement touristique (nom non renseigné)|ap||||||1f2|n4k|mo
+Appartement touristique (nom non renseigné)|ap||||||9zh|e8n|mo
+Appartement touristique (nom non renseigné)|ap||||||9zf|e7h|mo
+Appartement touristique (nom non renseigné)|ap||||||9zm|e80|mo
+Appartement touristique (nom non renseigné)|ap||||||a03|e66|mo
+Appartement touristique (nom non renseigné)|ap||||||9z5|eb6|mo
+Appartement touristique (nom non renseigné)|ap||||||9zd|e9b|mo
+Appartement touristique (nom non renseigné)|ap||||||9wl|ecg|mo
+Appartement touristique (nom non renseigné)|ap||||||9x0|eaj|mo
+Appartement touristique (nom non renseigné)|ap||||||9xl|eao|mo
+Appartement touristique (nom non renseigné)|ap|||Frane Supila 39|||1ee|n23|mo
+Bluesun kamp Paklenica|cp|4||Dr. Franje Tuđmana 14 23244 Starigrad|23244||||m|16
+Jakov|cp|2||Glavičice bb 23244 Starigrad|23244||||m|797
+Katinka|cp|3||Starigrad Paklenica 23244 Starigrad|23244||||m|809
+Maison d'hôtes (nom non renseigné)|mh||||||9zq|e6v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||a0p|e70|mo
+Michael|ap||||||a0s|e4m|mo
+Nacionalni park|cp|2||Dr. Franje Tuđmana 14a 23244 Starigrad|23244||||m|853
+Navis|cp|4||Tribanj - Kozjača 23244 Starigrad|23244||||m|855
+Plantaža|cp|3||Put plantaže 2 23244 Starigrad|23244||a0y|e4i|m|855
+Residence Central|ap||||||9y9|e92|mo
+Room|ap||||||a08|e6p|mo
+Veni up|ap|||Ulica Alojzija Stepinca 39|23244||a0e|e7a|mo

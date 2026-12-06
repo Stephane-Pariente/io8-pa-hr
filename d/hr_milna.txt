@@ -1,0 +1,13 @@
+@hr_milna|43.2|16.3|hr|Milna
+#125|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SVPETRVS HOTELI d.d. Put Vele Luke 4, 21400 Supetar (31/10/2026)
+#510|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TUDOR, obrt za proizvodnju i usluge, vl. Jurica Tudor Milna 27, 21450 Milna (31/10/2026)
+#701|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : KALITERNA ARHITERKTURA d.o.o. Getaldićeva 11, Split (31/10/2026)
+#727|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ADRIATIC CROATIA INTERNATIONAL CLUB d.d. Rudolfa Strohala 2, 51000 Rijeka (31/10/2026)
+M 8 Milna (ex Waterman Milna Marina Hotel)|x|4|40|Brdo II 21450 Milna|21450|||||125
+Fortuna|h|4|18|21450 Milna|21450|||||510
+Palazzo Viridis|h||7|Žalo 51, Milna||||||701
+Dante Domus Aurea|mh|||Galicia 52|21405||107|14r|o
+Illyrian Resort|h||||||103|120|o
+Waterman Milna Hotel|h|2||Milna bb|21400||za|13i|o
+ACI marina Milna|x|2||Milna, o. Brač 21405 Milna|21405||||m|727
+Appartement touristique (nom non renseigné)|ap|||Žalo 47|21405||zt|14z|mo

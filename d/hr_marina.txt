@@ -1,0 +1,13 @@
+@hr_marina|43.4|15.9|hr|Marina
+#387|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PROCJEP d.o.o., Dinka Šimunovića 25, 21000 Split (31/10/2026)
+#723|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SKY BEACH APARTMENTS d.o.o. Kralja Petra Svačića 54, 21215 Kaštel Lukšić (31/10/2026)
+Marinus Beach Hotel|h|4|25|Put Tunjare 63, Marina||||||387
+Sky Beach Aparthotel|h|4|2|Obala 137 21222 Marina|21222|||||723
+Apartman Tanja|mh|||Prališće I 13|21222||wv|1o8|o
+Apartments Neve|mh|||Put Gomilice 11|21222||w5|1lp|o
+Sky-Beach|h||||||wl|1uc|o
+Vila Bosilen|mh||||||wm|1hf|o
+Apartment Iva i Marko|ap||||||vx|1lq|mo
+Apartment Ruza|ap||||||vw|1lo|mo
+Apartments S&M|ap||||||x1|1on|mo
+Marina Villa Perla|ap|||Marinska cesta 18A|21222||wt|1ou|mo

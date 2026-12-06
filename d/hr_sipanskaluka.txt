@@ -1,0 +1,7 @@
+@hr_sipanskaluka|42.6|17.7|hr|Šipanska Luka
+Apartment Kod Jadranke|mh|||Kaludrica 6|20223||11h|17n|o
+Apartments Island Šipan|mh|||Šipanska Luka 16|20223||103|18n|o
+Bayview House|mh|||Od Dvora|20223||yt|1a0|o
+BoN-Temps SL1|mh|||Luka 159|20223||ze|197|o
+Guest House Boroje|mh|||Šipanska Luka 26|20223||101|18q|o
+Studio Apartments & Rooms Lela|mh|||Luka 52|20223||zp|199|o

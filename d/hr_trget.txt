@@ -1,0 +1,5 @@
+@hr_trget|44.9|13.9|hr|Trget
+Apartman Marija|ch||2||||19o|ut|mo
+Kuća Barbara|ch||||||vz|vr|mo
+Villa Domenica/Targeto|ch|||Ivanušići 5|52224||wt|1a0|mo
+Villa Emanuel|ch||||||w4|vs|mo

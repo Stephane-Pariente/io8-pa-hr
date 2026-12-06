@@ -1,0 +1,5 @@
+@hr_svetamarina|44.9|14.0|hr|Sveta Marina
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+Apartments Sveta Marina|mh|3||Marina 20B|52220||10t|16u|o
+Ferienwohnung Andre 1|ch|||Sveta Marina 82|52220||124|16v|mo
+Marina Camping Resort by Valamar (ex Marina)|cp|4||Sv.Marina 52220 Sveta Marina|52220||||m|7

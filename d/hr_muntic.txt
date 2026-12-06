@@ -1,0 +1,29 @@
+@hr_muntic|44.7|13.8|hr|Muntić
+Villa 122|mh||||||1nq|ua|o
+Apartman Amelie|ap|||102|52206||1q0|14b|mo
+Apartman Gabrijela Muntić|ap|||3a|52100||1q4|14m|mo
+Apartment Gortan in Marčana|ap||||||1zo|167|mo
+Apartment Plisko - M&M|ap||||||1qv|14f|mo
+Apartment ViLo 2+2 with heated pool|ap||||||1z7|161|mo
+Apartments Andrea|ap||||||1ya|16c|mo
+Apartments Valtura|ap||||||1k5|184|mo
+Appartement touristique (nom non renseigné)|ap||||||1z7|161|mo
+Eti & Mia Residence|ap|||Muntić 76|52206||1qd|14i|mo
+Haus Stefanija|ap||||||1qh|14q|mo
+Holiday Home Ana Lucija by Interhome|ap||||||1qt|14l|mo
+Holiday House Gortan with Heated Pool|ap||||||1zj|162|mo
+Holiday House Lavanda|ap||||||1z9|15u|mo
+House NeDi|ap||||||1z6|162|mo
+House Siljan|ap||||||1zg|16q|mo
+House Tomas|ap||||||1z5|15w|mo
+Kuća za odmor Valtura|ap||||||1jn|17m|mo
+Moderne Villa mit Pool|ap|||61|52206||1qj|14n|mo
+Novasol Apartment|ap|||Valtura 176|52100||1kx|190|mo
+The Willow Garden Apartment House|ap||||||1y4|15x|mo
+Villa Dancia|ap||||||1k0|17j|mo
+Villa GAÏA 4*|ap||||||1zj|168|mo
+Villa Klaudia|ap||||||1ja|180|mo
+Villa Nana|ap||||||1jb|17x|mo
+Villa Sain|ap||||||1zw|168|mo
+Villa Sole Istria|ap||||||1z2|15u|mo
+Villa Tempera|ap||||||1z7|15t|mo

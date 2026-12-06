@@ -1,0 +1,7 @@
+@hr_garcin|45.0|18.0|hr|Garčin
+#318|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille DIFUZNI ; exploitant : RANČ RAMARIN d.o.o., Gardunska 18, Garčin (31/10/2026)
+Hotel Ramarin|h||31|Gardunska 18, Garčin||||||318
+Selna|mo|||Ulica sv. Antuna Padovanskog 2|||1fi|175|o
+Hôtel (nom non renseigné)|h||||||1e5|1d6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Frankopanska ulica 18|35212||1d4|1h4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e1|1d5|mo

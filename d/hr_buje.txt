@@ -1,0 +1,19 @@
+@hr_buje|45.2|13.5|hr|Buje
+#175|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MULINO d.o.o Škrile 75/A, 52460 Buje (31/10/2026)
+#416|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SILEO RESORT d.o.o. Kranjčevićeva 44, 10000 Zagreb (31/10/2026)
+#499|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BROLEX d.o.o. Momjanska ulica 2, 52460 Buje (31/10/2026)
+Hotel Mulino Casino|h|5|67|Škrile 75/A 52460 Buje|52460|||||175
+San Canzian Village & Hotel|h|5|24|Mužolini donji 7|52460||1g2|1ft|o
+TN San Canzian Hotel & Residences (ex San Canzian Village & Hotel)|x|5|24|Mužolini Donji br. 2,3,3A,4 i 7 52460 Buje|52460|||||416
+Agroturizam Radešić|mh||||||1a6|1cg|o
+Bassanese-Kastel guesthouse|mh||||||1v9|17n|o
+Casa romantica LA PARENZANA|mh|3||Volpia 3|52460||1ro|15c|o
+Guest House Casa Oliveto|mh||||||1vj|16o|o
+Hostel Parenzana Magic Friendly Center|ah|||35|52460||1kc|1he|o
+Villa Dany Umag|mh||||||1vr|16r|o
+Villa Dolcea|mh||||||1vu|16n|o
+Villa Inga|mh||||||1ve|15s|o
+Resort & beer spa San Servolo|x|4|19|Momjanska ulica 7a 52460 Buje|52460||||m|499
+Hôtel (nom non renseigné)|h||||||1lh|18r|mo
+San Servolo Wellness Camping|cp|5||Momjanska ulica 44 52460 Buje|52460||1pt|1da|m|499
+Villa Romantica|ap||||||1q3|1cz|mo

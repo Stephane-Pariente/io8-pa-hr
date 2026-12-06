@@ -1,0 +1,16 @@
+@hr_grabovac|44.8|15.5|hr|Grabovac
+#316|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Javna ustanova Nacionalni park Plitvička jezera Josipa Jovića 19, 53231 Plitvička Jezera (31/10/2026)
+Grabovac|h|3|31|47245 Grabovac|47245||1bf|14h||316
+Apartment Dijana|mh||||||18s|12k|o
+Apartment Kristic|mh|||Grabovac 258|47245||1aa|13v|o
+Apartments Matijevic|mh||||||1ai|14d|o
+Black Queen|mh||||||1ap|145|o
+Guest House Ema|mh||||||1ai|148|o
+Guest House Korita|mh||||||1ae|14j|o
+House Corak|mh||||||1ag|14n|o
+House Magdic Plitvice|mh||||||1af|14g|o
+House Marinic|mh||||||1ad|14l|o
+House Vukovic|mh||||||1am|14d|o
+M&N Zafran|mh||||||1aa|145|o
+Plitvička vrela|h||||||19q|13v|o
+Rooms Krizmanic|mh||||||1ad|14n|o

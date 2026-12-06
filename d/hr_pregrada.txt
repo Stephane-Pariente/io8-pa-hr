@@ -1,0 +1,3 @@
+@hr_pregrada|0|0|hr|Pregrada
+#494|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : HOTEL DVORAC BEŽANEC d.o.o., Valentinovo 55, Pregrada (31/10/2026)
+Hotel Dvorac Bežanec|h||19|Valentinovo 55, Pregrada||||||494

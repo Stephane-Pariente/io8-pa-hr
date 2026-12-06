@@ -1,0 +1,47 @@
+@hr_okruggornji|43.3|16.1|hr|Okrug Gornji
+#818|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Obrt za ugostiteljstvo, turizam, usluge i trgovinu LABADUŠA, vl.Mirjana Rokov Uvala duboka bb, 21223 Okrug Gornji (31/10/2026)
+#895|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VISA - PROMET d.o.o. Rimski put 2/b, 21220 Trogir (31/10/2026)
+Apartman Božana|mh|||Put Diruna 57 A|21223||1h3|1e1|o
+Apartman KARLITO|mh|||Kneza Trpimira 7|21223||1i3|1bo|o
+Apartmani Jaman|mh|||Šetalište Stjepana Radića 22|21223||1jg|18i|o
+Apartmani Tonka|mh|||4. ožujka 5|||1hn|18j|o
+Apartments Tamara|mh|||Tudorski put 53|21223||1jm|199|o
+Dama|mh|||Ulica Kralja Petra Krešmira IV 36|21223||1gy|1dm|o
+Jureta|mh|||Tudorski put 42|||1jr|19c|o
+Penzion Ruza|mh|||Okruški Put 18|||1jk|199|o
+Villa Erika|mh||||||1hr|17u|o
+Villa Nada|mh|||Tudorski put 36A|||1jo|19c|o
+Villa Stil|mh|||Ul. kralja Tomislava 62|21223||1ku|192|o
+joska|h|||Gospino 12|||1h5|1b2|o
+K Y S L Á T|ap||32|Róberta Fica 153|21223||1iz|18w|mo
+Bona Dea Seaside|ap||3|Planikovica V 2|21223||1hh|163|mo
+Villa Leonardo|ap||3|Franje Krste Frankopana 20|21223||1fl|1al|mo
+A villa|ap|||Kralja Tomislava|||1kq|186|mo
+Apartment Yury d.o.o|ap||||||1kg|18g|mo
+Apartments Babić|ap|||Marulovo 22|||1k5|19e|mo
+Apartments Lucija|ap||||||1hp|1be|mo
+Aranka|ap|||Kralja Tomislava 1|||1kq|18c|mo
+Beach House Blue Lagoon|ap|||Branac 8|21223||1ev|139|mo
+Bijeli Lav|ap|||Okruški Put 8|||1jh|18u|mo
+Chalet (nom non renseigné)|ch||||||1fu|1bc|mo
+Hôtel (nom non renseigné)|h||||||1i2|1c6|mo
+Katic|ap|||Tudorski Put 67|||1jz|18x|mo
+Labaduša|cp|2||Uvala Duboka bb 21223 Okrug Gornji|21223||||m|818
+Luce|ap|||Ante Starčevića 43|21223||1h8|17r|mo
+M. Kuzmanic|ap|||Rožac 16|||1kt|18c|mo
+Maison d'hôtes (nom non renseigné)|mh|||Put Diruna 3|||1ho|1ci|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kneza Trpimira 9|21223||1i2|1bo|mo
+Petra|ap|||Tudorski Put|||1jv|191|mo
+Prkić|ap|||Put Drage 10|21223||1hx|1bx|mo
+Rožac|cp|3||Šetalište Stjepana Radića 56 21223 Okrug Gornji|21223||||m|895
+Vice|ap|||Okruški Put 1|||1jh|18i|mo
+Villa Adriatic|ap|||Šetalište Stjepana Radića 51|||1ko|17z|mo
+Villa Biserka|ap|||Toć 4|21223||1i8|18v|mo
+Villa Ciovo|ch||||||1fx|19f|mo
+Villa Horizont|ap||||||1i5|1bp|mo
+Villa Julia|ap||||||1hu|17o|mo
+Villa Katarina|ap||||||1hj|17x|mo
+Villa Kuzmanic|ap|4||Kobijak 3A|21223||1jy|19c|mo
+Villa Paula|ap||||||1hj|180|mo
+Villa Tea|ap|||Rožac 3|||1kf|188|mo
+Vladic apartmani|ap|||Put Lokvice 15|||1hr|17v|mo

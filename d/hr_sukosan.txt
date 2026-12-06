@@ -1,0 +1,45 @@
+@hr_sukosan|43.9|15.1|hr|Sukošan
+#335|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JOSO, obrt za ugostiteljstvo, vl. Joso Krešan, Dr. Franje Tuđmana 117, 23206 Sukošan (31/10/2026)
+#541|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SMOLIĆ d.o.o. Punta 45, 23206 Sukošan (31/10/2026)
+Joso s depandansom|h|3|29|Dr. Franje Tuđmana 117 23206 Sukošan|23206|||||335
+Belvedere|h|3|16|Punta 45 23206 Sukošan|23206|||||541
+Apartments Krešan Soline|mh|||Soline 21|23206||12d|1ng|o
+Apartments Villa Elvira|mh||||||128|1rv|o
+Danica|mh||||||13b|1lu|o
+Danijela 1|mh||||||12e|1m1|o
+Danijela 2|mh||||||12u|1lx|o
+Diva&Vlado|mh||||||158|1oe|o
+Elaia|mh||||||14q|1nc|o
+Garoful|mh||||||123|1p8|o
+Gemella|mh||||||13u|1mj|o
+Gina|mh||||||13w|1ml|o
+Grdović|mh||||||13v|1jw|o
+Hotel Joso|h||||||16i|1mc|o
+Lara|mh||||||12u|1lx|o
+Lumin|mh||||||142|1o7|o
+Marina bay|h||||||13q|1k7|o
+Mila|mh||||||13p|1pf|o
+Pansion Kardum|mh||||||16q|1i5|o
+Perica|mh||||||131|1o1|o
+San|mh||||||128|1rf|o
+Villa Sunce|mh|3|||||11v|1so|o
+Apartments&Rooms Villa Eva|ap||3|dr. Franje Tuđmana 29|23206||17i|1kj|mo
+Veleslavic Apartments|ap||3|Rudina 4|23206||14u|1ml|mo
+Apartment Como|ap||2|Ulica dr. Franje Tuđmana 319|23206||11o|1t1|mo
+"Villa Jelena"|ap||||||12a|1nc|mo
+Apartmani Ana|ap||||||14b|1nh|mo
+Apartmani Nada|ap||||||14c|1na|mo
+Apartments Adriana|ap||||||125|1nw|mo
+Evica|ap|||Put Barbira 47|||12k|1ms|mo
+Guesthouse Villa Rudi|ap|||Težački put 160|||16o|1i4|mo
+Hôtel (nom non renseigné)|h||||||158|1na|mo
+Hôtel (nom non renseigné)|h||||||14a|1pe|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15i|1n2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14n|1ob|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13s|1me|mo
+Maison d'hôtes (nom non renseigné)|mh||||||130|1nu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12i|1op|mo
+Maison d'hôtes (nom non renseigné)|mh||||||124|1ph|mo
+Petra|ap||||||13k|1lc|mo
+Vila Laura|ap|||dr. Franje Tuđmana 17|||17m|1ka|mo
+Villa Nautica|ap|||Obala Kraljice Jelene 29|||17p|1hk|mo

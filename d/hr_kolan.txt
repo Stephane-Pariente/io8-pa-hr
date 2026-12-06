@@ -1,0 +1,10 @@
+@hr_kolan|44.3|14.8|hr|Kolan
+#772|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMP ŠIMUNI d.o.o. Gornji Bukovac 116, Zagreb (31/10/2026)
+#910|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMP AS d.o.o. Put žala 9A, Zubovići (31/10/2026)
+Apt. Lara & Vito|mh||||||1l8|1n3|o
+L'infini Sea Shell Apartments|mh|||Greda 4|53291||1q7|1dx|o
+Apartman Dražica 5|ap||||||1pr|1en|mo
+Apartment Galapagus|ap||||||1mv|1l3|mo
+Beledvir|ap|||Suprahini dvor 10|23251||1id|187|mo
+Camping Village Šimuni (ex Šimuni)|cp|4||Šimuni 106, Kolan|||||m|772
+Terra Park Spiritos|cp|2||Sveti Duh, Kolan|||1nb|18d|m|910

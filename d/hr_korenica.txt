@@ -1,0 +1,24 @@
+@hr_korenica|44.6|15.5|hr|Korenica
+#142|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MACOLA U.O., vl. Željko Orešković Josipa Jovića 75, 53230 Korenica (31/10/2026)
+#316|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Javna ustanova Nacionalni park Plitvička jezera Josipa Jovića 19, 53231 Plitvička Jezera (31/10/2026)
+Macola|h|3|93|Trg Sv. Jurja 1 53230 Korenica|53230|||||142
+Guest house Oreskovic|h|4|8|Rudanovac 54|53230||1d0|1gr|o
+Nova Lika|mh||6|Rudanovac 49|53230||1dm|1gi|o
+Alexandar|mh||||||1dd|1fz|o
+Apartmani Lovro|mh||||||14n|1no|o
+B & B Sapina Marko|h||||||164|1k3|o
+Falling Lakes Hostel|ah|||Vaganacka 14|53230||152|1k9|o
+Guest House Rustico|h|||Rudanovac 87|53230||1cz|1fh|o
+House Izvor|mh||||||1qu|17l|o
+House Katarica|mh|||Braće Matovina 5|53230||150|1k0|o
+Pansion Lička kapa|mo||||||uy|1vt|o
+Pansion Mrzlin Grad|mh||||||18w|1ef|o
+Pansion Winnetou|mo||||||1ok|1e2|o
+Phoenix|mh||||||141|1m1|o
+Plitvice Backpackers|ah|||Jezerce 62|53231||1y7|16k|o
+Plitvice Streaming|mh|||Prijeboj 12/1|||1tj|1ay|o
+Starčević|mh||||||141|1lz|o
+Apartment Arya|ap|||Josipa Jovića 39/1|53230||13e|1mx|mo
+Apartment Mario|ap|||Trg svetog Jurja 11|53230||14b|1ky|mo
+Borje|cp|3||Vrelo Koreničko 3 53230 Korenica|53230||19q|1g6|m|316
+Maison d'hôtes (nom non renseigné)|mh||||||1yw|162|mo

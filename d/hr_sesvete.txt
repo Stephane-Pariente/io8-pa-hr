@@ -1,0 +1,14 @@
+@hr_sesvete|45.7|15.9|hr|Sesvete
+#202|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL PHOENIX d.o.o. Sesvetska cesta 29, 10360 Sesvete (31/10/2026)
+#227|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANTUNOVIĆ EAST d.o.o. Kobiljačka 102/2, 10360 Sesvete (31/10/2026)
+#283|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljstvo, trgovina i usluge "RACA-BAR", vl. Snježana Ratko Vugrovečka cesta 44, Dobrodol, 10360 Dobrodol (31/10/2026)
+#300|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUPER IGRA d.o.o. Hlebinska 3, 10000 Zagreb (31/10/2026)
+#349|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI ZOVKO d.o.o. Slavonska avenija 59, 10360 Sesvete (31/10/2026)
+#460|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARTINI d.o.o. Sesvetska cesta 109, 10360 Sesvete (31/10/2026)
+Phoenix|h|4|55|Sesvetska cesta 29 10360 Sesvete|10360||yj|1qv||202
+Antunović Hotel East (ex Antunović)|h|4|49|Kobiljačka 102/2 10360 Sesvete|10360|||||227
+Hotel Raca|h|3|37|Vugrovečka cesta 40A, Dobrodol 10360 Sesvete|10360|||||283
+Gallus s depandansom (ex Zlatni kokot)|h|3|34|Brestovečka 2/b 10360 Sesvete|10360|||||300
+Zovko|h|4|28|Slavonska avenija 59 10360 Sesvete|10360|||||349
+Martini|h|3|21|Sesvetska cesta 109 10360 Sesvete|10360|||||460
+Gallus|h||||||zp|1j4|o

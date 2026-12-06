@@ -1,0 +1,8 @@
+@hr_livade|45.2|13.7|hr|Livade
+Benčić|mh|||Pišmanjak 39/2|52427||179|125|o
+Hotel Mirna|h||||||1d8|1er|o
+Toplice Hotel|h||||||1da|1ew|o
+Villa Mulino|ch|4|6|23|52427||183|1b7|mo
+Haus Pasini|ch||||52427||19q|11p|mo
+Villa Pasini|ch|||6|52427||19m|11l|mo
+Zigante Tartufi|ap|||7|||173|100|mo

@@ -1,0 +1,6 @@
+@hr_sutivan|43.2|16.3|hr|Sutivan
+#381|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ILIĆ DVOR HOTEL d.o.o., Sutivan (31/10/2026)
+Lemongarden|h|5|25|Perića kala 1, Sutivan|||1fi|1ds||381
+Apartments Elvis|h||||21403||1f8|1ey|o
+Apartmani Lenka|ap|||Sunčana 6|||1eu|1e0|mo
+Kala mendula|ap||||||1ew|1e8|mo

@@ -1,0 +1,18 @@
+@hr_nerezine|44.5|14.2|hr|Nerezine
+#276|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MANORA LOŠINJ d.o.o. Mandalenska 26B, 51554 Nerezine (31/10/2026)
+#586|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GARMOŽAJ d.o.o. Put Škvera 3, 51554 Nerezine (31/10/2026)
+#824|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LOŠINJSKA PLOVIDBA TURIZAM d.o.o. Lošinjskih brodograditelja 47, 51550 Mali Lošinj (31/10/2026)
+#886|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LOŠINJSKA PLOVIDBA -TURIZAM d.o.o. Lošinjskih brodograditelja 47, 51550 Mali Lošinj (31/10/2026)
+Manora|h|4|39|Mandalenska 26B 51554 Nerezine|51554||174|1i0||276
+Televrin|h|3|15|Obala nerezinskih pomoraca 21 51554 Nerezine|51554||189|1iw||586
+Apartmani Polo|ap||4|Draga 100|51554||ww|2bp|mo
+Anka|ap|||Mandalenska 24|51554||17f|1i2|mo
+Apartmani Branko|ap|3|||||17w|1iu|mo
+Apartments Dolac|ap|3|||51554||18p|1ir|mo
+Ca' Flora|ch|||Put Škvera 11|51554||17e|1is|mo
+Lopari|cp|4||Lopari 1 51554 Nerezine|51554||||m|824
+Maison d'hôtes (nom non renseigné)|mh|||Obala 20 Aprila 17|51554||18d|1je|mo
+Rapoća|cp|3||Rapoća 21 51554 Nerezine|51554||||m|886
+Villa Mario|ap||||||16z|1iz|mo
+Villa Onorato|ch|||Ulica Vručić 9|||17f|1j4|mo
+Za Iznajmljivanja ljerka|ap|3|||51554||18o|1ip|mo

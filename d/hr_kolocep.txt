@@ -1,0 +1,22 @@
+@hr_kolocep|42.5|17.9|hr|Koločep
+#106|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DUBROVNIK SEA SUN HOTELS d.o.o. Šipčine 2, 20000 Dubrovnik (31/10/2026)
+Apartment Esperanza|mh|||Donje Čelo 51a|20221||1dt|tf|o
+Apartment Iva&Andro|mh|||Gornje Čelo 11a|20221||1bq|wc|o
+Apartment Lujak|mh|||Gornje Čelo 31|20221||1b0|wp|o
+Apartments Elica|mh|||Donje Čelo 34|20221||1d8|ts|o
+Apartments Maria|mh|||Donje Čelo 36|20221||1d5|tj|o
+Apartments Mišković|mh|||Donje Čelo 55|20221||1dq|tr|o
+Apartments Tereza|mh|||Donje Čelo 12|20221||1dc|sd|o
+Guest House Butorac|mh|||Donje Čelo 63|20221||1dk|u9|o
+Guest House Oreb|mh|||Donje Čelo 13|20221||1d7|sf|o
+Kalamota|h|4||Gornje Čelo 17 20221 Koločep|20221|||||106
+Kalamota Beach House|h|||Gornje Čelo 17|20221||1bk|w9|o
+Rooms Mačus|mh|||Donje Čelo 6a|20221||1do|s3|o
+Sandy Beach Apartments|mh|||Gornje Čelo 16|20221||1bg|vz|o
+Stone House Kalamota|mh|||Donje Čelo|20221||1dn|u5|o
+TUI BLUE Kalamota Island|h|||Donje Čelo 45|20221||1d3|sx|o
+Villa Baburizza|mh|||Donje Čelo 45|20221||1du|to|o
+Villa Belluvue|mh||||20221||1cy|vq|o
+Villa Kolocep Palazio|mh|||Gornje Čelo|20221||1at|xo|o
+Villa Sea Dream Koločep|mh|||Gornje Čelo 18|20221||1bk|vx|o
+Villa Sea Whisper|ap|||Donje Čelo 41a|20221||1dh|th|mo

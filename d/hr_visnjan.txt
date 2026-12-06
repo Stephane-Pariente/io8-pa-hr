@@ -1,0 +1,12 @@
+@hr_visnjan|45.1|13.6|hr|Višnjan
+Villa Silene|mh|||Barat 41|||191|zc|o
+Villa Vicia|mh|||Barat 37|52463||193|z3|o
+Villa Katarina|ch||6|Strpačići 17|52463||1bu|zb|mo
+Chalet (nom non renseigné)|ch||||||1bz|z4|mo
+Maja|ap|||Ulica Dr. Silvio Fortuna 9|||1ct|x1|mo
+Villa 106|ch||||||10l|1hk|mo
+Villa Alma|ap||||||1g4|193|mo
+Villa Begonia|ap||||||1g5|196|mo
+Villa Luka|ap||||||1g5|192|mo
+Villa Stara Hiža|ap|4||Ivetići 75|||uw|1ng|mo
+Villa Višnjan|ap|||Kovačeva ulica 9|||1cs|x1|mo

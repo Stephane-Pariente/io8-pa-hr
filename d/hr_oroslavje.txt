@@ -1,0 +1,5 @@
+@hr_oroslavje|45.8|15.8|hr|Oroslavje
+#204|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ZAGI GRUPA d.o.o. Milana Prpića 46, 49243 Oroslavje (31/10/2026)
+Zagi|h|3|55|Milana Prpića 46 49243 Oroslavje|49243||1he|ws||204
+Hôtel (nom non renseigné)|h||||||1he|wr|mo
+Indis Garden|ap||||||1p0|14s|mo

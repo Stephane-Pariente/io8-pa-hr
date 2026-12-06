@@ -1,0 +1,13 @@
+@hr_segetvranjica|43.4|16.0|hr|Seget Vranjica
+#520|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL VILJAC d.o.o., Put Šargere 12, Seget Vranjica (31/10/2026)
+#734|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VRANJICA BELVEDERE d.d. Kralja Zvonimira 62, 21220 Seget Vranjica (31/10/2026)
+Viktorija|h|3|18|Put Šargere 12 21220 Seget Vranjica|21220|||||520
+Apartment & Room Angerona|h|||Ulica hrvatskih žrtava 418|||vp|1im|o
+Mak apartman|h||||||v8|1gk|o
+Amadria Park Camping Trogir (ex Vranjica Belvedere)|cp|4||Kralja Zvonimira 62 21220 Seget Vranjica|21220||||m|734
+Apartments Skipper|ap|||Ulica kralja Zvonimira 8|21218||uj|1fn|mo
+Hôtel (nom non renseigné)|h||||||uq|1fi|mo
+Hôtel (nom non renseigné)|h|||Ulica kralja Zvonimira 43|||uy|1gf|mo
+Sea View Seget Vranjica|ap|||Vinogradska ulica 5|||u3|1el|mo
+Villa Mediterana|ap|||Obala Mira Barešića 13b|21218||v8|1e9|mo
+Vranjica Belvedere|ap|3||Kralja Zvonimira 62 21220 Seget Vranjica|21220||||m|734

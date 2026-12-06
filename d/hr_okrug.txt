@@ -1,0 +1,5 @@
+@hr_okrug|43.3|16.1|hr|Okrug
+Vila LeANN|mh||||||1il|vg|o
+Apartments Auster|ap||6|Put Stinica 13|||1ig|t1|mo
+Apartman Nino|ap||||||1hs|u5|mo
+Promaja|ap||||||1in|ss|mo

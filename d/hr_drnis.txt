@@ -1,0 +1,10 @@
+@hr_drnis|43.7|15.8|hr|Drniš
+#605|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MATANA LUK j.d.o.o. Kamička ulica 1b, 22320 Drniš (31/10/2026)
+#636|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROŠKI SLAP d.o.o. Poljana 1, 22320 Drniš (31/10/2026)
+#785|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DVIJE SUZE ROŠKI SLAP j.d.o.o., Zagrebačka 48, Oroslavje (31/10/2026)
+Park|h|3|14|Ulica stubište 1 22320 Drniš|22320|||||605
+Roški slap|h|3|12|Roški slap 1 22320 Drniš|22320||1kw|1d2||636
+Goga|mh||||||19g|2vt|o
+Ana NP Krka|ch||||||243|1sa|mo
+Drnis DreamApartment|ap|||Put Glavice 5|||190|2qf|mo
+Dvije Suze Roški Slap|cp|3||Bačići 1C, Drniš|||||m|785

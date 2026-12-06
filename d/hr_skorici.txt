@@ -1,0 +1,4 @@
+@hr_skorici|43.7|15.8|hr|Skorići
+Apartman Skradin|ap|||13|||yu|v3|mo
+Guest House|ap|||Skradinsko Polje 4|||zr|wo|mo
+Kuća Za Odmor|ap||||||1bh|zg|mo

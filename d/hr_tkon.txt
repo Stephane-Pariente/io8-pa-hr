@@ -1,0 +1,10 @@
+@hr_tkon|43.7|15.2|hr|Tkon
+#903|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ORLIĆ d.o.o. Mulina 7, 23212 Tkon (31/10/2026)
+Apartmani "Luka"|mh|||Put Studenca 3|23212||1ox|1q6|o
+Apartmani "Maestral"|mh|||Put Studenca 12|23212||1pa|1pj|o
+Appartement touristique (nom non renseigné)|ap||||||1nn|1rq|mo
+Appartement touristique (nom non renseigné)|ap||||||19h|zb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Na mulu 57|23212||1pt|1o6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Put Pelastra 10|23212||1p1|1ot|mo
+Maryland|ap||||||1pj|1o7|mo
+Sovinje|cp|2||Plažina 100 23212 Tkon|23212||||m|903

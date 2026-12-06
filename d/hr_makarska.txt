@@ -1,0 +1,106 @@
+@hr_makarska|43.1|16.9|hr|Makarska
+#5|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IMPERIAL RIVIERA d.d. Jurja Barakovića 2, 51280 Rab (31/10/2026)
+#28|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROMANA d.o.o., Ivana Gorana Kovačića 16, Makarska (31/10/2026)
+#35|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SPECIJALNA BOLNICA ZA MEDICINSKU REHABILITACIJU BIOKOVKA Put Cvitačke 9, 21300 Makarska (31/10/2026)
+#36|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille LJEČILIŠNI ; exploitant : SPECIJALNA BOLNICA BIOKOVKA, Put Cvitačke 9, Makarska (31/10/2026)
+#121|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PARK HOTEL d.o.o., Kralja Petra Krešimira IV br. 23, 21300 Makarska (31/10/2026)
+#128|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SOL TOURISM d.o.o. Težačka 13, 21276 Vrgorac (31/10/2026)
+#224|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL PUNTA OSEJAVE d.o.o. Šetalište dr. Fra Jure Radića bb, 21300 Makarska (31/10/2026)
+#236|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAREA ALTA d.o.o. Maslinarska 33 Makarska (31/10/2026)
+#366|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŠAKOTA MAKARSKA d.o.o., Ulica Ivana Gorana Kovačića 5A, Makarska (31/10/2026)
+#388|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VIRTUS MARITIMA d.o.o. Ruđera Boškovića 4, 21300 Makarska (31/10/2026)
+#428|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JUMP d.o.o. Lovački put 9, 21000 Split (31/10/2026)
+#446|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ANTOINE d.o.o. Obala kralja Tomislava 9, Makarska (31/10/2026)
+#462|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KTC-JADRAN d.o.o. Nikole Tesle 18, 48260 Križevci (31/10/2026)
+#465|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : M. N. COMMERCE d.o.o. Vukovarska 38, 21300 Makarska (31/10/2026)
+#551|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VULETIĆ - Z d.o.o. Potok 17, 21300 Makarska (31/10/2026)
+#656|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : ELECTUS HOTELI d.o.o., Marineta 2, Makarska (31/10/2026)
+#735|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAKARSKA TOURISTIK d.o.o. Kralja Zvonimira 4A, Makarska (31/10/2026)
+#762|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BUDIKOVAC d.o.o. Trpinjska 3, 10000 Zagreb (31/10/2026)
+#826|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAKARSKA TOURISTIK d.o.o. Put Cvitačke 6 Makarska (31/10/2026)
+#830|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMENI OBLUTAK j.d.o.o. Vukovarska 139, 21300 Makarska (31/10/2026)
+Aminess Khalani Beach Hotel|h|5|299|Ivana Gorana Kovačića 16 21300 Makarska|21300|||||28
+Valamar Meteor Hotel (ex Meteor)|h|4|268|Kralja Petra Krešimira IV 19 21300 Makarska|21300|||||5
+Biokovka|h|3|252|Put Cvitačke 9 21300 Makarska|21300||1km|tv||35
+HOTEL Biokovka|x|3|252|Put Cvitačke 9, Makarska|||1km|tv||36
+[Places] Dalmacija by Valamar (ex Dalmacija)|h|3|190|Kralja Petra Krešimira IV br. 41 21300 Makarska|21300|||||5
+Park|h|4|113|Kralja Petra Krešimira IV br. 23 21300 Makarska|21300|||||121
+Biokovo|h|4|52|Obala kralja Tomislava 14 21300 Makarska|21300||1i8|wo||128
+Osejava|h|4|50|Šetalište dr. Fra Jure Radića 3 21300 Makarska|21300||1gy|x7||224
+Boutique Hotel Mirjam|h|4|48|Ivana Gorana Kovačića 11c 21300 Makarska|21300||1lg|t0||236
+Miramare|h|4|26|Šetalište Sv. Petra 1 21300 Makarska|21300|||||128
+Antonio|h|4|25|Ulica Ivana Gorana Kovačića 5A, Makarska||||||366
+Maritimo|h|3|25|Put Cvitačke 2a 21300 Makarska|21300||1k6|uc||388
+Ani|h|4|23|Ante Starčevića 81 21300 Makarska|21300|||||428
+Hotel Heritage Casa Blanka|h||22|Obala kralja Tomislava 9, Makarska||||||446
+Milenij - Makarska (ex Lav)|h|4|21|Put Cvitačke 4a 21300 Makarska|21300|||||462
+Rosina|h|4|21|Vukovarska 38 21300 Makarska|21300|||||465
+Makarska|h|3|16|Potok 17 21300 Makarska|21300|||||551
+Porin|h|4|11|Marineta 2, Makarska|||1hn|xe||656
+Holiday Home Ferias Makarska|mh||3|Požare 12a|21300||1mr|vk|o
+Amfora s depandansom|h|2||Europske zajednice 6, Makarska||||||735
+Aminess Khalani|h||||||1lf|sn|o
+Aparthotel Miramare|h|4||Šetalište Sv. Petra 1|21300||1hz|vv|o
+Apartman Nikola|mh||||||1hm|xf|o
+Apartment Marina|mh|||Splitska 50A|21300||1lq|up|o
+Apartments Bešo|mh|||Obala kralja Tomislava 27|21300||1hs|w6|o
+Apartments Jozipovic|mh||||||1jc|wz|o
+Apartments Peškera - Lalić|h|||Kralja Zvonimira 7|21300||1il|w0|o
+Apartments Villa Desire|mh||||||1jp|vc|o
+Apt. Sophie|mo|||Put Požara 6|21300||1l7|vw|o
+Boutique Hotel Ani|h||||21300||1kh|ut|o
+Central Beach 9|h|||Šetalište Dr. Franje Tuđmana 4|21300||1it|vs|o
+Haus Marina|mh||||||1ny|vv|o
+Hostel Makarska SubTub|ah|||Prvosvibanjska Ulica 15|21300||1ia|x9|o
+Hostel Yeti|ah|||Dalmatinska Ulica 1|21300||1hq|xk|o
+Hotel Bonaca|h||||||1ku|tx|o
+Hotel Palma Makarska|h||||||1ix|w9|o
+Mate Makarska|mh|||Matije Gupca 3|||1kn|uk|o
+Popeye Apartment Makarska|mh||||||1hk|z1|o
+SUNNY MAKARSKA by Valamar|h|||Put Cvitačke 15|21300||1kx|t7|o
+Sveti Petar|mh||||||1i5|u8|o
+Valamar Meteor Hotel|h|4||Ulica kralja Petra Krešimira IV 19|21300||1j8|vs|o
+Villa Kostela|mh|||Kotisina 94|21300||1he|120|o
+Villa Nizić|mo|||Kralja Petra Krešimira IV. 76|21300||1k4|uw|o
+Villa Riva|mh|4||Prvosvibanjska Ulica 11|21300||1i7|x6|o
+Villa Tonka|mh|||Put Moce 30|21300||1je|yw|o
+[PLACES] HOTEL DALMACIJA by Valamar|h|||Ulica kralja Petra Krešimira IV 41|21300||1k5|uo|o
+Sunny Makarska by Valamar (ex Makarska Sunny Resort)|x|3|250|Put Cvitačke 15 21300 Makarska|21300||||m|5
+Makarska Center Apartments|ap||2|Biokovska ulica 16|21300||1ib|xy|mo
+Anka Apartments Makarska|ap|||Put Mlikarica 20|21300||1jo|x0|mo
+Apartman Domenika|ap|||ulica Nikole Tesle 2|21300||1jv|xl|mo
+Apartmani Daniela|ap||||||1lm|ui|mo
+Apartments Erceg|ap||||||1kw|v3|mo
+Appartement touristique (nom non renseigné)|ap||||||1k9|uz|mo
+Appartement touristique (nom non renseigné)|ap||||||1h9|xj|mo
+Camp Riviera Makarska|cp|3||Roseto Degli Abruzzi 10, Makarska|||1kx|tk|m|762
+Chalet (nom non renseigné)|ch||||||1lj|xr|mo
+Chalet (nom non renseigné)|ch||||||1ld|wl|mo
+Cvjetni dvori|ap||||||1kb|ug|mo
+Familia City Apartments|ap|||Ulica Fra Filipa Grabovca 13|21300||1hl|xl|mo
+Festina & Lente|ch||||||1lj|wr|mo
+Hrpina heritage house I|ap|||Trg Hrpina 2|||1hz|xd|mo
+Hôtel (nom non renseigné)|h||||||1j1|vq|mo
+Kavana|ap||||||1kt|ul|mo
+Lucija|ap|3||Put Cvitačke 6 21300 Makarska|21300||||m|826
+Maison d'hôtes (nom non renseigné)|mh||||||1l0|u8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jh|wu|mo
+Makarska|cp|2||Ulica Ivana Gorana Kovačića 11d 21300 Makarska|21300||||m|830
+Mara|ap||||||1lh|ub|mo
+Pansion Simic|ap||||||1kd|u2|mo
+Planinarski dom Dom velobrskih ledara|ap||||||1oq|xh|mo
+Poseidon (ex Goran)|cp|4||Ivana Gorana Kovačića 21300 Makarska|21300||||m|762
+Studios Ravlić Marija|ap|||Svetog Florijana 5A|||1lo|ue|mo
+Sweet Apartments Makarska|ap|||Put Mlikarica 12|21300||1jn|x5|mo
+The Square|ap|||Ulica Ivana Gundulića 2|21300||1hu|xf|mo
+Villa Ela|ch||||||1lh|xn|mo
+Villa Filip|ch||||||1li|xo|mo
+Villa Ivanko|ap||||||1kg|u6|mo
+Villa Karla|ch||||||1ll|wy|mo
+Villa Lacus|ch||||||1lk|wu|mo
+Villa Mendula|ch||||||1ld|xi|mo
+Villa Milo|ch||||||1ll|wz|mo
+Villa Minkini|ch||||||1lg|wo|mo
+Villa Palma|ap|||Slikara Gojaka 48|||1ik|yn|mo
+Villa Vujčić|ap||||||1i0|ys|mo
+apartman Nono|ap||||||1ma|ut|mo

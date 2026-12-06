@@ -1,0 +1,23 @@
+@hr_labin|44.9|13.9|hr|Labin
+#7|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VALAMAR RIVIERA d.d. Stancija Kaligari 1, 52440 Poreč (31/10/2026)
+#606|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KORAL d.o.o. Vozilići 33b, 52234 Plomin (31/10/2026)
+#787|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NATURA VERUM d.o.o. Titov trg 7, 52220 Labin (31/10/2026)
+Peteani|h|4|14|Aldo Negri 9 52220 Labin|52220||1g7|1q9||606
+Apartment Gabi|h|||Vinež 37/b|||1ip|1ld|o
+Enisa apartman|mh|||6k Jurazini|||1wa|1ni|o
+Floria Glamping|mh|||2a|52220||1cr|1r7|o
+Rogočana|mh|||1|52220||1bc|1m5|o
+Villa Calussovo|h|||Ripenda Kras 18|52220||1ln|1xv|o
+Villa Irene|mh||||||v5|1zd|o
+Villa Antoana|ch||5||||24w|175|mo
+House Botanico|ap||2||||w1|1z8|mo
+Apartments Radović|ch|||Smolići 24|52220||1g4|1uf|mo
+Appartement touristique (nom non renseigné)|ap||||||17e|1hp|mo
+Floria Glamping Garden|cp|4||Gondolići 2A, 52220 Labin|52220||||m|787
+Guest House Renata|ap|||Vozilići 15|52234||1zl|21h|mo
+House Bruno|ap||||||w1|1ze|mo
+Tunarica Sunny Camping by Valamar (ex Tunarica)|cp|2||Tunarica 80 52220 Labin|52220||||m|7
+Villa Klesari|ch||||||29m|195|mo
+Villa Novka|ap|||36c|52220||v6|1yw|mo
+Villa Runko|ch||||||29m|18y|mo
+Villa Tanne|ch|||Štrmac 197A|52220||1qs|1oz|mo

@@ -1,0 +1,11 @@
+@hr_sisak|45.3|16.2|hr|Sisak
+#219|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL PANONIJA d.o.o. Ivana Kukuljevića Sakcinskog 21, 44000 Sisak (31/10/2026)
+Panonija|h|3|51|Ivana Kukuljevića Sakcinskog 21 44000 Sisak|44000|||||219
+Sobe Sisak|mh||12|Ulica Stjepana i Antuna Radića 17|44000||1g0|1bw|o
+Apartmani +|mo||||||1cb|1b5|o
+Barun|mh||||||1ap|1au|o
+Bijela lađa|mh|||Ulica Josipa Jurja Strossmayera|44000||1d3|1al|o
+Bike & Bed|mh|||Desna martinska ves 3|||27s|19s|o
+Hotel Siscia|h|||Zagrebačka ulica 52|44000||1i7|19l|o
+Tomy|mh||||||xs|1fj|o
+Kuća za odmor Dolno|ap|||Ulica Brezovičkog odreda 87|44000||1fm|1kw|mo

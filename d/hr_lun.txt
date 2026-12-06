@@ -1,0 +1,11 @@
+@hr_lun|44.5|14.6|hr|Lun
+Hotel Luna|h||||||14c|1cu|o
+Apartements Ruzmarin Lun|ap||||||1ic|11b|mo
+Apartmani Jadranka|ap|||Jakišnica 308A|53294||14b|1e1|mo
+Apartmani Mladenić|ap||||||18j|1an|mo
+Apartmani Val|ap|||Jakišnica 324|53294||13s|1e0|mo
+Apartment Daniela|ap|||Jakišnica 262|53294||14a|1e6|mo
+Apartment Dora|ap|||Jakišnica 279|53294||14a|1dl|mo
+Apartments Suzana|ap|||Jakišnica 220|53294||149|1dq|mo
+Appartement touristique (nom non renseigné)|ap||||||1i9|119|mo
+Solis apartmani|ap||||||140|1ec|mo

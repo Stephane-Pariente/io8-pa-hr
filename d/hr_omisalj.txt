@@ -1,0 +1,12 @@
+@hr_omisalj|45.1|14.4|hr|Omišalj
+#862|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HADRIA d.o.o. Trg Lože 1, 53291 Novalja (31/10/2026)
+Hotel Delfin|h||49|Stran 22|||yq|165|o
+Adriatic Omisalj|h||||||wj|162|o
+Apartmani Jozefina|ap||8|Ulica Puśća 60|||wi|180|mo
+Apartmani Božić|ap|||Medrmunići 60|||ua|17y|mo
+Appartement touristique (nom non renseigné)|ap||||||vo|17t|mo
+Appartement touristique (nom non renseigné)|ap||||||ui|17s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Riva pape Ivana Pavla II 2|||uv|15p|mo
+Omišalj|cp|5||Vodotoč 1 51513 Omišalj|51513||||m|862
+Villa Eva & Pipo|ap|||Ulica Zagradi 4|||vt|164|mo
+Villa Tijana|ch|||Medermunići 24|51513||ug|17m|mo

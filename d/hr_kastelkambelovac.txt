@@ -1,0 +1,9 @@
+@hr_kastelkambelovac|43.4|16.2|hr|Kaštel Kambelovac
+#295|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BALETNA ŠKOLA, zajednički obrt za turizam, ugostiteljstvo i prijevoz, vl. Duje Perišin Don F. Bege 2, 21214 Kaštel Kambelovac (31/10/2026)
+#609|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL TAMARIS, zajednički obrt za ugostiteljstvo, vl.Cmiljka i Kristijan Vukojević Obala kralja Tomislava 38, 21214 Kaštel Kambelovac (31/10/2026)
+Baletna škola|h|3|35|Ante Starčevića bb 21214 Kaštel Kambelovac|21214|||||295
+Tamaris|h|2|14|Obala kralja Tomislava 38 21214 Kaštel Kambelovac|21214|||||609
+Apartman Ante Bedalov|mh|||Ulica Kralja Tomislava 20|21214||15a|1gl|o
+Smokvica|ap|||Put vodovoda 17|||16r|1gx|mo
+U Dragana|ap||||||15m|1dd|mo
+Water Castle House|ap|||Kastilac 1a|21213||14y|1ic|mo

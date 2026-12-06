@@ -1,0 +1,23 @@
+@hr_senj|44.8|14.7|hr|Senj
+#274|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BOUTIQUE HOTEL BURA 45 d.o.o. Obala dr. Franje Tuđmana 8, 53270 Senj (31/10/2026)
+#397|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT ZEC, vl.Danijela Nekić Potok 2, 53270 Senj (31/10/2026)
+#601|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DRAGOVOLJAC d.d. Obala dr. Franje Tuđmana 13, 53270 Senj (31/10/2026)
+#755|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KAMP BUNICA V, vl. Nela Tomljanović Bunica 48, 53270 Senj (31/10/2026)
+#935|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT ŠKVER, vl.Mirna Kaštelan Ulica Filipa Vukasovića 5 53270 Senj (31/10/2026)
+Boutique Hotel Bura 45N (ex Libra)|h|4|39|Obala Dr. Franje Tuđmana 8 53270 Senj|53270|||||274
+Art|h|2|24|Obala kralja Zvonimira 4 53270 Senj|53270|||||397
+Meduza|h|4|14|Obala dr. Franje Tuđmana 13 53270 Senj|53270||1gk|1jc||601
+Apartman Erika|mh||||||1f9|1my|o
+Apartments MENDULA|mh|||Pijavica 4|53270||1m8|1ib|o
+Apartments SENJ|mh|||Vrataruša|||1mf|1ij|o
+BC Apartments|mh||||||1fp|1lr|o
+holiday house Jure Senj|mh||||||1hf|1kp|o
+Apartman Tomislav|ap|||Franje Račkog 35|53270||1g3|1n9|mo
+Apartment Mara|ap||||||1if|1jo|mo
+Apartment Roby|ap|||Ive Senjanina 17|53270||1kv|1ii|mo
+Appartement touristique (nom non renseigné)|ap||||||1kj|1iu|mo
+Bunica V|cp|2||Bunica 48 53270 Senj|53270||||m|755
+Izzy 2|ap|||Ulica Ivana Lenkovića 7|||1i1|1js|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j8|1k0|mo
+Villa Karamba|ap|||Ulica Filipa Vukasovića 34|53270||1jo|1j4|mo
+Škver|cp|2||Ulica Filipa Vukasovića 5 53270 Senj|53270||||m|935

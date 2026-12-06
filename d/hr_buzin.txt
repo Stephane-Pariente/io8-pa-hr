@@ -1,0 +1,4 @@
+@hr_buzin|45.6|15.8|hr|Buzin
+#97|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TUROPOLIS d.o.o. Cebini 33, 10010 Buzin (31/10/2026)
+Aristos|h|4|146|Cebini 33 10010 Buzin|10010||156|1i7||97
+Logistics Youth Centre|ah||||||183|1p4|o

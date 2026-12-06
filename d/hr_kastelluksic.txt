@@ -1,0 +1,9 @@
+@hr_kastelluksic|43.4|16.2|hr|Kaštel Lukšić
+#246|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BIRANJ d.o.o. Šetalište Miljenka i Dobrile 34, 21215 Kaštel Lukšić (31/10/2026)
+#558|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FOTEINOS d.o.o. Poljička cesta, Dočine 67, 21315 Duće (31/10/2026)
+#657|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GUJIĆ d.o.o. Lindlarska 43, 21215 Kaštel Lukšić (31/10/2026)
+Štacija|h|3|45|Šetalište Miljenka i Dobrile 34 21215 Kaštel Lukšić|21215||164|17y||246
+Riva (ex Villa Žarko)|h|3|16|Obala kralja Tomislava 7a 21215 Kaštel Lukšić|21215|||||558
+Roko|h|3|11|Lindlarska 43 21215 Kaštel Lukšić|21215|||||657
+Apartment "Zdravko"|ap||4|Sinokoše 48a|21215||17u|189|mo
+Villa Kućica|ch|||Put sv. Lovre od Ostroga 57|21215||17k|193|mo

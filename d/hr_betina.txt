@@ -1,0 +1,7 @@
+@hr_betina|45.1|14.1|hr|Betina
+#746|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BRODOGRADILIŠTE I MARINA d.o.o. Nikole Škevina 15, 22244 Betina (31/10/2026)
+#814|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BTP d.d. N. Škevina 15, 22244 Betina (31/10/2026)
+Betina|x|3||Nikole Škevine 15 22244 Betina|22244||1d3|13l|m|746
+Hôtel (nom non renseigné)|h||||||1d3|13m|mo
+Kosirina|cp|2||Kosirna bb 22244 Betina|22244||||m|814
+Plitka Vala|cp|2||Kralja Petra Krešimira IV 190 22244 Betina|22244||||m|814

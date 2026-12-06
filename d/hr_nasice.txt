@@ -1,0 +1,4 @@
+@hr_nasice|45.3|17.9|hr|Našice
+#230|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SLAVONKA d.d. Trg dr. Franje Tuđmana 3, 31500 Našice (31/10/2026)
+Park|h|3|49|Trg dr.Franje Tuđmana 4 31500 Našice|31500|||||230
+Hotel Park Našice|h|||Trg dr. Franje Tuđmana 4|31500||1h2|1h9|o

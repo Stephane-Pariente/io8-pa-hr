@@ -1,0 +1,5 @@
+@hr_klenovica|0|0|hr|Klenovica
+#743|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUJE d.d. Cesta 43. Istarske divizije 1, 51415 Lovran (31/10/2026)
+#816|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUJE d.o.o. Cesta 43. Istarske divizije 1, 51415 Lovran (31/10/2026)
+Klenovica|cp|3||Klenovica 51252 Klenovica|51252||||m|743
+Vila Lostura|ap|2||Zidinice 1a 51252 Klenovica|51252||||m|816

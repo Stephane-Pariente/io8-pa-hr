@@ -1,0 +1,11 @@
+@hr_turanj|43.8|15.3|hr|Turanj
+#452|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNTURIST HOTEL d.o.o. Narodni trg 2, 23000 Zadar (31/10/2026)
+#737|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANTONIO, Obrt za turizam, vl.Danilo Bezinović Jadranska cesta 121, 23207 Turanj (31/10/2026)
+Torretta Palace s depandansom I i depandansom II|h|4|22|Obala dr.Franje Tuđmana 132 23207 Turanj|23207|||||452
+Pansion Laguna|mh|||Jadranska turstička cesta 78|23207||1ba|tx|o
+Vila Mate|mh||||||1ax|u6|o
+turanj|h||||||1ai|uj|o
+Antonio|cp|2||Jadranska cesta 121 23207 Turanj|23207||||m|737
+Apartmani "Tourist Misulic" 098417-319|ap|||Put Kaštela 12|23207||1al|uo|mo
+BonaMare Apartments|ch|||Obala dr. Franje Tudjmana 21|23207||1bs|so|mo
+Апартаменты "Daniela"|ap|||Zadarska ulica 59A|||1av|u3|mo

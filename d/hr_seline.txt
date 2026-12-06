@@ -1,0 +1,19 @@
+@hr_seline|44.1|15.3|hr|Seline
+#872|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljski obrt ŠIME, vl.Šime Bucić Put Bucića 20 B, 23244 Starigrad (31/10/2026)
+Apartman Majta-Seline|mh||||||1ct|1dl|o
+Bartol|h||||||165|1uq|o
+Buratović|h||||||17a|18x|o
+Pansion Croatia|mh||||||1ee|1b0|o
+Sea Star Villa|mh||||||17i|17l|o
+Tamarix|h||||||17l|19k|o
+Villa Rajna|ap||7|Ulica Ante Starčevića 5b|23244||1dy|1bq|mo
+Ante|ap||||||1ch|1e5|mo
+Apartman Đani|ap||||||18t|1u3|mo
+Apartmani Zanić|ap|||Put Bucića 22a|23244||1cr|1he|mo
+Apartments Martom|ap||||||1e3|1ba|mo
+Appartement touristique (nom non renseigné)|ap||||||1f7|1af|mo
+Appartement touristique (nom non renseigné)|ap||||||1du|1c1|mo
+Appartement touristique (nom non renseigné)|ap||||||1f0|192|mo
+Appartement touristique (nom non renseigné)|ap||||||1cg|1es|mo
+Pisak|cp|3||Put Bunarića 47 23244 Seline|23244||||m|872
+Tijan Marija|ap||||||1eb|1b4|mo

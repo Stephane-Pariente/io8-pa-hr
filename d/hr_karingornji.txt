@@ -1,0 +1,9 @@
+@hr_karingornji|44.0|15.5|hr|Karin Gornji
+Apartmani Dora|mh||||||114|11a|o
+Apartmani Kiwi|mh|||XVII Ulica 5|23452||117|10q|o
+Apartmani Milić|mh|||XVII Ulica|23452||10t|116|o
+Apartmani Roko|mh||||||115|111|o
+Apartmani Sebelić|mh||||23452||11b|111|o
+Apartmani Stela|mh||||||10y|11a|o
+Casa Lavanda|ap|||Novo naselje 72|23450||11u|11q|mo
+Filipović|ch||||||10p|10q|mo

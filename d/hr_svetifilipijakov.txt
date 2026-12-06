@@ -1,0 +1,27 @@
+@hr_svetifilipijakov|43.8|15.3|hr|Sveti Filip i Jakov
+#90|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ILIRIJA d.d. Tina Ujevića 7, 23210 Biograd na moru (31/10/2026)
+#192|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNČANI RESORT d.o.o. Jadranska cesta 61, Sveti Filip i Jakov (31/10/2026)
+#729|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Ugostiteljsko turistički obrt ADRIA, vl.Denis Ćosić Put primorja 1, 23207 Sveti Filip i Jakov (31/10/2026)
+#802|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRIMORJE CAMPING, suvl. Dragica i Željko Morović Put primorja 54 c, 23207 Sv. Filip i Jakov (31/10/2026)
+#833|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARGARITA MARIS d.o.o. Ulica grada VUkovara 220, 10000 Zagreb (31/10/2026)
+#932|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EFFECTUS CAMPING d.o.o. Veslačka ulica 6, Zadar (31/10/2026)
+Villa Donat s depandansom|h|4|67|Liburnska 2, 23207 Sveti Filip i Jakov|23207|||||90
+Molum Hotel & Residence|h|5|60|Jadranska cesta 61, Sveti Filip i Jakov||||||192
+Pansion Čirjak|mh|3|21|Put Primorja 73|||18f|10i|o
+Apartmani-Park|mh|||Obala Kralja Tomislava 25|23207||195|xz|o
+Molum Hotel and Residences|h|||Jadranska cesta 61|23207||19i|xu|o
+Pansion Adria|mh||||||175|11x|o
+Vila "U Kali"|mh|||Iza sela 14|||18z|yg|o
+Villa Donat|h|4|||||192|z2|o
+Adria|cp|3||Put primorja 1 23207 Sveti Filip i Jakov|23207||||m|729
+Apartmani Barbarosa|ap||||||17t|118|mo
+Apartments Vodopija|ap|||Put Primorja 107b|||184|114|mo
+Appartement touristique (nom non renseigné)|ap||||||175|12d|mo
+Ineta|ap||||||18c|10k|mo
+Kamp Primorje|cp|3||Put primorja 54 c 23207 Sveti Filip i Jakov|23207||||m|802
+Luna|ap|||Liburnska 11|23207||192|yu|mo
+Margarita Maris|x|3||Put Primorja 131 23207 Sveti Filip i Jakov|23207||||m|833
+Smirna|ap|4|||||17q|113|mo
+Viktorija|ap|||Put Primorja 75|||18d|10i|mo
+Villa Toni|ap|3||Put Primorja 14|||18h|103|mo
+Đardin|cp|2||Put primorja 4, Sveti Filip i Jakov|||||m|932

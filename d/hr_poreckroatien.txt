@@ -1,0 +1,7 @@
+@hr_poreckroatien|45.0|13.4|hr|Poreč, Kroatien
+Hotel Laguna Istra|h||||||1jf|1hi|o
+Hotel Laguna Parentium|h|||Zelena laguna 6|52440||1ko|1g1|o
+Hotel Parentium|h||||||1kn|1g5|o
+Hotel Plavi|h||||||1jt|1h2|o
+Laguna Gran Vista|h||||||1jo|1hb|o
+Laguna Molindrio|h|4|||||1jy|1hs|o

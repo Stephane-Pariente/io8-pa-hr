@@ -1,0 +1,10 @@
+@hr_marijabistrica|45.9|16.0|hr|Marija Bistrica
+#178|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SALVE REGINA - MARIJA BISTRICA d.o.o. Trpinjska 9, 49246 Marija Bistrica (31/10/2026)
+Kaj|h|4|65|Zagrebačka bb 49246 Marija Bistrica|49246|||||178
+Bluesun Hotel Kaj|h|||Zagrebačka bb|49246||sr|x6|o
+Bluesun Hotel Kaj|h|4|||||sn|wl|o
+Appartement touristique (nom non renseigné)|ap||||||1ln|1od|mo
+King's Lodge|ch||||||1ns|1md|mo
+Motel (nom non renseigné)|mo||||||15f|sf|mo
+Ruralna kuća za odmor Cecilija|ch|||Globočec 157|49246||tt|1fm|mo
+Villa Kopjar|ch||||||1qa|1qj|mo

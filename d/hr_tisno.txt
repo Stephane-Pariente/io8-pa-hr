@@ -1,0 +1,22 @@
+@hr_tisno|43.6|15.5|hr|Tisno
+#182|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL BOROVNIK d.o.o. Trg Šime Vlašića 3, 22240 Tisno (31/10/2026)
+#682|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MALE VOLE do.o., Kroz Smrdečac 5, Split (31/10/2026)
+#792|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LULA d.o.o., Kanalski put 1, Zagreb (31/10/2026)
+#793|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LULA d.o.o. Kanalski put 1, Zagreb (31/10/2026)
+#859|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VULIN COMMERCE d.o.o. Dr. Blaža Jurišića 11, 23211 Drage (31/10/2026)
+Borovnik s depandansom|h|4|62|Trg Šime Vlašića 3 22240 Tisno|22240|||||182
+Tisno|h||9|Zapadna Gomilica 8, Tisno||||||682
+Apartments Roko|h|||Ante Rastovca 8|22240||1k0|12y|o
+Black Pearl Suites|mh||||||1kv|113|o
+Borovnik|h|||Trg Dr. Šime Vlašića 3|||1j7|139|o
+Heritage Hotel Tisno|h|||Zapadna gomilica 8|||1jl|136|o
+Jezera Village|mh||||||1ht|z0|o
+Pansion Gina|mh||||||1jw|12m|o
+Pansion Nikola|mh||||||1ko|11a|o
+Plava Laguna|h|||Put Jazine 33|||1k7|11x|o
+Apartman Waikiki|ap|||Uska ulica 16|22240||1j2|13k|mo
+Apartment Bella Vista|ap||||||1jk|14v|mo
+Apartments Antonio|ap|||Put Jazine 37|||1k9|11t|mo
+Hostin (ex Rastovac)|ap|3||Petrića glava 34 22240 Tisno|22240||||m|792
+Hostin Tisno (ex Rastovac)|cp|3||Petrića glava 34 22240 Tisno|22240||||m|793
+Oaza|cp|3||Uvala Lučica, Modrave 22240 Tisno|22240||||m|859

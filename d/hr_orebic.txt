@@ -1,0 +1,113 @@
+@hr_orebic|42.8|17.0|hr|Orebić
+#47|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AMINESS d.d. Škverska 8, Novigrad (31/10/2026)
+#326|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NICE HOLD d.o.o., Obala dr. Franje Tuđmana 42a, Orebić (31/10/2026)
+#394|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : FOOD&TOURIST SERVICE j.d.o.o., Šetalište kralja Petra Krešimira IV 15, Orebić (31/10/2026)
+#652|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL KATARINA OREBIĆ d.o.o. Bana Josipa Jelačića 3, Stanković (Orebić) (31/10/2026)
+#697|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RIVIJERA OREBIĆ d.o.o. Bana Josipa Jelačića 3, 20250 Orebić (31/10/2026)
+#732|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Obrt za ugostiteljstvo, ribarstvo i iznajmljivanje ronilačke opreme ADRIATIC, vl. Antonio Mikulić (31/10/2026)
+#778|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CAMPING DALMATIA OREBIĆ d.o.o. Cvjetno naselje 49, Korčula (31/10/2026)
+#856|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VIGANJ COMMERCE d.o.o. Viganj bb, 20267 Viganj (31/10/2026)
+#916|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKI OBRT KAMP VALA, vl.Mario Matković Postup 69, 20250 Orebić (31/10/2026)
+Orsan Maradiso Hotel by Aminess (ex Orsan Hotel by Aminess)|h|3|97|Šetalište Petra Krešimira IV 29 20250 Orebić|20250|||||47
+Aminess Younique Bellevue hotel (ex Bellevue)|h|4|38|Šetalište kralja Petra Krešimira Iv br. 13 20250 Orebić|20250|||||47
+Hotel Crystal|h|4|30|Obala dr. Franje Tuđmana 42a, Orebić||||||326
+Villa Julija|h|2|25|Kralja Petra Krešimira IV 15 20250 Orebić|20250|||||394
+Hotel Katarina (ex Indijan)|h|5|11|Škvar 2 20250 Orebić|20250|||||652
+Villa Korta Katarina (ex Villa Katarina)|h|5|8|Bana Josipa Jelačića 3 20250 Orebić|20250|||||697
+Aminess Vival Grand Azur|h|4||Šetalište Kralja Petra Krešimira IV 107|20250||1ck|18w|o
+Aminess Younique Bellevue Hotel|h|||Šetalište Kralja Petra Krešimira IV IV 13|20250||1cf|19t|o
+Apartmani Ruvo|mh|||Šetalište kneza Domagoja 49|20250||1cr|1gc|o
+Bellevue Maradiso Casa by Aminess|mh||||||1cj|1a1|o
+Bellevue Maradiso Village by Aminess|mh|||Šetalište kralja Petra Krešimira IV 13|20250||1cf|19o|o
+Holiday Home Luna|mh|||Šetalište kneza Domagoja 41|20250||1cr|1ga|o
+Hotel Indijan|h||||||1cp|1ap|o
+Orsan Maradiso Hotel by Aminess|h|||Šetalište Kralja Petra Krešimira IV 29|20250||1cj|17t|o
+Villa Antonio|h||||||1cv|1sj|o
+Villa Miirma, Family Medak|mh||||||1cx|1eh|o
+Villa Vrgorac|h||||||1ck|12w|o
+Adriatic|cp|4||Mokalo 6 20250 Orebić|20250||||m|732
+Apartament Ekica|ap||||||1dc|1el|mo
+Apartament Haus Heidi|ap|2|||||1dk|1db|mo
+Apartman|ap||||||1dc|1df|mo
+Apartman Harfa|ap|3|||||1d1|1er|mo
+Apartman Jasenka|ap||||||1d1|1de|mo
+Apartman Mare ***|ap|3|||||1d6|1er|mo
+Apartman Maria|ap|3|||||1e3|1fr|mo
+Apartman Marić|ap||||||1dg|1br|mo
+Apartmani|ap||||||1dn|1c0|mo
+Apartmani Goran Orebic|ap||||||1cx|1di|mo
+Apartmani Iva|ap||||||1dr|1gm|mo
+Apartmani Jadran|ap||||||1cq|1ai|mo
+Apartmani Jerry|ap|||Dr. Ante Starčevića 2a|||1ci|1fc|mo
+Apartmani Jerry/Bradicic|ap|||Dr. Ante Starčevića 2|||1ch|1fb|mo
+Apartmani Katalinić|ap||||||1du|1gy|mo
+Apartmani Klinci|ap|3|||||1d4|1dd|mo
+Apartmani Kristina|ap||||||1d1|1bb|mo
+Apartmani Marijela|ap||||||1dg|1cr|mo
+Apartmani Nata|ap||||||1e9|1hx|mo
+Apartmani Orion|ap||||||1d9|1cp|mo
+Apartmani Pretner|ap||||||1cv|1gf|mo
+Apartmani Villa Roso|ap||||||1d1|1bf|mo
+Apartmani Villa Sally|ap||||||1d1|1bd|mo
+Apartmani jurkovic|ap||||||1ck|139|mo
+Apartmani marko|ap||||||1cl|136|mo
+Apartment Colonia|ap||||||1co|1af|mo
+Apartment Eva|ap||||||1cm|14m|mo
+Apartments Duršanka|ap||||||1cn|1a0|mo
+Apartments Marijan Sea & Pine Paradise|ap||||||1co|19y|mo
+Apartments Tomašević|ap|3|||||1cw|1gc|mo
+Apartments Šurjak|ap||||||1cn|1an|mo
+Apartments „Borovina”|ap||||||1cp|1a0|mo
+Appart|ap||||||1f7|1hz|mo
+Appartement touristique (nom non renseigné)|ap||||||1ct|1c8|mo
+Appartement touristique (nom non renseigné)|ap||||||1d4|1ej|mo
+Appartement touristique (nom non renseigné)|ap||||||1df|1ga|mo
+Appartement touristique (nom non renseigné)|ap||||||1cv|1a6|mo
+Appartement touristique (nom non renseigné)|ap||||||1dl|1e8|mo
+Appartement touristique (nom non renseigné)|ap||||||1cl|14m|mo
+Appartement touristique (nom non renseigné)|ap|4|||||1d1|1db|mo
+Appartement touristique (nom non renseigné)|ap|4|||||1dz|1fs|mo
+Appartement touristique (nom non renseigné)|ap||||||1dh|1es|mo
+Appartement touristique (nom non renseigné)|ap||||||1cm|13y|mo
+Appartement touristique (nom non renseigné)|ap||||||1cv|1gh|mo
+Appartement touristique (nom non renseigné)|ap||||||1cu|1b1|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1di|1am|mo
+Appartement touristique (nom non renseigné)|ap||||||1dh|1dd|mo
+Appartement touristique (nom non renseigné)|ap||||||1d3|1du|mo
+Appartement touristique (nom non renseigné)|ap||||||1dd|1bq|mo
+Appartement touristique (nom non renseigné)|ap||||||1f0|1ce|mo
+Appartement touristique (nom non renseigné)|ap||||||1ek|1ci|mo
+Appartement touristique (nom non renseigné)|ap||||||1dr|137|mo
+Appartement touristique (nom non renseigné)|ap||||||1ea|17x|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1dn|1h0|mo
+Appartement touristique (nom non renseigné)|ap|3|||||1dr|1gj|mo
+Appartement touristique (nom non renseigné)|ap||||||1de|1fd|mo
+Appartement touristique (nom non renseigné)|ap||||||1ea|1gi|mo
+Casa Anica|ch||||||1cy|12w|mo
+Dalmata Camping|cp|3||Ulica bana Josipa Jelačića 4, Orebić|||||m|778
+Hôtel (nom non renseigné)|h||||||1cs|1bt|mo
+IK apartaments|ap|3|||||1df|1de|mo
+Kuca za odmor|ap||||||1dj|1eb|mo
+Kuća za odmor|ap||||||1f5|1cb|mo
+Lidia-Jomi apartmani|ap||||||1de|1by|mo
+Lulak Family Apartments|ap||||||1cx|1ba|mo
+Nevio Camping|cp|4||Dubravica bb 20250 Orebić|20250||||m|856
+Ruža|ap|3|||||1cx|1e6|mo
+Stevi Anton Apartments|ap||||||1fa|1i6|mo
+Studio Apartman|ap|3|||||1d1|1dy|mo
+Studio apartman|ap||||||1di|1bz|mo
+Vala|cp|4||Postup 69 20250 Orebić|20250||||m|916
+Vila Claudia|ap||||||1ds|1gf|mo
+Vila Nina|ap|||Podvlaštica 10|20250||1fe|1ib|mo
+Villa Agnes|ap||||||1d0|1b8|mo
+Villa Andrea|ap||||||1cn|1a8|mo
+Villa Charlotte|ap||||||1ec|1gn|mo
+Villa Iva Apartmani|ap||||||1co|1ax|mo
+Villa Korta Katarina|ap||||||1dx|1hu|mo
+Villa Ljuba|ap||||||1cz|1eh|mo
+Villa Melita|ap||||||1cw|1gi|mo
+Villa Orebić|ap||||||1e5|1i4|mo
+Villa Perna|ap||||||1ck|13q|mo
+Villa Roza|ap||||||1du|1gi|mo
+Villa Vidić|ap||||||1d6|1ek|mo
+Villa Viktorija|ap||||||1dp|1h0|mo

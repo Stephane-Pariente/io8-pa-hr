@@ -1,0 +1,43 @@
+@hr_rovisce|45.7|16.6|hr|Rovišće
+Apartments-rooms Ivana Bjelovar|mh||||||1gg|208|o
+Hotel "Central" Art’aeria|h||||||1is|1vj|o
+Sobe Prišlin|h||||||1gn|1qj|o
+Turniški HQ|mh||||||1n0|1yv|o
+Apartman "House of Tea"|ap||||||1jx|1tl|mo
+Apartman 19-14|ap||||||1iy|1us|mo
+Apartman Agava-Vaclavek|ap||||||1e5|22t|mo
+Apartman H8|ap||||||1iw|1uy|mo
+Apartman Kod mlina|ap||||||1kq|1v6|mo
+Apartman Korzo|ap||||||1iq|1va|mo
+Apartman Matea|ap||||||1ms|1pw|mo
+Apartman Murić - Ena|ap||||||1mo|1xh|mo
+Apartman Tušek|ap||||||1dv|22z|mo
+Apartman Vita|ap||||||1iv|1t5|mo
+Apartmani Borik|ap||||||1kz|1tx|mo
+Apartmani Kočiš|ap||||||1mq|1q6|mo
+Apartmani Marušić|ap||||||1n4|1qn|mo
+Apartmani Matic|ap||||||1kj|1v5|mo
+Apartment Vinia|ap||||||1qc|2a1|mo
+Barbara|ap||||||1ir|1sz|mo
+Central Park|ap||||||1jk|1vj|mo
+Eleco Apartments|ap||||||1ll|20c|mo
+Happiness|ap||||||1d6|23y|mo
+Hôtel (nom non renseigné)|h||||||1uy|1e9|mo
+KM therooms|ap||||||1h1|1qs|mo
+Kuća za odmor "Starlight"|ap||||||1lg|1zp|mo
+Kuća za odmor Car|ap||||||198|1ak|mo
+Kuća za odmor Krolo|ap||||||1x4|28p|mo
+Kuća za odmor Marof|ap||||||18q|1a2|mo
+Lidija|ap||||||1dg|23q|mo
+Lovrić|ap||||||1rq|1fk|mo
+Marinac|ap||||||1l9|2m1|mo
+Place 4 You|ap||||||1me|1yv|mo
+Pukec|ap|||Ulica Matije Gupca 10|43212||1vw|z3|mo
+Raiva|ap|||Ulica Stjepana Radića 30|43212||1vg|zg|mo
+Sobe Baron|ap||||||1vq|28n|mo
+Sobe Matić|ap||||||1jy|1wh|mo
+Sobe Mrak|ap||||||1dx|22u|mo
+Sobe Zorić|ap||||||1kt|1zk|mo
+Treasure Hunters Academy|ap||||||1jb|1xr|mo
+Varadero Studio Apartman|ap||||||1j6|1wk|mo
+Vila Matić|ap|||Maglenča 101K|||1mc|2kj|mo

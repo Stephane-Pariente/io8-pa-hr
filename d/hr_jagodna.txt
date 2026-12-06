@@ -1,0 +1,13 @@
+@hr_jagodna|43.0|16.5|hr|Jagodna
+APARTMANI & KAMP LILI - recepcija|mh|||Podjagodna 5|||10n|uz|o
+Apartmani Carić|mh||||||zh|12r|o
+Apartmani Lučić|mh||||||zd|12w|o
+Apartmani Plaza|mh||||||ze|12t|o
+Apartments Lili|mh|||Podjagodna 5|21465||10i|vd|o
+Arpina|mh||||||z7|13e|o
+Isabella|mh||||||z5|13t|o
+Paklina|mh||||||z5|13z|o
+ApartmentsDunja2|ap|3|5||||z8|13q|mo
+Ap. Dunja|ap|3|4||||z6|13o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z9|12z|mo
+Villa Conte|ap||||||zh|13j|mo

@@ -1,0 +1,5 @@
+@hr_dugaresa|0|0|hr|Duga Resa
+#282|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SAJOMA d.o.o. Petrakovo brdo 23/a, 47250 Duga Resa (31/10/2026)
+#424|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL VINCENTINUM d.o.o. Vrapčanska 114, 10000 Zagreb (31/10/2026)
+Frankopan|h|3|37|Petrakovo brdo 23/a 47250 Duga Resa|47250|||||282
+Vincentinum s depandansom|h|3|24|Novigrad na Dobri 17 47250 Duga Resa|47250|||||424

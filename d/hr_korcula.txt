@@ -1,0 +1,46 @@
+@hr_korcula|42.8|16.9|hr|Korčula
+#47|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AMINESS d.d. Škverska 8, Novigrad (31/10/2026)
+#573|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EMTEZE d.o.o. Stubička 99, 10000 Zagreb (31/10/2026)
+#813|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BROD-TURIST d.o.o. Trg pobjede 30, 35000 Slavonski Brod (31/10/2026)
+Aminess Liburna Hotel (ex Liburna)|h|4|112|Šetalište Frana Kršinića 102 20260 Korčula|20260|||||47
+Marko Polo Maradiso by Aminess s depandansom (ex Marco Polo)|h|4|103|Šetalište Frana Kršinića 33 20260 Korčula|20260|||||47
+Korsal|h|4|15|Šetalište Frana Kršinića 80 20260 Korčula|20260|||||573
+Aminess Younique Korčula Heritage Hotel (ex Aminess Korčula Heritage Hotel - ex Korčula de La Ville)|h|5|11|Obala dr. Franje Tuđmana 5 20260 Korčula|20260|||||47
+Dragan's Den Hostel|ah||10|Ulica 91 5|20260||152|1vd|o
+Aminess Liburna Hotel|h|||Put od luke 17|20260||17c|1uj|o
+Ante's House|mh|||Buculin b.b.|||18f|1ss|o
+Apartmani Ardelić|ah||||||191|1tf|o
+Apartment D&P|mh|||Ulica 96|||14y|1wi|o
+Apartments Tri žala|mh|3||Tri žala 962|20260||19j|1hf|o
+Apartments Veselka|h||||||zj|1zq|o
+Borik|h||||||xt|237|o
+Guesthouse Franica|mh|||Marinka Gjivoja 4|20260||18l|1su|o
+Hostel Caenazzo|ah|||Trg Sv. Marka 12|20260||18z|1tl|o
+Hotel Komodor|h||||||1cu|1t0|o
+Hotel Lumbarda|h||||||y7|23q|o
+Katija & Egon|mh|||Hrvatske bratske zajednice 64|20260||18c|1t4|o
+Konoba Bebić|mh||||||zn|22l|o
+Korculapa|mh|||Ulica 56 1|||156|1t5|o
+Kuća za odmor|mh|3|||||19n|1hf|o
+Lešić Dimitri Palace|h|||Don Pavla Pose 1-6|20260||18x|1tt|o
+Marko Polo Maradiso Hotel by Aminess|h|||Šetalište F. Kršinića 33|20260||176|1u0|o
+Pecotic Guesthouse|mh||||||193|1rp|o
+Sofka|mh||||||13e|1v1|o
+Villa Depolo|mh||||||18u|1sd|o
+Villa Sole|mh|||Soline 710|||149|1yx|o
+Aminess Vival Port 9 Resort (ex Port 9)|x|4|176|Dubrovačka cesta 19 20260 Korčula|20260||||m|47
+Aminess Planet Camping Port 9 Resort (ex Kalac)|cp|2||Dubrovačka cesta 19a 20260 Korčula|20260||||m|47
+Aminess Vival Port9 Residence|ap|4|||||16h|1wf|mo
+Anita|ap||||||14y|1ws|mo
+Apartmani Brajković|ap||||||1cp|1u3|mo
+Apartmani Jadra|ap||||||1cm|1uk|mo
+Apartmens “Ela & Roko” family Ojdanić|ap|||Cvijetno naselje 2a|20260||18o|1sh|mo
+Apartment Emilija|ap|||Bernarda Bernardi 28|20260||18n|1s2|mo
+Appartement touristique (nom non renseigné)|ap||||||19h|1hz|mo
+Appartement touristique (nom non renseigné)|ap||||||1cn|1u8|mo
+Guest house Korunić|ap|||Ulica hrvatske bratske zajednice 5|||18h|1t6|mo
+Hôtel (nom non renseigné)|h||||||xs|236|mo
+Korčula|cp|2||Dubrovačka cesta 4 20260 Korčula|20260||18s|1tj|m|813
+Maison d'hôtes (nom non renseigné)|mh||||||19j|1hd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19r|1gs|mo
+Studio Apartman TEDY|ap|||Ulica hrvatske bratske zajednice 13|||18f|1t7|mo

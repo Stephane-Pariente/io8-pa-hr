@@ -1,0 +1,10 @@
+@hr_kraljevica|45.1|14.4|hr|Kraljevica
+#159|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRAN HOTELI d.d. Strossmayerova 1, 51000 Rijeka (31/10/2026)
+#327|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DALMONT- TURIZAM d.o.o. Banj 52, 51262 Kraljevica (31/10/2026)
+#919|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GODO PRODUKCIJA d.o.o. Kosirnikova 4, 10000 Zagreb (31/10/2026)
+Kraljevica|h|2|30|Strossmayerova 33 51262 Kraljevica|51262||1bu|1bs||327
+Hostel Bordada|ah|||Ulica palih boraca 4|||1cg|1b2|o
+Uvala Scott|h|||Uvala Grabrova 37|51262||16r|1d2|o
+B&B Lidia|ap|||Fara 6|51262||1d8|1bj|mo
+Oštro|cp|3||Oštro 16 51262 Kraljevica|51262||||m|159
+Villa Dora|ap|3||Šetalište Vladimira Nazora 20 51262 Kraljevica|51262||||m|919

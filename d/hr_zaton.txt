@@ -1,0 +1,59 @@
+@hr_zaton|42.5|15.0|hr|Zaton
+#317|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUXE VIEW d.o.o. Na Ratu 3A, Zaton (31/10/2026)
+#597|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT LEKAVSKI, vl. Zdravko Lekavski Dražnikova 15, 23232 Zaton (31/10/2026)
+#928|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TURISTHOTEL d.d. Obala kneza Branimira 6, 23000 Zadar (31/10/2026)
+#929|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŽIŽA d.o.o. Trg Gabrijela Cvitana bb, 22215 Zaton (31/10/2026)
+Hotel M|h|4|31|Na Ratu 3A, Zaton||||||317
+Lekavski|h|3|14|Dražnikova 15, Zaton-Nin 23232 Zaton|23232|||||597
+Apartmani Tonina|mh||||||1g5|nje|o
+Apartments Boris|mh||||||1g8|njb|o
+Apartments Fig&Olive|mh||||||1g3|nji|o
+Apartments Francesca|mh||||||1fq|nje|o
+Apartments Ivo Batinić|mh||||||1gc|njb|o
+Melanie Apartments|mh||||||1ft|njg|o
+Onk'l Ivan|h||||||db8|1ci|o
+Paradis Apartments|mh||||||1fm|njh|o
+Sunset Apartments|mh||||||1fn|nje|o
+The Admiral|h|||Trg Gabrijela Cvitana 6|22215||9xb|6ch|o
+Vila Ivanka|mh|||22|20235||1ir|ngf|o
+Villa Amelie|mh||||||1fs|nj7|o
+Villa Ana|mh||||||1g6|nja|o
+Villa Lanterna|mh||||||1g1|nja|o
+Villa Marijeta|mh||||||1fz|nj8|o
+Villa Orlando's dream|mh||||||1g6|njh|o
+Villa Paradiso 2|h||||||1fq|njh|o
+Villa Plantis|mh||||||1fq|nj8|o
+Villa Toni|mh||||||1g1|njf|o
+Villa Vacanza|mh||||||1fo|nj9|o
+Zamagna|mh|||Obala Stjepana Radića 45|20235||1jw|nh8|o
+Holiday home Tica|ch||4|Brig od Grede 8a|23232||d8n|19k|mo
+Villa Arabella|ch||4|Brig od Grede 8a|23232||d8n|19k|mo
+-|ch|||Punta II 5|23232||d93|19a|mo
+-|ch|||Punta II|23232||d91|19a|mo
+Apartmani Dalmatia|ap||||||dac|1bv|mo
+Apartmani Janković|ap|3||Punta II 6|23232||d96|197|mo
+Apartmani Jela|ap|3||Punta III 20|23232||d93|18v|mo
+Apartmani Litnoga|ap||||||9w6|6f3|mo
+Apartmani Željka|ap|3||Punta III 12|23232||d98|190|mo
+Apartments Vesna|ap|||Šetalište kneza Branimira 30|||db8|1ak|mo
+Appartement touristique (nom non renseigné)|ap|3||Punta III 11|23232||d91|18z|mo
+Chalet (nom non renseigné)|ch|4||Punta V 22|23232||d8r|191|mo
+Chalet (nom non renseigné)|ch|||Brig od Grede 6|23232||d8l|19n|mo
+Chalet (nom non renseigné)|ch|||Punta III 10|23232||d99|191|mo
+Chalet (nom non renseigné)|ch|||Punta V 45|23232||d8u|18g|mo
+Chalet (nom non renseigné)|ch|||Put Pliše 50|23232||d8p|1ae|mo
+Chez Collette|ap|||Punta III 1|23232||d97|194|mo
+Fabulous house B|ap|||Brig od Grede 7|23232||d8j|19m|mo
+Janković|ap|3||Punta III 3|23232||d96|193|mo
+Luxe Apartment Nikolina|ap|||Soline 15a|||1iw|ngn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fx|nj9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fi|njg|mo
+Victoria|ap|||Punta III 18|23232||d94|18x|mo
+Villa Aenona|ch|||Punta V 6b|23232||d8l|19h|mo
+Villa Ardura|ch|||Punta V 6c|23232||d8l|19k|mo
+Villa Lila|ch|4||Punta III 24|23232||d8z|18r|mo
+Villa Marie|ch|||Punta V 4b|23232||d8j|19d|mo
+Villa Salsola|ch|||Punta V 6|23232||d8m|19f|mo
+Villa Teuta|ch|3||Punta IV 1|23232||d8u|193|mo
+Zaton|x|4||Dražnikova 76t 23232 Zaton|23232||||m|928
+Zaton|x|2||Dobri Dolac bb 22215 Zaton|22215||||m|929

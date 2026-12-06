@@ -1,0 +1,5 @@
+@hr_pobri|45.2|14.2|hr|Pobri
+Room Sandra|h|||Ulica 43. istarske divizije 23|51211||18x|ww|o
+Maison d'hôtes (nom non renseigné)|mh||||||16r|ut|mo
+Pobri Apartmani Put Pubovo 2|ap|||Put Pubovo 2|||17s|vx|mo
+Villa Stijena und Haus Lavanda|ch|||Pobarska cesta 14a|51211||17j|va|mo

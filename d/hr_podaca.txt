@@ -1,0 +1,10 @@
+@hr_podaca|43.0|17.1|hr|Podaca
+#65|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UVALA BOROVA PODACA d.o.o. Zrinsko Frankopanska 2, 21320 Baška Voda (31/10/2026)
+#851|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UVALA BOROVA PODACA d.o.o., Lučica 21, Podaca (31/10/2026)
+Apartmani Pansion Franka|h|4|10|Blatnice 3|21335||xo|1nq|o
+Odmaralište Zaostrog - Sisak|ah|||Obala hrvatskih domoljuba 37|||12p|1ej|o
+Morenia|x|4|183|Kapeć bb 21335 Podaca|21335||107|1fr|m|65
+Apartments Tilda|ap||||||xp|1o4|mo
+Apartments Šantić|ap||||||xy|1m5|mo
+Appartement touristique (nom non renseigné)|ap||||||y7|1lr|mo
+Morenia Camping Podaca|cp|4||Lučica 23, Podaca|||||m|851

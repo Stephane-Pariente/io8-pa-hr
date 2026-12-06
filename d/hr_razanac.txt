@@ -1,0 +1,11 @@
+@hr_razanac|44.0|15.2|hr|Ražanac
+#339|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VILA 4m d.o.o. Ulica Mirka Miošića hrvatskog erudita i enigmata (1956-2017) 325, 23248 Ražanac (31/10/2026)
+#874|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SAGA ELEKTRONIK, obrt za ugostiteljske usluge, vl. Andreas Stošić Rtina I 183, Rtina (31/10/2026)
+Vila 4m|h|4|29|Ulica Mirka Miošića hrvatskog erudita i enigmata (1956-2017) 325, 23248 Ražanac,|23248|||||339
+Apartmani Magdalena|mh||||||1z9|s2|o
+Jardin|ap||1|Rudići 38|23248||234|14s|mo
+Apartments Leon|ap|||Ražanac III 1|23248||272|13a|mo
+Appartement touristique (nom non renseigné)|ap||||||1bo|1d4|mo
+Appartement touristique (nom non renseigné)|ap||||||1cl|1d8|mo
+Planik|cp|2||Ražanac 58, Ražanac|||||m|874
+Vila 4M|ap|4||Ulica Mirka Miošića hrvatskog erudita i enigmata (1956-2017) 325, Rtina, Ražanac|||||m|339

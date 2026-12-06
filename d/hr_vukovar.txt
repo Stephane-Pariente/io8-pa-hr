@@ -1,0 +1,12 @@
+@hr_vukovar|45.2|18.8|hr|Vukovar
+#249|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : STOP-VUKOVAR d.o.o. J. J. Strossmayera 17, 32000 Vukovar (31/10/2026)
+Lav|h|3|44|Josipa Jurja Strossmayera 18 32000 Vukovar|32000|||||249
+Pansion Vila Vanda Vukovar|h||13|Dalmatinska ulica 3|32000||140|1l0|o
+Hostel 101 Dalmatinac|ah|||Ulica Europske unije 11|32000||157|1k4|o
+Noćko|mh||||||14o|1hm|o
+Vacation house Erovac|mh||||||155|1cy|o
+Vila Rosa|mh|||Rukavine 2B|||15m|1l7|o
+Biser Dunava|ap|||Osječka ulica 11|32000||13e|1pf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16t|1cx|mo
+San|ap||||||14p|1hf|mo
+Studio Apartman Franka|ap||||||1da|17d|mo

@@ -1,0 +1,9 @@
+@hr_jadranskaturistickacesta|0|0|hr|Jadranska turistička cesta 24D Drage
+#757|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BUQEZ VITA d.o.o. Ul. dr. Blaža Jurišića 5 Drage (31/10/2026)
+#758|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CALIMERO, obrt za iskope i zemljane radove, vl. Melinda Barešić Kralja Kolomana 3, Drage (31/10/2026)
+#774|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CASPER, obrt za turiszam, suvl. Ante Barešić i Hrvoje Škrinjar Kralja Kolomana 3, Drage (31/10/2026)
+#779|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DALMATINO, obrt za ugostiteljstvo, vl. Jasmina Barešić Jadranska turistička cesta 22A, Drage (31/10/2026)
+Buqez Vita|cp|2||Jadranska turistička cesta 24D Drage|||||m|757
+Calimero|cp|3||Jadranska turistička cesta 24A Drage|||||m|758
+Casper|cp|3||Jadranska turistička cesta 24 Drage|||||m|774
+Dalmatino|cp|3||Jadranska turistička cesta 22A Drage|||||m|779

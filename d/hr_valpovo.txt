@@ -1,0 +1,9 @@
+@hr_valpovo|45.4|18.3|hr|Valpovo
+#293|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT HOTEL VILLA VALPOVO, vl.Milica Milec Bana J. Jelačića 1, 31550 Valpovo (31/10/2026)
+#623|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : KREATIVNO UGOSTITELJSTVO d.o.o. Franje Kuhača 10, Osijek (31/10/2026)
+#709|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RESTORAN PARK, obrt za ugostiteljstvo, vl. Vjekoslav Bošnjak Ive Lole Ribara 10, Valpovo (31/10/2026)
+Villa Valpovo|h|4|36|Bana J.Jelačića 1 31550 Valpovo|31550||1yv|z5||293
+Walpo|h||13|Trg kralja Tomislava 1, Valpovo||||||623
+Hotel Park|h|4|6|Ive Lole Ribara 10, Valpovo||||||709
+Anica - sobe za iznajmljivanje|mh||||||26b|u1|o
+Termia|h||||||1e7|18j|o

@@ -1,0 +1,57 @@
+@hr_malinska|44.9|14.3|hr|Malinska
+#83|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : G.P.P. MIKIĆ d.o.o. Pušća 131, 51513 Omišalj (31/10/2026)
+#136|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BYDER PROJEKTIRANJE d.o.o. Rova 33, 51511 Malinska (31/10/2026)
+#231|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Hotelijerstvo, turizam PINIA, zajednički obrt za ugostiteljstvo, trgovinu i usluge, vl. Josip i Ivica Turčić Porat 31/1, 51511 Porat (31/10/2026)
+#245|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : OBRT HOTELIJERSTVO, TURIZAM PINIA, vl. Josip Turčić Porat bb, 51511 Malinska (31/10/2026)
+#271|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MIKONOS HOTELI d.o.o. Obala 40, 51511 Malinska (31/10/2026)
+#422|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARGARET d.o.o. Porat 25, 51511 Malinska (31/10/2026)
+#453|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROVA ugostiteljstvo i trgovina, vl. Ivica Krnčević Rova bb, Malinska (31/10/2026)
+Malin|h|4|161|Kralja Tomislava 23 51511 Malinska|51511|||||83
+Riva|h|5|49|Obala 56 51511 Malinska|51511|||||231
+Pinia|h|4|45|Porat 31/1 51511 Malinska|51511|||||245
+Adria|h|3|39|Obala 40 51511 Malinska|51511|||||271
+Villa Margaret|h|4|24|Porat 25 51511 Malinska|51511||1px|1hy||422
+Vila Rova|h|4|22|Rova 28 51511 Malinska|51511||1o3|1n9||453
+Apartmani Cvelic|mh|||Porat 13|51511||1po|1hu|o
+Apartmani Mara-Malinska|mh|||Ulica Pavus II 15|51511||1ok|1s4|o
+Blue waves resort|h|||Ulica Rova 33|51511||1o2|1ma|o
+Hadrie A|mh|||Rova|||1nz|1mi|o
+Hadrie Villas D|mh||||||1nv|1md|o
+Holiday house Santina|mh|||Ivana Micetica Martina 24|51511||1of|1pq|o
+Malinska|h|||Ulica Branka Fučića 20|||1oe|1rl|o
+Panorama Deluxe|mh|||Ulica Grič 5|||1nq|1m9|o
+Pension|mh|||Dubašljanska 59|51511||1q3|1rh|o
+Vila Milčetić|mh|||Ulica Rova 26|51511||1o0|1nc|o
+Villa More|mh|||9a|||1nk|1mt|o
+Villa Palma|mh|||9|||1nu|1lb|o
+Villa Poseidon|mh|||Ulica Grič 9|||1ns|1m4|o
+Villa Prova 1|h|||Rova 23|51511||1nw|1mw|o
+Blue Waves (ex Riu Blue Waves)|x|4|97|Rova 33 51511 Malinska|51511||||m|136
+Apartman Celebrini|ap||||51511||1pi|1hv|mo
+Apartman Mar|ap|||Obala 10|||1pr|1qc|mo
+Apartmani Bogović|ap|||Odvojak Ulice Slavka Pančića 3|||1p9|1rk|mo
+Apartmani Dujmović|ap|||Porat 50|51511||1p3|1hq|mo
+Apartmani Skandi|ap|||Samoborska Ulica 14|51511||1px|1sf|mo
+Apartment Draga 1|ap|||Ulica Palih Boraca 4|||1pa|1qg|mo
+Apartment Draga 2|ap|||Ulica Palih Boraca 4a|||1pa|1qd|mo
+Apartment Karamarko|ap|||Dubašljanska 61|51511||1p9|1qk|mo
+Apartment Morea|ap|||Zidarići 10|51511||1ne|1od|mo
+Apartments/Rooms "Lavanda"|ap||||||1ng|1ow|mo
+Appartement touristique (nom non renseigné)|ap||||||1n4|1u9|mo
+Appartement touristique (nom non renseigné)|ap||||||1ru|1vh|mo
+Hôtel (nom non renseigné)|h||||||1ow|1pq|mo
+Ivanka|ap|||Kvarnerska ulica 31|||1pg|1s8|mo
+Kamelija apartmani|ap|||Odvojak Kvarnerske ulice 6|||1pd|1rt|mo
+Kuca Za|ch|||13e|51511||1d6|159|mo
+Lucija|ap||||||1q4|1gz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nn|1mm|mo
+Malinska Green Apartments|ap||||||1su|1ri|mo
+Officinalis - Family Vacation House - Island Krk, Croatia|ch|||70/10|51511||1fs|14c|mo
+Olivari Studio 2|ap||||||1ox|1ox|mo
+Rose|ap||||||1or|1su|mo
+Villa Frajona|ap|||Lina Bolmarcica 6|51511||1pt|1qq|mo
+Villa Futura|ap|||Rova 25|51511||1nt|1mw|mo
+Villa Gita|ch|||Ulica Pavus 20|||1od|1ta|mo
+Villa Rustika|ap|||Ulica Pavus II 15|51511||1oh|1s5|mo
+Wabi Sabi Resort|ap|||15c|||1cz|158|mo
+apartmani Špoljar|ap|||Miroslava Celebrini 16|||1o1|1ip|mo

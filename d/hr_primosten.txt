@@ -1,0 +1,35 @@
+@hr_primosten|43.4|15.8|hr|Primošten
+#31|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRIMOŠTEN HOTELI d.o.o. Raduča 11, Primošten (31/10/2026)
+#731|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRIMOŠTEN d.d., Raduča 11, Primošten (31/10/2026)
+Zora|h|3|268|Raduča 11, Primošten|||1gk|xl||31
+Kamenar|mh||9|Rudina biskupa Josipa Arnerića 5|22202||1fn|xy|o
+Villa Sunset|mh||4|Kamenar 9c|22202||1fu|154|o
+APARTMANI Milisa L|mh|||Bilo magistrala 17|22202||1qs|x8|o
+Apartament Petković|mh||||||1nn|z9|o
+Apartmani Prcela 1|mh|||Bilo lokvica 32|22202||1rb|x2|o
+Apartmani Prcela 2|mh|||Bilo lokvica 70|22202||1r5|xc|o
+Apartmani Stipe & Karmela Fuštin|mh||||||1nr|y1|o
+Apartment Slava|mh|||Ribarska ulica 12|22202||1f7|xl|o
+Apartments Belvedere Bilo|mh|||Bilo Lokvica 52|22202||1r8|xb|o
+Apartments Jambrović|mh||||||1nm|za|o
+Apartments Silvija|mh|||Rupe 24|22202||1gp|105|o
+Apartments-Rooms VESNA|mh|||Ulica Grgura Ninskog 28A|22202||1g0|yr|o
+Golden Rays Luxury Resort|h|4|||||1jg|y4|o
+Kuča Dane|mh|||Podakraje 28|22202||1f9|xv|o
+Mulberry Stonehouse|mh|||Put murve 28|22202||1fd|xp|o
+Slani|mh|||Ulica sv. Jurja 16A|22202||1fn|xs|o
+Stara Vila|mh|||Ribarska ulica 14|22202||1f7|xl|o
+Vila Knez|mh||||||1j4|yt|o
+Vila Primo|h|||Splitska ulica 21|22202||1g4|zy|o
+Villa Lorenta|mh||||||1nh|zk|o
+Villa Primosten|mh||||||1nq|z9|o
+Villa Sunray 1|mh||||||1h0|114|o
+Villa Sunray 2|mh||||||1gz|116|o
+Adriatic|cp|3||Huljerat 1/a 22202 Primošten|22202||||m|731
+Apartmani Residence Bepi Malugio|ap|||Raduča 3|22202||1gd|yh|mo
+Apartment Sunshine|ap|||Glavićice 27a|22202||1h8|z2|mo
+Apartments Robert|ap||||||1qv|xy|mo
+Tepli Bok Jurić|ap||||||1j6|yy|mo
+Vila Ankora|ap|||Plat 15|22202||1gf|10t|mo
+Villa Sisa|ap|||Ulica bana Josipa Jelačića 37|22202||1fo|z8|mo
+vila Rina|ap|||Dalmatinska ulica 20|22202||1h5|yl|mo

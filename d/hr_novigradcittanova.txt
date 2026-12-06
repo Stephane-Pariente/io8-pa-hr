@@ -1,0 +1,6 @@
+@hr_novigradcittanova|45.2|13.4|hr|Novigrad - Cittanova
+#353|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BLU MARE HOTELS d.o.o. Ulica Zidine 14 - Via delle Mura 14, Novigrad - Cittanova (31/10/2026)
+Blu Mare Hotel|h|4|27|Ulica Zidine 14 - Via delle Mura 14, Novigrad - Cittanova|||wh|185||353
+Santa Marija|mh||||||w7|194|o
+Appartments Tomato|ap|3|||||vx|18t|mo
+Villa Verde|ap||||||w6|192|mo

@@ -1,0 +1,5 @@
+@hr_jadranskacestabbklenovic|44.9|14.7|hr|Jadranska cesta bb Klenovica
+#816|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LUJE d.o.o. Cesta 43. Istarske divizije 1, 51415 Lovran (31/10/2026)
+Villa Mate|mh||||||1fu|168|o
+Kozica|cp|3||Jadranska cesta bb Klenovica|||17c|1bl|m|816
+Villa Antonia|ap|3|||||1g6|15y|mo

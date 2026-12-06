@@ -1,0 +1,35 @@
+@hr_rakovica|44.8|15.5|hr|Rakovica
+#142|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MACOLA U.O., vl. Željko Orešković Josipa Jovića 75, 53230 Korenica (31/10/2026)
+#291|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ROTOKOR d.o.o. Grabovac 102, 47245 Rakovica (31/10/2026)
+#316|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Javna ustanova Nacionalni park Plitvička jezera Josipa Jovića 19, 53231 Plitvička Jezera (31/10/2026)
+#390|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : U.O. BELVEDERE, vl. Igor Palčić Veli Brig 20, 23250 Pag (31/10/2026)
+#475|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UGOSTITELJSKI OBRT DEGENIJA, vl. Marijan Lončar Selište Drezničko bb, 47245 Rakovica (31/10/2026)
+#540|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : Obrt za prijevoz i trgovinu, vl.Milan Sabljak Grabovac 173, 47245 Rakovica (31/10/2026)
+Palcich|h|4|25|Čatrnja 166a 47245 Rakovica|47245||16j|134||390
+Degenija|h|4|20|Selište Drežničko 57a 47245 Rakovica|47245|||||475
+16 Lakes|h|4|16|Grabovac 173 47245 Rakovica|47245|||||540
+Apartman Viktorija|mh||||||1lm|163|o
+Apartment Pavlić|h||||||1g4|14t|o
+Apartments Sabljak|mh|||Rakovica 13|47245||1h8|16c|o
+Arblić|mh|||Selište Drežničko 54|||15t|11x|o
+Guest House Hodak|mh|||Oštarski Stanovi 140|47245||1qp|14c|o
+Guesthouse Šebalj|mh|3||235|47245||1e7|157|o
+House Betty|mh||||||1af|16y|o
+House Giga|mh||||||1hh|165|o
+Pansion Vuković|mo|||Selište Drežničko 14|47245||12y|102|o
+Ranch Jelov Klanac|mh||||||1jc|u2|o
+Villa & Restaurant Sedra|h|||Irinovac 155|47245||19a|178|o
+Villa-Restaurant "Plitvička Sedra"|h||||||190|17i|o
+Wisteria|mh||||||1i1|15h|o
+Zrinka House|mh|||Grabovac 209|||1bn|16c|o
+Plitvice Holiday Resort|x|4|36|Grabovac 102 47245 Rakovica|47245||1ca|14r|m|291
+Appartement touristique (nom non renseigné)|ap||||||154|123|mo
+Chalet (nom non renseigné)|ch||||||1c2|14l|mo
+Chalet (nom non renseigné)|ch||||||1cd|14x|mo
+Chalet (nom non renseigné)|ch||||||15u|13y|mo
+Holiday Park Macola|cp|3||Grabovac 105 47245 Rakovica|47245||||m|142
+Hôtel (nom non renseigné)|h||||||190|17b|mo
+Korana|cp|3||Čatrnja 167, 47245 Rakovica|47245||||m|316
+Plitvice Holiday Resort (ex Turist)|cp|4||Grabovac 102 47245 Rakovica|47245||||m|291
+Plitvice room Ivan shepar|ap||||||157|123|mo
+Rooms Luka|ap||||||15h|12b|mo

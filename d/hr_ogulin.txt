@@ -1,0 +1,7 @@
+@hr_ogulin|0|0|hr|Ogulin
+#455|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MCR d.o.o. I.G.Kovačića 1, 47300 Ogulin (31/10/2026)
+#456|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MCR d.o.o., Ivana Gorana Kovačića 1, Ogulin (31/10/2026)
+#666|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MADIG-MREŽNICA d.o.o. Salopek selo 2, 47300 Ogulin (31/10/2026)
+Frankopan|h|4|21|I.G.Kovačića 1 47300 Ogulin|47300|||||455
+Frankopan|h|4|21|Ivana Gorana Kovačića 1, Ogulin||||||456
+Klek|h|3|10|Otok oštarijski 51 47300 Ogulin|47300|||||666

@@ -1,0 +1,4 @@
+@hr_saborsko|44.8|15.3|hr|Saborsko
+#768|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PRIMAVERA PLITVICE d.o.o. Mrežnički brig 79A, Duga Resa (31/10/2026)
+Camping Primavera Plitvice|cp|4||Saborsko bb, Saborsko|||1cx|1ii|m|768
+Maison d'hôtes (nom non renseigné)|mh||||||1a1|1pf|mo

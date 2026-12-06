@@ -1,0 +1,5 @@
+@hr_ika|0|0|hr|Ika
+#538|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : IKA BELLEVUE d.o.o. Primorska 16, 51414 Ika (31/10/2026)
+#559|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MAREVISTA 9 d.o.o. Ulica Ljudevita Posavskog 7A, Sesvete (31/10/2026)
+Villa Schubert (ex Ika)|h|4|17|Primorska 16 51414 Ika|51414|||||538
+Riva Retreat Luxury Boutique Hotel & Spa (ex Ikador Luxury Boutique Hotel & Spa)|h|5|16|Ulica Viktora Cara Emina 1A, 51414 Ika|51414|||||559

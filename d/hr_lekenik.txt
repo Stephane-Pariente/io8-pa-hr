@@ -1,0 +1,6 @@
+@hr_lekenik|45.4|15.9|hr|Lekenik
+#403|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARE NOSTRUM d.o.o. Brežane Lekeničke 24, 44272 Lekenik (31/10/2026)
+#404|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : MARE NOSTRUM d.o.o., Brežane Lekeničke, Lekenik (31/10/2026)
+Hotel Dvorac Jurjevec|h|4|24|Jurjevac 41 44272 Lekenik|44272||1g8|1sv||403
+Hotel Dvorac Jurjevec|h|4|24|Jurjevac 41, Lekenik|||1g8|1sv||404
+Imanje Tomašić|mh|||Podvornička cesta 6|||1k9|19r|o

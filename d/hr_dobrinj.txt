@@ -1,0 +1,18 @@
+@hr_dobrinj|45.0|14.4|hr|Dobrinj
+#898|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TRUMM d.o.o. Kralja Tomislava 19, 51511 Malinska (31/10/2026)
+Holiday House Dobrinj|mh||2|Dobrinj 112|51514||101|1kt|o
+Villa Eva|h|3|||||1f5|1mp|o
+The Blue House Apartments|ap||3|Cizici 338b|51514||184|1j8|mo
+Appartement touristique (nom non renseigné)|ap||1|Dobrinj 162|51514||zs|1kq|mo
+Apartman Irena|ap||||||zy|1no|mo
+Apartment Sunshine|ap|||Stari put 99|51511||15g|1nh|mo
+Appartement touristique (nom non renseigné)|ap||||||1ey|1mu|mo
+Insula Aurea Apartments|ap|||Klimno 28a|51514||177|1p5|mo
+Mali Raj|ap|||16b|51514||134|1ty|mo
+Slamni|cp|4||Klimno 8a 51514 Dobrinj|51514||||m|898
+Three sisters|ap||||||1f2|1mx|mo
+VSG Resort|ap|||Klimno 169b|51514||17s|1rj|mo
+Villa Kimonka|ap|||Klimno 38|51514||179|1p5|mo
+Villa Lente|ap|||20|||133|1wi|mo
+Villa Niko vacation start here|ap||||||1f1|1mr|mo
+Villa Ulika|ch|||Kras 125A|51511||tl|1kc|mo

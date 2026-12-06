@@ -1,0 +1,102 @@
+@hr_hvar|43.0|16.3|hr|Hvar
+#18|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNČANI HVAR d.d. Ive Miličića 3, 21450 Hvar (31/10/2026)
+#244|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : SUNČANI HVAR d.d., Hvar, Ive Miličića 3 (31/10/2026)
+#342|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : CROATIA - HVAR d.o.o. Ulica Vlade Avelinija 7, 21450 Hvar (31/10/2026)
+#579|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : GRIP d.o.o., Sveti Marak 2, Hvar (31/10/2026)
+#610|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : POKRIVENIK d.o.o. Gdinj 197, Gdinj (31/10/2026)
+#671|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ORVAS d.o.o. Leopolda Mandića 10, 21204 Dugopolje (31/10/2026)
+#691|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SATULIJA, obrt za turizam, ugostiteljstvo i trgovinu, suvl. Marin Čikeš i Mate Udovičić Hvarskih bratovština 4, 21450 Hvar (31/10/2026)
+#847|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JELKOM d.o.o. Vrboska Vrboska bb, 21463 Vrboska (31/10/2026)
+Amfora, Hvar Grand Beach Resort|h|4|330|Biskupa Jurja Dubokovića 5 21450 Hvar|21450|||||18
+Adriana, Hvar Spa Hotel (ex Adriana marina hotel and SPA,ex Adriatic)|h|4|62|Obala Fabrika 28 21450 Hvar|21450|||||18
+Delfin, Hvar Harbourcourt Hotel (ex Delfin)|h|2|55|Obala Fabrika 36 21450 Hvar|21450|||||18
+Riva Marina (ex Riva Hvar Yacht Harbour Hotel)|h|4|50|Riva 27 21450 Hvar|21450|||||18
+Palace Elisabeth Hvar Heritage Hotel|h|5|45|Trg Sv. Stjepana 5, Hvar||||||244
+Palace Elisabeth Hvar Heritage Hotel (ex The Palace)|h|5|45|Trg Sv. Stjepana 5 21450 Hvar|21450|||||18
+Croatia|h|3|28|Vlade Avelinija 5 21450 Hvar|21450|||||342
+Beachbay Hvar Hotel (Dalmacija-Hvar Villa hotel s depandansom)|h|4|21|Šetalište put Križa 13, Hvar||||||18
+Park|h|4|15|Sveti Marak 2, Hvar|||1c3|136||579
+Timun|h|3|14|Pokrivenik 21450 Hvar|21450|||||610
+Pharia|h|3|10|Put Podstina 1 21450 Hvar|21450||1cb|10f||671
+Villa NORA Hvar|h|4|9|Frane Primija 2 2|21450||1c0|13m|o
+Dea|h|4|8|Hvarskih bratoviština 4 21450 Hvar|21450|||||691
+Adriana|h||||||1bu|12n|o
+Apartmani Juka|mh||||||190|1g1|o
+Apartmani Krešić|mh|||Ivana Buzolića 12|||1az|14v|o
+Apartments Prandel|mh||||||15q|1mx|o
+Bodul|h||||||1a3|14f|o
+Casa Poseidon|mh|||Ulica uvala Velo Zaraće 12|||15o|1n1|o
+Dalmacija|h||||||1b3|13i|o
+Dink's Place Hostel|ah|||Ive Roića 5|21450||1aj|157|o
+Galeb|h||||||1a4|13x|o
+Green Lizard|ah|||Domovinskog rata 13|21450||1az|14n|o
+Hostel Marinero|ah|||Sveti Marak 9|||1c0|130|o
+Hostel Villa Zorana|ah|||Domovinskog rata 20|21450||1an|14m|o
+Hotel Croatia*** Hvar|h|||Ulica Vlade Avelinija 7|21450||1bz|10q|o
+Hotel Delfin|h|2||Obala Fabrika 36|21450||1bn|12h|o
+Hotel Palace|h||||||1c2|13a|o
+Hotel Riva|h||||||1bf|13a|o
+Hotel Teranea|h||||||1a9|16j|o
+Hvar Old Town Boutique|ah||||||1c1|132|o
+Hvar Out Hostel|ah|||Kroz Burak 23|21450||1bh|13d|o
+Hvar de luxe apartments|mh||||21450||1as|160|o
+J&B Holiday House|mh||||||1cm|zs|o
+Jagoda Bracanović's House|mh|||Šime Buzolića Tome 21|21450||1b7|140|o
+Kapa hostel|ah|||Martina Vučetića 11|21450||1a0|14r|o
+Laguna Lozna|mh||||||1iw|15c|o
+Luka's Lodge|ah|||Šime Buzolića Tome 75|21450||1b8|14k|o
+Pharos|h||||||1bu|11x|o
+PineTree|mh||||||19i|152|o
+Podstine|h||||||1cm|ze|o
+Rooms & Apartments Tepša|mh|||Jakova Dujmovića 5|21450||1cd|14d|o
+Sunny Elza|mh|||Martina Vučetića 7|||1a0|14y|o
+The Shaka Hostel|ah|||Marina Blagaića 8|21450||1b4|14v|o
+The White Rabbit Hostel|ah|||Stjepana Papatave 6|21450||1bs|13g|o
+Villa Bak|mh||||||15p|1n3|o
+Villa Kate|mh||||||166|1mc|o
+Villa Mili|h||||||1ae|15f|o
+Villa Rosmarinus|mh|||Ivana Božitkovića 30|21450||1cm|zp|o
+Villa Skansi|ah|||Domovinskog rata 18|21450||1an|14k|o
+Villa Tania|mh||||||1a3|168|o
+Youth Hostel Villa Marija|ah|||Lucije Rudan 7|21450||1ai|15s|o
+Pharos, Hvar Bayhill|x|4|130|Dinka Kovačevića 10 21450 Hvar|21450||||m|18
+Sirena (ex Sirena - Beachwood resort)|x|3|126|Dr. Oresta Žunkovića 1 21450 Hvar|21450||||m|18
+Kampanel 10|ap||4|Jurja Novaka 10|21450||1bq|13x|mo
+Kampanel apartments and room Hvar|ap||4|Jurja Novaka 8|21450||1bq|13w|mo
+Aparments Majić|ap||||||1b9|151|mo
+Apartmani Antonia|ap||||||1ao|14j|mo
+Apartmani Barčot|ap|||Hanibala Lucića 18|21450||1bj|14i|mo
+Apartmani Ivušić|ap||||||1at|14w|mo
+Apartmani Jakić|ap||||||1b3|14y|mo
+Apartmani Katarina|ap||||||1a4|145|mo
+Apartmani Katijs|ap|||Skaline od Gojave 13|21450||1c4|138|mo
+Apartmani Luma|ap||||||19y|16j|mo
+Apartmani Vrankovic|ap|||Kroz Burak 89|21450||1ax|14e|mo
+Apartment House Tonko|ap|||Vicka Butorovića 28|21450||1bl|145|mo
+Apartment Marija Bracanovic|ap||||||1c3|127|mo
+Apartment place2stay|ap||||||1b3|15c|mo
+Apartments Arbanasic|ap|||Šime Buzolića Tome 59|21450||1bc|14e|mo
+Apartments Fora|ap|||Demetrija Hvarskog 1|21450||1ae|14l|mo
+Apartments Novak Ciko|ap|3||Marina Blagaića 2|21450||1b0|14t|mo
+Apartments Pera|ap|||Braće Božitković 2|21450||1ao|15z|mo
+Apartments Rogosic|ap||||||1c5|11u|mo
+Apartments Štefica|ap|||Ivana Buzolića 31|21450||1ap|15d|mo
+Appartement touristique (nom non renseigné)|ap||||||1b3|13y|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Ivana Božitkovića 16|||1cg|zy|mo
+BenJak|ap||||||1al|15y|mo
+City centar room Olivia|ap|||Jurja Novaka 6a|21450||1bq|13v|mo
+D&s|ap||||||1ah|15j|mo
+House Kokolo|ap|||Ive Roića 38|21450||1a7|169|mo
+JesLiving Hvar|ap||||||1ca|12x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15q|1my|mo
+Maison d'hôtes (nom non renseigné)|mh||||||166|1m8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Molo bonda  15|||1gm|1g1|mo
+Mimi|ap|||Ulica Hanibala Lucića 6a|||1bs|14d|mo
+Nicolina|ch||||||17h|wt|mo
+NoMADS|ap||||||1ao|15g|mo
+Nudist|cp|2||21450 Hvar|21450||||m|847
+Patak's place|ap|||Put Podstina 14|21450||1cd|zy|mo
+Rooms & Kitchens Vinka Tudor|ap|||Ulica Jelke Bučić 20|21450||1b8|13q|mo
+Rooms Carpe Diem Hvar|ap|||Šime Buzolića Tome 44|||1b8|13w|mo
+Villa Milton Hvar|ap|||Ulica Jelke Bučić 14|||1b8|13t|mo
+Vira|cp|4||Vira bb 21450 Hvar|21450||||m|18

@@ -1,0 +1,32 @@
+@hr_rogoznica|43.3|15.8|hr|Rogoznica
+#257|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : KRUŠČICA d.o.o. Mažuranićevo šetalište 1, 21000 Split (31/10/2026)
+#297|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LAGUNA TRADE d.o.o. Uvala Soline bb, 22203 Rogoznica (31/10/2026)
+#513|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TATAMI PLUS d.o.o. Put Žnjana 3/H, 21000 Split (31/10/2026)
+Frapa (ex Marina Hotel Resort Frapa)|h|4|35|Uvala Soline 1 22203 Rogoznica|22203|||||297
+Perla|h|4|28|Ulica Šibenska Luka 9 22203 Rogoznica|22203|||||257
+Marina Frapa Resort Rogoznica- Hotel Kopno|h|4|21|Uvala Soline 1|22203||1s4|18m|o
+Hotel Life|h|4|18|Rtić bb 22203 Rogoznica|22203|||||513
+Marina Frapa Resort Rogoznica- Hotel Otok|h|4|17|Uvala Soline 1|22203||1sc|18q|o
+Apartmani Ines|mo|||lozica IV 52|22203||1vb|162|o
+Apartmani Martin|mh|||Sapinih doca 2|||1tc|1a1|o
+Apartmani Roje|mh||||||1t7|199|o
+Apartment Deer|mh|||Viška 19b|22203||1t8|1b0|o
+Apartment Nirvana|mh|||Ražanj 127|22203||1ll|1ct|o
+Apartments Lucija|mh|||Nova ulica X 42|22203||1ts|1bt|o
+Apartments Mima|mh|||Put starog sela 12|||1uw|194|o
+Dvor|mh|||Obala kneza Domagoja 98|||1r6|1aw|o
+Riva House|mh|||Ribarska ulica 2|22203||1qy|1b2|o
+Villa Azure|mh||||||1jr|1cs|o
+Apartmani Dama|ap||||||1jh|1c2|mo
+Apartmani Malis|ap||||||1oe|1g5|mo
+Apartmani SARA|ap|||Ražanj 188|22203||1ld|1bz|mo
+Apartments Goles|ap|||Podglavička 9|||1sw|1ax|mo
+Apartments Ruzmarin|ap|||Kopara 10|22203||1qi|1c4|mo
+Apartments Zdenka|ap|||Rtić 6|||1w9|14j|mo
+Appartements Mate Veic|ap|||Zdrilo 19|||1uy|1ee|mo
+Estella Villa|ap||||||1ti|1cg|mo
+Hôtel (nom non renseigné)|h||||||1sn|18l|mo
+Racica|ap||||||1qo|1c8|mo
+Tihana Apartments|ap||||||1ur|17j|mo
+Villa Branka|ap|||Ždrilo 23|22203||1uv|1ep|mo
+Villa Salvia|ap|||Trogirska ulica 59|||1qh|1cj|mo

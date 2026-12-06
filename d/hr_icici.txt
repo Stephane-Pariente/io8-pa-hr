@@ -1,0 +1,11 @@
+@hr_icici|45.2|14.1|hr|Ičići
+#37|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LIBURNIA RIVIERA HOTELI d.d. Ulica maršala Tita 198, 51410 Opatija (31/10/2026)
+#863|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RIVIJERA PLUS d.o.o. Radnička cesta 80, 10000 Zagreb (31/10/2026)
+Hotel Ičići (ex Hotel Giorgio II)|h|4|180|Liburnijska 1 51414 Ičići|51414|||||37
+Sealeven Hotel & Residences|h|5|85|Liburnijska ulica 2|51414||wn|1gm|o
+Apartman Buila|mh||||||wq|1ft|o
+Hotel Ika|h||||||tl|1eg|o
+Hotel Ičići|h|||Liburnijska ulica 1|||wo|1h1|o
+Villa Vosilla|mh|||Maršala Tita 226a|||xb|1i1|o
+Kolmanić|ap|||Brdo 18|||ut|1ds|mo
+Opatija Camping|cp|2||Liburnijska 46 51414 Ičići|51414||||m|863

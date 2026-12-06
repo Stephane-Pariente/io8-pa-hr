@@ -1,0 +1,7 @@
+@hr_grebastica|43.5|15.8|hr|Grebaštica
+Big Apartments|mh|||Bašelovići 12|22010||13e|18b|o
+Jerko Bačelič|h||||||11w|1av|o
+Roko|mh||||||11k|19h|o
+Vesna apartments|mh|||Grebaštica Donja 65|22000||11o|1a7|o
+Apartmani Jurkovic|ap|3||Ulica Donji Banovci 197|22000||11x|192|mo
+Apartments Svetin|ap|||Put vatrogasaca 13|22000||128|1a4|mo

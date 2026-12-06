@@ -1,0 +1,13 @@
+@hr_rakalj|44.8|13.9|hr|Rakalj
+Appartement touristique (nom non renseigné)|ap||||||1f3|129|mo
+Cottage Gabriella|ap|||Dalmatinska ulica 100a|||1ds|14w|mo
+Venera|ap||||||1et|14a|mo
+Villa ABBA|ap||||||1fg|13c|mo
+Villa Ari|ap|||Dalmatinska ulica 95 b|||1dj|14i|mo
+Villa Bellavu|ap||||||1f4|12b|mo
+Villa Giovanna|ap||||||1f0|12d|mo
+Villa Lavanda|ap|||Dalmatinska ulica 106|||1dl|157|mo
+Villa Miculina|ap||||||1f0|12e|mo
+Villa Nalani|ap||||||1ff|139|mo
+Villa Oliva|ap|||Dalmatinska ulica|||1di|14g|mo
+Villa Veronica|ap||||||1f6|11u|mo

@@ -1,0 +1,5 @@
+@hr_jurandvor|44.8|14.6|hr|Jurandvor
+B&B Vesna Mrakovčić|mh|||Draga Bašćanska 29|||1ha|xs|o
+Apartmani Marija|ap||||51523||1d9|11y|mo
+Apartments Pogorilić Anđelka|ap|||Jurandvor 161|51523||1d2|123|mo
+Villa Maja|ch|4|||||1cj|zu|mo

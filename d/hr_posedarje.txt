@@ -1,0 +1,14 @@
+@hr_posedarje|44.0|15.2|hr|Posedarje
+#364|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BRALA d.o.o. Braće Dežmalj 26, 23242 Posedarje (31/10/2026)
+Lucija|h|3|26|Braće Dežmalj 26 23242 Posedarje|23242|||||364
+Aparthotel Castrum Novum|h|||E. Kotromanic b.b., 23312, Novigrad (Dalmacija), Хорватия|||1ge|2o7|o
+Apartmani Stanka|mh||||||1vi|2ld|o
+Villa Pavlinka|h||||23242||1np|2du|o
+Apartments Agrijan|ap||||||1or|2o1|mo
+Appartement touristique (nom non renseigné)|ap||||||1my|23e|mo
+Appartement touristique (nom non renseigné)|ap||||||1mz|22g|mo
+Appartement touristique (nom non renseigné)|ap||||||1fs|1ii|mo
+Appartement touristique (nom non renseigné)|ap||||||1w8|2mh|mo
+Chalet (nom non renseigné)|ch||||||1wb|2le|mo
+Hôtel (nom non renseigné)|h||||||1h8|1pb|mo
+Villa SeaSunset|ch|||Ulica Ante Base 5|||1w8|2np|mo

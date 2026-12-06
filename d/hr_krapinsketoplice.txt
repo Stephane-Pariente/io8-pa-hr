@@ -1,0 +1,14 @@
+@hr_krapinsketoplice|45.9|15.7|hr|Krapinske Toplice
+#421|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : iVIZIJA d.o.o. Miramarska cesta 107, 10000 Zagreb (31/10/2026)
+Villa Magdalena|h|4|24|Mirna ulica 1 49217 Krapinske Toplice|49217|||||421
+Apartmani Toplice|mh||||||1hf|11q|o
+Jakop Hof|mh||||||1m8|ws|o
+Šturmanova klet|mh||||||1nf|15d|o
+Apartmani Polanščak|ap||2|Ulica Ljudevita Gaja 47|49217||1j2|12j|mo
+Dragec|ch||||||1os|163|mo
+Golub|ch||||||1uj|12u|mo
+Jagica|ch|||Hršak breg|||1or|168|mo
+Jana|ch||||||1op|166|mo
+Klet Imbra|ch||||||1om|166|mo
+Lac|ch||||||1ot|165|mo
+Mica|ch||||||1os|167|mo

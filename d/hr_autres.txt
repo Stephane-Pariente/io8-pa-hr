@@ -1,0 +1,9 @@
+@hr_autres|42.2|16.1|hr|Croatie
+#726|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : (31/10/2026)
+2*|h|5||||||||726
+3*|h|5||||||||726
+4*|h|5||||||||726
+5*|h|4||||||||726
+Alem|h||||||||o
+Palagruža|mh||||||1hh|17a|o
+1|x|5|||||||m|726

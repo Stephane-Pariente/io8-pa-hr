@@ -1,0 +1,7 @@
+@hr_preko|43.9|15.0|hr|Preko
+#179|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PREKO d.o.o. Vrulja 2, Preko (31/10/2026)
+Hotel Preko Ugljan Island, Curio Collection by Hilton|h|4|65|Na mulu 14|23273||1e3|1ga|o
+Preko Ugljan, Curio Collection by Hilton|h|4|65|Na mulu 14, Preko||||||179
+Apartmani Ines|mh||||||1dq|1g3|o
+Rooms Mediterranean Gardens|mh|3||Sorićev dvor 2|||1eo|1ew|o
+Rusev B&B|ap||||||1ed|1fg|mo

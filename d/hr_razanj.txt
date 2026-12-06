@@ -1,0 +1,6 @@
+@hr_razanj|43.4|15.8|hr|Ražanj
+Villa Rosanda|mh|||ljoljinica 56|||w4|1f3|o
+Villa Speranda|mh|||Ražanj 245|22203||uh|1c4|o
+Apartments Wave|ap||||||vm|1ej|mo
+Villa Kata|ch||||||vg|1ej|mo
+Villa Sunset|ch||||||vl|1ee|mo

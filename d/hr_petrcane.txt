@@ -1,0 +1,17 @@
+@hr_petrcane|44.0|15.0|hr|Petrčane
+#25|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : INTERMOD d.o.o., Zadar, Biogradska 70 Biogradska 70, 23000 Zadar (31/10/2026)
+#42|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : PUNTA SKALA d.o.o. Zrinsko-Frankopanska 38, 23000 Zadar (31/10/2026)
+#435|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TURIZAM PETRČANE d.o.o. I. ulica 5/c, 23231 Petrčane (31/10/2026)
+Pinija|h|4|307|Ulica V br 1a 23231 Petrčane|23231||1dz|185||25
+Diadora|h|5|230|Punta Skala bb 23231 Petrčane|23231|||||42
+Falkensteiner Hotel & Spa Iadera|h|5|210||23231||1ib|148|o
+Iadera|h|5|210|Punta Skala 23231 Petrčane|23231|||||42
+Petrčane|h|4|23|7 Ulica br. 4 23231 Petrčane|23231||1fr|18h||435
+Apartments Parać|h||||||1g3|189|o
+Falkensteiner Family Hotel Diadora|h||||||1hp|15k|o
+Falkensteiner Residences Senia|h||||||1hx|14u|o
+Villa Katarina|mh||||||1fw|182|o
+Apartmani Malić|ap|||Ulica I 5C|23231||1ha|15s|mo
+Apartmani Maloka|ap|||Ul. I 2B|23231||1hc|166|mo
+Apartmani Roto|ap|||Ulica XII 3|23231||1g7|18w|mo
+Guest House Punta Gržan|ap||||||1fp|18e|mo

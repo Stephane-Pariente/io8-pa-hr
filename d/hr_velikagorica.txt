@@ -1,0 +1,15 @@
+@hr_velikagorica|45.5|15.9|hr|Velika Gorica
+#242|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : DOMABU d.o.o. Rakarska 1/A, Velika Gorica (31/10/2026)
+#332|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MC-ULTIMAKS d.o.o. Rakarska 18, 10410 Velika Gorica (31/10/2026)
+#432|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL GARNY PLESO d.o.o. Nikole Tesle 48F, 10410 Velika Gorica (31/10/2026)
+#509|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : EUROINŽINJERING d.o.o. Fausta Vrančića 12, 10410 Velika Gorica (31/10/2026)
+Garden Hill|h|4|45|Rakarska 1A 10410 Velika Gorica|10410|||||242
+Royal Airport|h|4|30|Šandora Bešćanskog 8, Pleso 10410 Velika Gorica|10410|||||332
+Hotel Pleso s depandansom (ex Garny)|h|3|23|Mikulčićeva 7a 10410 Velika Gorica|10410|||||432
+Dream s depandansom|h|3|18|Fausta Vrančića 12 10410 Velika Gorica|10410|||||509
+Bijela ruža|h|3|||||1nc|1cs|o
+Ivac Inn Zagreb Airport Hotel|h||||||1s7|19a|o
+Phoenix|h||||||1ge|1my|o
+Prenoćište Pleška|mh|||Pleška|||1pl|1c5|o
+Apartment Luna near Zagreb Airport|ap||1|Ulica Marina Getaldića 7|10410||1mi|18i|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cr|1at|mo

@@ -1,0 +1,20 @@
+@hr_njivice|45.0|14.4|hr|Njivice
+#12|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI NJIVICE d.o.o. Primorska cesta 30, 51512 Njivice (31/10/2026)
+#409|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : NJIVICE MIRAMARE d.o.o. Ribarska obala 4, 51512 Njivice (31/10/2026)
+Aminess Magal Hotel (ex Beli Kamik)|h|3|375|Primorska cesta 40 51512 Njivice|51512|||||12
+Aminess Veya Hotel (ex Jadran)|h|3|223|Primorska cesta 29 51512 Njivice|51512|||||12
+Miramare|h|4|24|Ribarska obala 4 51512 Njivice|51512|||||409
+Apartments Hanka|mh|||Ulica Gromačine 17|51512||168|138|o
+Capalija Misel|mh|||Mate Balote 4|51512||17u|135|o
+Magal hotel by Aminess|h||||||1ax|15a|o
+Veya Maradiso Hotel by Aminess|h||||||19y|143|o
+Aminess Atea Camping Resort (ex Njivice)|cp|4||Primorska cesta 41 51512 Njivice|51512||||m|12
+Apartman Mariana|ap|||Cvjetni Trg 13|51512||16p|12j|mo
+Apartmani Villa Kalinić|ch|||Ulica Gromačine 24|51512||15v|12z|mo
+Apartment Blazi Njivice|ap|||Vladimira Nazora 3|51512||192|148|mo
+Appartement touristique (nom non renseigné)|ap|||Omladinska 12|51512||18b|13w|mo
+Chalet (nom non renseigné)|ch|||Dr. Zdravka Kučića|51512||18d|136|mo
+Maison d'hôtes (nom non renseigné)|mh|||Vladimira Nazora 30|51512||195|14k|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica Gromačine 8|||16c|135|mo
+Maslina Apartmani Sobe|ap||||||19e|13g|mo
+Petra|ap||||||15u|12t|mo

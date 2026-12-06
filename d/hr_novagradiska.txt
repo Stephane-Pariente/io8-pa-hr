@@ -1,0 +1,3 @@
+@hr_novagradiska|0|0|hr|Nova Gradiška
+#379|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL KRALJ TOMISLAV d.o.o., Trg kralja Tomislava 3, 35400 Nova Gradiška (31/10/2026)
+Kralj Tomislav|h|3|25|Trg kralja Tomislava 3 35400 Nova Gradiška|35400|||||379

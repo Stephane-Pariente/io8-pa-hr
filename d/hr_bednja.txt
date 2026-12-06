@@ -1,0 +1,4 @@
+@hr_bednja|46.1|15.8|hr|Bednja
+Holiday Home Trakošćan-Brezova Gora CCC435|ch|||Brezova Gora 1L|42250||1a0|y8|mo
+Holiday Home Trakošćan-Brezova Gora CCC436|ch|||Brezova Gora 1N|42250||1a1|y1|mo
+Holiday Home Trakošćan-Brezova Gora CCC437|ch|||Brezova Gora|42250||19z|y3|mo

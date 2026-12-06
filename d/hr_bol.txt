@@ -1,0 +1,52 @@
+@hr_bol|43.1|16.1|hr|Bol
+#16|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNCE HOTELI d.d. Radnička cesta 43, 10000 Zagreb (31/10/2026)
+#24|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : SUNCE HOTELI d.d. Radnička cesta 43, Zagreb (31/10/2026)
+#73|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : BRETANIDE RESORT d.o.o. Put zlatnog rata 50, 21420 Bol (31/10/2026)
+#311|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TRIO LJUBIĆ d.o.o. Splitska 9, Makarska (31/10/2026)
+#355|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL VITAR d.o.o. Avenija Većeslava Holjevca 62 Zagreb (31/10/2026)
+#393|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : PAVLINUŠA d.o.o. Cesta domovinske zahvalnosti 2A, Arbanija (31/10/2026)
+#431|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : RESFEGER d.o.o., Hrvatskih domobrana 19, Bol (31/10/2026)
+#612|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille HERITAGE ; exploitant : V.G.B. d.o.o., Novi put 2, Bol (31/10/2026)
+#794|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTEL SOL d.o.o. Andrije Kačića Miošića 1 21 420 Bol (31/10/2026)
+Elaphusa|h|4|307|Put Zlatnog rata 46 21420 Bol|21420|||||24
+Bluesun Hotel Borak s depandansama (ex Riu Borak)|h|4|184|Put Zlatnog rata 42 21420 Bol|21420|||||16
+Bretanide s depandansama No1, No2 i No3 (ex Bretanide)|h|4|172|Put Zlatnog rata 50 21420 Bol|21420|||||73
+Kaštil|h|3|32|Frane Radića 1 21420 Bol|21420||18w|4al||311
+Lifestyle Hotel Vitar|h|4|27|Bračka cesta 10 21420 Bol|21420|||||355
+Sveti Križ|h||25|Šetalište Anđelka Rabadana 4, Bol|||36u|1he||393
+Bol|h|4|23|Hrvatskih domobrana 19 21420 Bol|21420|||||431
+Villa Giardino|h||14|Novi put 2, Bol||||||612
+Apartments Dina|mh|3|||||199|49s|o
+Apartments Ivka|mh|3|||||18w|48z|o
+Bluesun Hotel Bonaca|h|||Put zlatnog rata 48|21420||18r|46y|o
+Bluesun Hotel Borak|h|||Put Zlatnog rata 42|21420||18e|476|o
+Bluesun Hotel Elaphusa|h|||Put zlatnog rata 46|21420||18k|46l|o
+Funky Donky|ah|||Domovinskog rata 62|21420||18o|48i|o
+Hostel Kiki|ah|||Hrvatskih domobrana 24a|21420||19g|49a|o
+Hotel SOL|h|||A.K. Mičića 1|||18g|499|o
+Hotel Sol (ex Villa Džamonja)|h|4||Andrije Kačića Miošića 1 21420 Bol|21420|||||794
+Ivan|h||||||197|4bu|o
+Njiva|mh||||||19u|46h|o
+Villa Artos|mh||||||193|58e|o
+Villa Daniela|h||||||18o|48q|o
+White house hostel|ah||||||18z|49a|o
+Zlatni Rat Beach Resort|h||||||188|44y|o
+Bonaca|x|4|240|Bol 21420 Bol|21420||||m|16
+Bretanide|x|3|103|Put Zlatnog rata 50 21420 Bol|21420||18l|45q|m|73
+Sea Pearl Residence apartments|ap||3|Račić 9|21420||18x|4bd|mo
+House Racic|ap||2|Račić 5|21420||18v|4bc|mo
+Apartments Fani|ap||||||18y|49g|mo
+Apartments Mel|ap|||Hrvatskih domobrana 18|||18z|48g|mo
+Apartments Mikulic|ap|||Uz Gospojicu 6|21420||19l|494|mo
+Apartments Sena|ap|||Hrvatskih domobrana 24B|21420||19g|49b|mo
+Appartement touristique (nom non renseigné)|ap|||Marka Marulića 13|21420||18s|48y|mo
+Ariana|ap||||||191|4ce|mo
+Belado Residence|ap|||Hrvatskih Domobrana 87|21420||19h|4b9|mo
+Chalet (nom non renseigné)|ch||||||19n|4zb|mo
+Hôtel (nom non renseigné)|h||||||18r|46w|mo
+Kos apartments|ap|||Hrvatskih domobrana 2|||18u|481|mo
+Robinson Margareta house|ch||||||199|4zn|mo
+Robinson house Gališnjak|ch||||21420||18z|4j8|mo
+Robinson house Vranina 2|ap|||Put Murvice|21420||19f|3w5|mo
+Robinson houses Vranina 1|ap|||Put Murvice|21420||19e|3vz|mo
+Semper|ap||||||19b|4ct|mo

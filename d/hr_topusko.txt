@@ -1,0 +1,9 @@
+@hr_topusko|45.1|15.8|hr|Topusko
+#71|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : TOP-TERME d.o.o. Trg bana Josipa Jelačića 16, Topusko (31/10/2026)
+Hotel Toplica|h|4|175|Trg bana Josipa Jelačića 7, Topusko||||||71
+Hoteli "Toplica" i "Petrova Gora"|h||||||1i3|1ba|o
+Jo Lame|mh|||Trg Bana Josipa Jelačića 4|44415||1hq|1bb|o
+Maison d'hôtes (nom non renseigné)|mh||||||1h6|1ag|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gu|1as|mo
+Maison d'hôtes (nom non renseigné)|mh|1||Trg Bana Josipa Jelačića 10|44415||1hr|1be|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l2|1fb|mo

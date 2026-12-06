@@ -1,0 +1,28 @@
+@hr_punat|44.9|14.5|hr|Punat
+#58|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HOTELI PUNAT d.d. Obala 94, 51521 Punat (31/10/2026)
+#150|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ŠVARČA d.d. Mala Švarča 155, 47000 Karlovac (31/10/2026)
+#362|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARINA PUNAT HOTEL & RESORT d.o.o. Kanajt 5, 51521 Punat (31/10/2026)
+#884|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MARINA PUNAT d.d. Puntica 7, 51521 Punat (31/10/2026)
+Falkensteiner Hotel Park s depandansom Park II|h|4|197|Obala 102 51521 Punat|51521|||||58
+Omorika|h|3|85|Frankopanska 7 51521 Punat|51521|||||150
+Kanajt|h|4|26|Kanajt 5 51521 Punat|51521||111|10e||362
+Apartment House Orlic|mh|||Plavnička 6|51521||us|zd|o
+Apartment Zic|mh|||vela draga|||xj|11g|o
+B&B Villa Maris|mh|||Starobašćanska ulica 1|||vm|10b|o
+Domeni Apartments|mh|||Buka 48|||uw|za|o
+Falkensteiner Hotel Park|h|4||Obala 102|||xc|zk|o
+Guesthouse Nihada|mh|||Augusta Cesarca 13|||w3|10z|o
+Hostel Kantun|ah||||||wk|10f|o
+apartman Orlic|mh|||vela draga 33|51521||xl|11f|o
+Žic-Protić|mh||||||yc|10o|o
+Apartements Veronica|ap|||Ulica Krusija 8|51521||y6|102|mo
+Apartman Franolic|ap|||Vela Draga 44|51521||xf|11k|mo
+Apartmani Koritnik|ap||||||yj|10m|mo
+Appartement touristique (nom non renseigné)|ap||||||vr|zv|mo
+Chalet (nom non renseigné)|ch||||||10v|10g|mo
+In2 The Blue|ap||||||xx|zt|mo
+Konobe (ex Naturistički kamp Konobe)|cp|2||Obala bb 51521 Punat|51521||||m|58
+Oliveto Residence|ch||||||wp|11k|mo
+Pila|cp|3||Šetališta Ivana Brusića 2 51521 Punat|51521||||m|58
+Punat|x|4||Puntica 7 51521 Punat|51521||||m|884
+Summer home Natali|ap|||Starobašćanska ulica 26|51521||uu|106|mo

@@ -1,0 +1,8 @@
+@hr_lokvarogoznica|43.3|16.6|hr|Lokva Rogoznica
+#292|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ANTE JURIĆ d.o.o. Ulica don Petra Cara 35, 21312 Podstrana (31/10/2026)
+#896|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : LOKVA, obrt za ugostiteljstvo, turizam i trgovinu, vl.Milan Stanić Obriž I 2, 21317 Lokva Rogoznica (31/10/2026)
+St Hildegard|h|4|36|Ruskamen bb 21317 Lokva Rogoznica|21317|||||292
+Apartments Pušić|mh|2|||||uc|16t|o
+Holiday Village Sagitta|h|3||Magistrala Ruskamen 14|21317||u1|15l|o
+Apartments Viśnja|ap||4|Magistrala Ruskamen 15|21317||un|14e|mo
+Sirena|cp|3||Obriž I 2 21317 Lokva Rogoznica|21317||||m|896

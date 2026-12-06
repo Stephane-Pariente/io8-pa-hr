@@ -1,0 +1,34 @@
+@hr_malilosinj|44.4|14.3|hr|Mali Lošinj
+#8|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRANKA HOTELI d.o.o Dražica 1, Mali Lošinj (31/10/2026)
+#9|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRANKA HOTELI d.o.o Dražica 1, 51550 Mali Lošinj (31/10/2026)
+#376|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : AA-1 LOŠINJ j.d.o.o. Vladimira Gortana 59, Mali Lošinj (31/10/2026)
+#749|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : JADRANKA TURIZAM d.o.o. Dražica 1, 51550 Mali Lošinj (31/10/2026)
+#836|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : MORUS ALBA d.o.o. Lošinjskih brodograditelja 47, Mali Lošinj (31/10/2026)
+#877|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UVALA POLJANA D.O.O. Rujnica 9/a, 51550 Mali Lošinj (31/10/2026)
+#878|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : UVALA POLJANA d.o.o. Rujnica 9/a, Mali Lošinj (31/10/2026)
+Vespera|h|4|404|Sunčana uvala 5 51550 Mali Lošinj|51550||xl|18c||8
+Aurora|h|4|393|Sunčana uvala 4 51550 Mali Lošinj|51550|||||9
+Bellevue s depandansom Hortenzija|h|5|214|Čikat 9 i 9a 51550 Mali Lošinj|51550|||||9
+Alhambra s depandansom Vila Augusta|h|5|51|Čikat 15A 51550 Mali Lošinj|51550|||||9
+Hotel Apoksiomen|h|3|25|Riva lošinjskih kapetana br. 1, Mali Lošinj||||||376
+Ana rooms|h|3|12|Artatore 70|51550||1d8|ts|o
+Mare Mare Suites|h||8||||11v|1a2|o
+Alaburic rooms & apartment|mh|||Stjepana Radića 17|51550||zh|1cq|o
+Alhambra|h||||||10e|183|o
+Apartments Pepi|mh||||||12t|1a0|o
+Bellevue|h||||||10p|174|o
+Living Point|ah||||51550||17v|13z|o
+Villa Kredo|mh|||5|51550||11h|14y|o
+Wonderful House Sandra|mh|||Veloselska cesta 6|51550||12s|1a1|o
+Mandarina old town|ap||5|Ulica Vladimira Gortana 9|51550||11d|1al|mo
+Apartments ABBA|ap||1|Losinjskih pomoraca 25|51550||114|1ck|mo
+Apartman Zoja|ap||||||126|1ac|mo
+Apartment Sabljak|ap||||||114|1be|mo
+Franovic Ivanka|ap|||Velosefska 8|51550||12r|1a1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica braće Ivana i Stjepana Vidulića 74|51550||zi|1d6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ulica Braće Ivana i Stjepana Vidulića 44|51550||zx|1cg|mo
+Marina Lošinj|x|3||Runjica 4/a, Mali Lošinj|||||m|836
+Montevideo|ap|||Istarska 5|51550||11c|18q|mo
+Poljana|ap|2||Rujnica 9a 51550 Mali Lošinj|51550||15q|16h|m|877
+Poljana|cp|4||Rujnica 9/a, Mali Lošinj|||15q|16h|m|878
+Čikat|cp|4||Čikat 6A 51550 Mali Lošinj|51550||11y|14r|m|749

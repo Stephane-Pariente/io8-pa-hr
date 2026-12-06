@@ -1,0 +1,9 @@
+@hr_vrhovine|44.7|15.3|hr|Vrhovine
+#748|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : ECO RESORTS d.o.o. Donji Babin Potok 107b, 53223 Vrhovine (31/10/2026)
+Dragan's Den Plitvice|ah||10|Senjska ulica 62|53223||163|ys|o
+Kuća za odmor Marija|mh||4|Ulica Augusta Šenoe 5|53223||15g|xj|o
+Holiday home "DAKA"|mh||2|Senjska ulica 63|53223||165|yz|o
+Brekić Home Plitvice House|mh||1|Otočka ulica 1|53223||16f|z8|o
+House Veljko|ah|||Gornje Vrhovine 9|||159|11t|o
+Big Bear|cp|4||Donji Babin Potok 107b 53223 Vrhovine|53223||||m|748
+By The Way Apartment|ap|||Senjska ulica 60|53223||163|yl|mo

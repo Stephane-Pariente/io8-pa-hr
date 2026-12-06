@@ -1,0 +1,6 @@
+@hr_sumecani|45.6|16.4|hr|Šumećani
+Kezele|mh||17|Vinogradska 6|10313||y1|tf|o
+Motel Ana|mo||||||150|1nd|o
+Apartman Infinity|ap||||||15c|1my|mo
+Apartman Tea|ap||||||15o|1pb|mo
+Lea|ap||||||15j|1nn|mo

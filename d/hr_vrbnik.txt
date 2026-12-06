@@ -1,0 +1,13 @@
+@hr_vrbnik|44.9|14.5|hr|Vrbnik
+#447|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : GOSPOJA PZ Frakopanska 1, 51516 Vrbnik (31/10/2026)
+#501|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : VERBENICUM, obrt za usluge, ugositeljstvo i trgovinu, vl.Toni Fugošić, Supec 58, Vrbnik (31/10/2026)
+#647|Ministarstvo turizma i sporta, Popis kategoriziranih ugostiteljskih i turističkih objekata u RH (31.10.2026.), feuille POPIS ; exploitant : HELEMART j.d.o.o., Jelenovac 38C, Zagreb (31/10/2026)
+Hotel Vinotel Gospoja|h|4|22|Frankopanska 1 51516 Vrbnik|51516|||||447
+Verbenicum|h|4|19|Supec 58, Vrbnik||||||501
+Argentum|h|3|11|Supec 68 51516 Vrbnik|51516||1cm|1dq||647
+Gospoja|h||||||1d2|1dd|o
+Luce|h|4||Braće Trinajstić 13|||1cj|1bh|o
+Vila Palma|ap||3|Draga 4|51516||1cr|1cn|mo
+Apartments Stasic|ap|||Frankopanska 20|||1cn|1da|mo
+Appartement touristique (nom non renseigné)|ap||||||1cw|1ak|mo
+Mala Vila Vrebenia|ap|||Ulica Smokovec 7|51516||1dd|1cf|mo
